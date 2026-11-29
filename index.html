@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Primary Meta Tags -->
-  <title>Islamic API — Free Quran, Hadith, Adhkar & Tafsir REST API for Developers</title>
+  <title>Islamic API — Free Quran, Hadith, Adhkar, Tafsir & Prayer Times REST API</title>
   <meta name="title" content="Islamic API — Free Quran, Hadith, Adhkar & Tafsir REST API for Developers">
-  <meta name="description" content="Free Islamic Data API providing Quran text (6,236 ayahs), 13 Hadith collections, Hisn Muslim adhkar (132 chapters), 4 tafsir books, prayer times, audio resources, and mushaf images. No API key required.">
+  <meta name="description" content="Free Islamic Data API: the Quran with 5 translations and mushaf images, 5 tafsir books, 13 hadith collections (44,000+ hadith), Hisn al-Muslim and daily adhkar, 263 reciters, 173 radio stations, offline prayer times, qibla and the Hijri calendar. No API key required.">
   <meta name="keywords" content="Islamic API, Quran API, Hadith API, Tafsir API, Adhkar API, Muslim API, Quran REST API, Hadith collections, Sahih Bukhari, Sahih Muslim, Hisn Muslim, prayer times, Quran text, Arabic API, Islamic data, developer API, free API, open source API">
   <meta name="author" content="Anas Soliman">
   <meta name="robots" content="index, follow">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://solimananas.github.io/islamic-api/">
   <meta property="og:title" content="Islamic API — Free Quran, Hadith, Adhkar & Tafsir REST API">
-  <meta property="og:description" content="Free Islamic Data API providing Quran text (6,236 ayahs), 13 Hadith collections, Hisn Muslim adhkar (132 chapters), 4 tafsir books, prayer times, audio resources, and mushaf images. No API key required.">
+  <meta property="og:description" content="Free Islamic Data API: the Quran with 5 translations and mushaf images, 5 tafsir books, 13 hadith collections (44,000+ hadith), Hisn al-Muslim and daily adhkar, 263 reciters, 173 radio stations, offline prayer times, qibla and the Hijri calendar. No API key required.">
   <meta property="og:image" content="https://solimananas.github.io/islamic-api/og-image.png">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Islamic API">
@@ -26,7 +26,7 @@
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://solimananas.github.io/islamic-api/">
   <meta property="twitter:title" content="Islamic API — Free Quran, Hadith, Adhkar & Tafsir REST API">
-  <meta property="twitter:description" content="Free Islamic Data API providing Quran text (6,236 ayahs), 13 Hadith collections, Hisn Muslim adhkar (132 chapters), 4 tafsir books, prayer times, audio resources, and mushaf images. No API key required.">
+  <meta property="twitter:description" content="Free Islamic Data API: the Quran with 5 translations and mushaf images, 5 tafsir books, 13 hadith collections (44,000+ hadith), Hisn al-Muslim and daily adhkar, 263 reciters, 173 radio stations, offline prayer times, qibla and the Hijri calendar. No API key required.">
   <meta property="twitter:image" content="https://solimananas.github.io/islamic-api/og-image.png">
 
   <!-- JSON-LD Structured Data -->
@@ -36,7 +36,7 @@
     "@type": "WebAPI",
     "name": "Islamic API",
     "url": "https://islamic-api.fly.dev",
-    "description": "Free Islamic Data API providing Quran text, 13 Hadith collections, Hisn Muslim adhkar, tafsir, prayer times, and audio resources for developers.",
+    "description": "Free Islamic Data API: Quran, translations, tafsir, 13 hadith collections, Hisn al-Muslim, duas, reciters, radio, offline prayer times, qibla and the Hijri calendar.",
     "documentation": "https://islamic-api.fly.dev/docs",
     "provider": {
       "@type": "Person",
@@ -465,7 +465,7 @@
 
     .method-get { background: rgba(5, 150, 105, 0.2); color: var(--emerald); }
 
-    .route-path { color: var(--text-muted); }
+    .route-path { color: var(--text-muted); min-width: 0; overflow-wrap: anywhere; }
 
     /* ========== CODE BLOCK ========== */
     .code-section {
@@ -599,7 +599,7 @@
       <a href="#endpoints">Endpoints</a>
       <a href="#quickstart">Quick Start</a>
       <a href="https://github.com/SolimanAnas/islamic-api" target="_blank">GitHub</a>
-      <a href="/docs" class="nav-cta">API Docs</a>
+      <a href="https://islamic-api.fly.dev/docs" class="nav-cta">API Docs</a>
     </div>
   </nav>
 
@@ -609,9 +609,9 @@
       Free &amp; Open Source
     </div>
     <h1>The <span class="gradient-text">Islamic Data API</span><br>for Modern Apps</h1>
-    <p>Quran text, 13 Hadith collections, Hisn Muslim adhkar, tafsir, prayer times, and audio — all in one beautiful REST API.</p>
+    <p>The Quran with translations and mushaf pages, tafsir, 13 hadith collections, Hisn al-Muslim, duas, 263 reciters, offline prayer times and the Hijri calendar — the data of the Zad Al-Muslim app, in one REST API.</p>
     <div class="hero-actions">
-      <a href="/docs" class="btn btn-primary">
+      <a href="https://islamic-api.fly.dev/docs" class="btn btn-primary">
         Explore API Docs
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
@@ -627,16 +627,32 @@
       <div class="stat-label">Quran Ayahs</div>
     </div>
     <div class="stat">
-      <div class="stat-number">13</div>
-      <div class="stat-label">Hadith Collections</div>
+      <div class="stat-number">44,000+</div>
+      <div class="stat-label">Hadith</div>
     </div>
     <div class="stat">
-      <div class="stat-number">132</div>
-      <div class="stat-label">Hisn Muslim Chapters</div>
-    </div>
-    <div class="stat">
-      <div class="stat-number">4</div>
+      <div class="stat-number">5</div>
       <div class="stat-label">Tafsir Books</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">5</div>
+      <div class="stat-label">Translations</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">267</div>
+      <div class="stat-label">Hisn al-Muslim Adhkar</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">263</div>
+      <div class="stat-label">Reciters</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">173</div>
+      <div class="stat-label">Radio Stations</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">639</div>
+      <div class="stat-label">Cities, Offline Prayer Times</div>
     </div>
   </div>
 
@@ -648,28 +664,50 @@
     <div class="section-header">
       <span class="section-label">API Endpoints</span>
       <h2 class="section-title">Everything You Need</h2>
-      <p class="section-desc">Seven domains covering all essential Islamic data. Search, paginate, and query with ease.</p>
+      <p class="section-desc">Twelve domains covering the essential Islamic data. Arabic search ignores diacritics and spelling variants.</p>
     </div>
 
     <div class="endpoints-grid">
       <div class="endpoint-card">
         <div class="endpoint-icon" style="background: rgba(5, 150, 105, 0.15);">📖</div>
         <h3>Quran</h3>
-        <p>Full Uthmani script text for all 114 surahs and 6,236 ayahs with search, juz, and page endpoints.</p>
+        <p>Uthmani and QPC Hafs text of all 6,236 ayahs, each with its page, juz, hizb and quarter; 5 translations; diacritics-insensitive search.</p>
         <div class="endpoint-routes">
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/quran/surahs</span></div>
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/quran/surah/{id}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/quran/surah/{n}?translation=en,ur</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/quran/juz/{n} · /page/{n} · /hizb/{n}</span></div>
           <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/quran/search?q={text}</span></div>
+        </div>
+      </div>
+
+      <div class="endpoint-card">
+        <div class="endpoint-icon" style="background: rgba(16, 185, 129, 0.15);">🕋</div>
+        <h3>Mushaf</h3>
+        <p>11 mushaf editions (page images), line images, page fonts, and ayah rectangles for tap-to-select highlighting.</p>
+        <div class="endpoint-routes">
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/mushaf/versions</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/mushaf/{version}/page/{n}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/mushaf/page/{n}/ayah-rects</span></div>
+        </div>
+      </div>
+
+      <div class="endpoint-card">
+        <div class="endpoint-icon" style="background: rgba(236, 72, 153, 0.15);">📝</div>
+        <h3>Tafsir</h3>
+        <p>Ibn Kathir, al-Qurtubi, al-Baghawi, as-Sa'di and al-Muyassar — one ayah, a whole surah, or all five at once.</p>
+        <div class="endpoint-routes">
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/tafsir/books</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/tafsir/ayah/{surah}/{ayah}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/tafsir/{book}/search?q={text}</span></div>
         </div>
       </div>
 
       <div class="endpoint-card">
         <div class="endpoint-icon" style="background: rgba(212, 168, 67, 0.15);">📚</div>
         <h3>Hadith</h3>
-        <p>13 authenticated collections from Bukhari to Nawawi's 40. Search across all or filter by collection.</p>
+        <p>13 collections from al-Bukhari to an-Nawawi's Forty: books and chapters, grades, English where available, hadith of the day.</p>
         <div class="endpoint-routes">
           <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/hadith/collections</span></div>
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/hadith/{collection}/{id}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/hadith/{collection}/sections/{id}</span></div>
           <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/hadith/search?q={text}</span></div>
         </div>
       </div>
@@ -677,43 +715,86 @@
       <div class="endpoint-card">
         <div class="endpoint-icon" style="background: rgba(139, 92, 246, 0.15);">🏰</div>
         <h3>Adhkar</h3>
-        <p>Hisn Muslim's 132 chapters plus morning, evening, sleeping, and post-salah remembrances.</p>
+        <p>Morning, evening, sleep, after-prayer and ruqyah with virtue and source; all 132 chapters of Hisn al-Muslim with references.</p>
         <div class="endpoint-routes">
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/azkar/hisn/chapters</span></div>
           <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/azkar/morning</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/azkar/hisn/chapters</span></div>
           <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/azkar/search?q={text}</span></div>
         </div>
       </div>
 
       <div class="endpoint-card">
-        <div class="endpoint-icon" style="background: rgba(236, 72, 153, 0.15);">📝</div>
-        <h3>Tafsir</h3>
-        <p>Four classical tafsir books: Ibn Kathir, al-Qurtubi, al-Baghawi, and as-Sa'di.</p>
+        <div class="endpoint-icon" style="background: rgba(244, 114, 182, 0.15);">🤲</div>
+        <h3>Duas</h3>
+        <p>Bustan ad-Du'a: the virtues and etiquette of dua and the duas of the Quran and Sunnah, each with its source.</p>
         <div class="endpoint-routes">
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/tafsir/books</span></div>
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/tafsir/{book}/{surah}/{ayah}</span></div>
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/tafsir/{book}/search?q={text}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/duas/bustan</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/duas/bustan/{chapter}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/duas/search?q={text}</span></div>
+        </div>
+      </div>
+
+      <div class="endpoint-card">
+        <div class="endpoint-icon" style="background: rgba(245, 158, 11, 0.15);">🎙️</div>
+        <h3>Audio</h3>
+        <p>263 reciters with every track URL and photo, ayah-by-ayah audio, and 173 live Quran radio streams with fallbacks.</p>
+        <div class="endpoint-routes">
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/audio/reciters?q={name}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/audio/reciters/{id}/surah/{n}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/audio/stations</span></div>
         </div>
       </div>
 
       <div class="endpoint-card">
         <div class="endpoint-icon" style="background: rgba(59, 130, 246, 0.15);">🕌</div>
         <h3>Prayer Times</h3>
-        <p>Accurate prayer times for 287+ cities worldwide, powered by the Aladhan API.</p>
+        <p>Computed offline with the app's Adhan algorithm: 12 methods, Hanafi/Shafi Asr, monthly calendars, next prayer and qibla.</p>
         <div class="endpoint-routes">
           <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/prayer/times?city={city}</span></div>
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/prayer/times?lat={lat}&lon={lon}</span></div>
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/prayer/cities</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/prayer/calendar?lat={lat}&amp;lon={lon}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/prayer/qibla?city={city}</span></div>
         </div>
       </div>
 
       <div class="endpoint-card">
-        <div class="endpoint-icon" style="background: rgba(245, 158, 11, 0.15);">📻</div>
-        <h3>Audio</h3>
-        <p>150+ Quran radio stations and 40+ reciters with streaming URLs.</p>
+        <div class="endpoint-icon" style="background: rgba(99, 102, 241, 0.15);">🌙</div>
+        <h3>Hijri Calendar</h3>
+        <p>Umm al-Qura conversion both ways, Hijri months, Ramadan, the Eids, Arafah, Ashura and the white days.</p>
         <div class="endpoint-routes">
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/audio/stations</span></div>
-          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/audio/reciters</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/calendar/today</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/calendar/to-hijri?date={yyyy-mm-dd}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/calendar/occasions?year={hijri}</span></div>
+        </div>
+      </div>
+
+      <div class="endpoint-card">
+        <div class="endpoint-icon" style="background: rgba(234, 179, 8, 0.15);">🌱</div>
+        <h3>Thabat</h3>
+        <p>Repentance and steadfastness: ayat on Allah's mercy, hadith on holding fast, and duas for a firm heart, with English.</p>
+        <div class="endpoint-routes">
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/thabat</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/thabat/dua</span></div>
+        </div>
+      </div>
+
+      <div class="endpoint-card">
+        <div class="endpoint-icon" style="background: rgba(148, 163, 184, 0.15);">🔗</div>
+        <h3>Data &amp; Provenance</h3>
+        <p>Counts, the Zad Al-Muslim commit the data was synced from, and SHA-256 hashes of every data file.</p>
+        <div class="endpoint-routes">
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/health</span></div>
+        </div>
+      </div>
+
+      <div class="endpoint-card">
+        <div class="endpoint-icon" style="background: rgba(20, 184, 166, 0.15);">✍️</div>
+        <h3>Mutun &amp; Books</h3>
+        <p>Tuhfat al-Atfal, al-Jazariyya and al-Ajurrumiyya with explanation and timed audio; grammar for children; a PDF library.</p>
+        <div class="endpoint-routes">
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/mutun/{id}/{n}</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/mutun/nahw-kids</span></div>
+          <div class="route"><span class="method method-get">GET</span><span class="route-path">/v1/books/risala</span></div>
         </div>
       </div>
     </div>
@@ -733,20 +814,23 @@
         <button class="code-copy" onclick="copyCode()">Copy</button>
       </div>
       <div class="code-body" id="code-block">
-<span class="comment"># Get all 114 Quran surahs</span>
-<span class="keyword">curl</span> <span class="url">https://islamic-api.fly.dev/v1/quran/surahs</span>
+<span class="comment"># Ayat al-Kursi with English and Urdu</span>
+<span class="keyword">curl</span> <span class="url">"https://islamic-api.fly.dev/v1/quran/ayah/2/255?translation=en,ur"</span>
 
-<span class="comment"># Search Hadith across all collections</span>
-<span class="keyword">curl</span> <span class="url">"https://islamic-api.fly.dev/v1/hadith/search?q=prayer"</span>
+<span class="comment"># Search the Quran without diacritics</span>
+<span class="keyword">curl</span> <span class="url">"https://islamic-api.fly.dev/v1/quran/search?q=الحمد لله رب العالمين"</span>
 
-<span class="comment"># Get Hisn Muslim chapters</span>
-<span class="keyword">curl</span> <span class="url">https://islamic-api.fly.dev/v1/azkar/hisn/chapters</span>
+<span class="comment"># Every tafsir of one ayah</span>
+<span class="keyword">curl</span> <span class="url">"https://islamic-api.fly.dev/v1/tafsir/ayah/1/1"</span>
 
-<span class="comment"># Get tafsir for Ayat al-Kursi</span>
-<span class="keyword">curl</span> <span class="url">https://islamic-api.fly.dev/v1/tafsir/ibn-kathir/2/255</span>
+<span class="comment"># Hadith of the day</span>
+<span class="keyword">curl</span> <span class="url">"https://islamic-api.fly.dev/v1/hadith/daily"</span>
 
-<span class="comment"># Get prayer times for Cairo</span>
+<span class="comment"># Today's prayer times in Cairo</span>
 <span class="keyword">curl</span> <span class="url">"https://islamic-api.fly.dev/v1/prayer/times?city=Cairo"</span>
+
+<span class="comment"># When does Ramadan 1448 start?</span>
+<span class="keyword">curl</span> <span class="url">"https://islamic-api.fly.dev/v1/calendar/occasions?year=1448"</span>
       </div>
     </div>
   </section>
@@ -778,12 +862,13 @@
   <footer>
     <p>Islamic API — Free Islamic Data for Developers</p>
     <p style="margin-top: 0.5rem; font-size: 0.8rem;">
-      Data sourced from <a href="https://sunnah.com" target="_blank">sunnah.com</a>,
-      <a href="https://quran.com" target="_blank">quran.com</a>,
-      <a href="https://hisnmuslim.com" target="_blank">hisnmuslim.com</a>
+      Data from the <a href="https://github.com/SolimanAnas/Tasbee7" target="_blank">Zad Al-Muslim</a> app ·
+      Quran text and translations: <a href="https://tanzil.net" target="_blank">Tanzil</a> ·
+      hadith: <a href="https://sunnah.com" target="_blank">sunnah.com</a> ·
+      adhkar: <a href="https://hisnmuslim.com" target="_blank">hisnmuslim.com</a>
     </p>
     <p style="margin-top: 1rem; font-size: 0.75rem; color: var(--text-muted);">
-      MIT License &middot; <a href="https://github.com/SolimanAnas/islamic-api" target="_blank">GitHub</a> &middot; <a href="/docs" target="_blank">API Docs</a>
+      MIT License &middot; <a href="https://github.com/SolimanAnas/islamic-api" target="_blank">GitHub</a> &middot; <a href="https://islamic-api.fly.dev/docs" target="_blank">API Docs</a>
     </p>
   </footer>
 

@@ -29,7 +29,7 @@ fly deploy
 3. Import `SolimanAnas/islamic-api`
 4. **Branch:** `main`
 5. **Region:** Choose closest to your users (e.g., `ams` for Europe, `iad` for US East)
-6. **VM:** Shared CPU, 512MB RAM
+6. **VM:** Shared CPU, 512MB RAM (the API uses about 300 MB)
 7. Click **Deploy**
 
 ### Configuration
@@ -191,22 +191,41 @@ server {
 
 | Variable | Default | Description |
 |----------|---------|-------------|
+| `APP_URL` | `https://islamic-api.fly.dev` | Public base URL, used for reciter photo and book cover URLs (`/static/...`). Set it when you host your own copy. |
 | `HOST` | `0.0.0.0` | Server host |
 | `PORT` | `8000` | Server port |
 | `DEBUG` | `false` | Enable debug mode |
 | `CORS_ORIGINS` | `["*"]` | Allowed origins |
-| `RATE_LIMIT` | `100` | Requests per window |
-| `RATE_LIMIT_WINDOW` | `60` | Window in seconds |
+| `CACHE_MAX_AGE` | `86400` | `Cache-Control` max-age, in seconds, for data responses |
 
 ---
 
-## Performance Tips
+## Memory and performance
 
-1. **Data is loaded into memory at startup** — first request is instant
-2. **Search is in-memory** — fast for <100k items
-3. **Tafsir uses SQLite** — query on demand, not loaded into memory
-4. **Add caching headers** — for CDN caching of static data
-5. **Use pagination** — don't return all results at once
+1. **All data is loaded into memory at startup** (about 0.7 s, about 160 MB).
+2. **Search indexes** (normalised Arabic and English text) are built in a background thread right
+   after start-up; the tafsir indexes are built on their first search. With everything built the
+   process stays near 300 MB, so the 512 MB Fly VM is enough.
+3. **Tafsir and ayah rectangles use SQLite**, opened read-only and queried on demand.
+4. **Prayer times are computed locally** — no outbound calls, so they work behind a firewall.
+5. Responses carry `Cache-Control` and are gzip-compressed; put a CDN in front for heavy traffic.
+6. Time zones come from the `tzdata` package, so the slim Docker image needs no system tz database.
+
+---
+
+## Updating the data
+
+Data comes from the Zad Al-Muslim app. Run the **Sync data from Zad Al-Muslim** workflow
+(Actions tab), or locally:
+
+```bash
+git clone https://github.com/SolimanAnas/Tasbee7.git ../Tasbee7
+python scripts/sync_from_tasbee7.py ../Tasbee7
+python scripts/gen_endpoints_md.py
+python -m pytest
+```
+
+Then deploy as usual (`fly deploy`).
 
 ---
 
@@ -216,12 +235,12 @@ server {
 
 ```bash
 curl https://your-api.com/health
-# {"status": "ok", "version": "1.0.0"}
+# {"status": "ok", "version": "2.0.0"}
 ```
 
 ### API info
 
 ```bash
 curl https://your-api.com/v1
-# Returns endpoint list and dataset statistics
+# Endpoint list, dataset counts, and the Zad Al-Muslim commit the data was synced from
 ```
