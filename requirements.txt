@@ -4,6 +4,8 @@ pydantic>=2.9.0
 pydantic-settings>=2.5.0
 httpx>=0.27.0
 python-dotenv>=1.0.0
+hijridate>=2.6.0      # Umm al-Qura Hijri calendar
+tzdata>=2024.1        # IANA time zones for zoneinfo (slim images have none)
 
 # Testing
 pytest>=8.0.0

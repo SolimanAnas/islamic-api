@@ -1,0 +1,231 @@
+{
+ "source": "https://github.com/SolimanAnas/Tasbee7",
+ "source_commit": "578a3a1ef3140e7499ead5cd19c195783b6befee",
+ "synced_at": "2026-11-29T22:16:42+00:00",
+ "files": {
+  "audio/ayah-reciters.json": {
+   "size": 7700,
+   "sha256": "1b038eafd173be4b90a63ff87c18466f4eed71e846747897d3bf063d28fcdbe8"
+  },
+  "audio/reciters.json": {
+   "size": 487448,
+   "sha256": "0aad0727bdad5c4a3e94bd7c749fc78c531b0f5d87c433740accba66210f9433"
+  },
+  "audio/stations.json": {
+   "size": 29695,
+   "sha256": "830e0fe21736bb2a00370d40337df6726fcd0f2cad2c6eca1d5883558b167c80"
+  },
+  "azkar/audio.json": {
+   "size": 246,
+   "sha256": "2da080bf028db3a248b0554a0a954952d34eeac20c98a307afd2032815c18ad0"
+  },
+  "azkar/azkar.json": {
+   "size": 92302,
+   "sha256": "417c633ec6faf18ffab64ad635b3310dd6e6e206b5a2f9d11c457afc09f0046f"
+  },
+  "azkar/hisn-matn.json": {
+   "size": 311292,
+   "sha256": "b5bead60ba8681aae960a890a5d334f1c8e8232e2fcbab463b78795a838f352a"
+  },
+  "azkar/hisn.json": {
+   "size": 336105,
+   "sha256": "b93db5697ed8229454d5368127060e225f69dc9e4d865b6ead45b91d81d7edfe"
+  },
+  "azkar/salah.json": {
+   "size": 11182,
+   "sha256": "0129647cb867b04154adc0352ef4d095a8f07ae58f13cade5300510f49732e50"
+  },
+  "azkar/sleeping.json": {
+   "size": 14359,
+   "sha256": "669306e062effdf1edb2ee2dc54c831769c62a4e2a27fe3d69ebc731bd406b1b"
+  },
+  "books/risala.json": {
+   "size": 18486,
+   "sha256": "f95174357d2eb0d0f7e3bd8871fc4177f1b3bbc9b50c218bbb5d6d8c4caff6f7"
+  },
+  "duas/duaa-01.json": {
+   "size": 12263,
+   "sha256": "32ca6c796ecd7366b31a1822e68348201a41b0795a2f0b873650ebbb44bc411c"
+  },
+  "duas/duaa-02.json": {
+   "size": 10011,
+   "sha256": "a242629a69c771ce9b3b6de88d8630ced9ed5f1173f162c7bf9619ee9c9c109f"
+  },
+  "duas/duaa-03.json": {
+   "size": 13064,
+   "sha256": "326b5e8d2b58778d0be04ef9705b8aceef0adf4140ede882701a4285d79ca796"
+  },
+  "duas/duaa-04.json": {
+   "size": 18356,
+   "sha256": "7e8f6adf66764bfa0ff981428ce3189ce127eea013efb3a5288831c09b34326d"
+  },
+  "duas/duaa-05.json": {
+   "size": 1249,
+   "sha256": "a016057fce2ccbc200a73ca04c1997d5542261f659d891ba784cac0cae1c2d49"
+  },
+  "duas/duaa-book.json": {
+   "size": 109883,
+   "sha256": "69e7aac13675ff340e315ffb5403f2984afe00db68f36ae0025c8d7eb63b8b3e"
+  },
+  "hadith/abudawud.json": {
+   "size": 7859258,
+   "sha256": "d1de5f9cfdd66034f8b6f3e9f53a2fd56ad0216c78051906724de42ed5309da0"
+  },
+  "hadith/aladab_almufrad.json": {
+   "size": 1751174,
+   "sha256": "1c65f5bd3da78d11119cdf9dcef2fc2408fa2beb9a34c1a36a37f4ea273b3efe"
+  },
+  "hadith/bukhari.json": {
+   "size": 10000150,
+   "sha256": "20994faa881683f4801455df55258ee59270a442c0061f20fd74d9cdd96b9317"
+  },
+  "hadith/bulugh_almaram.json": {
+   "size": 2050193,
+   "sha256": "de330eab46635c067e1740ccb7c9c38d93f8fff0a77213811935bb26529cf022"
+  },
+  "hadith/ibnmajah.json": {
+   "size": 6018641,
+   "sha256": "18b4c79658df6f133f230ad156f9fd07bd4160a183fe19ccf887939ef8164812"
+  },
+  "hadith/index.json": {
+   "size": 18060,
+   "sha256": "e6b6dac3df62ba66e07c1da7521d048ad955834f750077b83cc841b304c84b40"
+  },
+  "hadith/matn/nawawi40.json": {
+   "size": 76628,
+   "sha256": "c76f49e09e5fa689767ff6fc3b42f6b455e5d68721bdbf0be24bd6502f25a88d"
+  },
+  "hadith/matn/qudsi40.json": {
+   "size": 88672,
+   "sha256": "148c3bba12da30101819dfa9115c283b0c51b33d5d4dbbd74deca467ea915cc6"
+  },
+  "hadith/mishkat.json": {
+   "size": 5223897,
+   "sha256": "1479166d993363c2a979c343a5a4b01d1f9e9449b5d55a3dabd14f7eac96b94a"
+  },
+  "hadith/muslim.json": {
+   "size": 8912371,
+   "sha256": "30c30c1b3c0802d4f607c99d06107e32b435c4aa2115af482cd88ee7a1420484"
+  },
+  "hadith/nasai.json": {
+   "size": 7650586,
+   "sha256": "e4fe76fb72fdba22fda4854f17a2d26207c0aa5de8eaf1d573b4b48cf2c0779b"
+  },
+  "hadith/nawawi40.json": {
+   "size": 71517,
+   "sha256": "54098d0e99adda8a6ede30da6c199f7a460eac3535a10144e04b917b65bb7b04"
+  },
+  "hadith/qudsi40.json": {
+   "size": 80624,
+   "sha256": "05fcb445b30a230620adde47dc0bd2892a4bf9ac02f63d768cbb2feaa830a55f"
+  },
+  "hadith/riyad_assalihin.json": {
+   "size": 2201714,
+   "sha256": "180171247ed9462c05164c80c4f938bd30936bfaf848125595be0b86361d7b75"
+  },
+  "hadith/selected.json": {
+   "size": 26640,
+   "sha256": "28bacd74b9fba750640e8f4313cd0258e1944034788554e1eca42fd719e13403"
+  },
+  "hadith/shamail_muhammadiyah.json": {
+   "size": 531486,
+   "sha256": "b973c2431f39cdee183ac52aea57312b5ddcb9cb75950b558692f01fdee05170"
+  },
+  "hadith/tirmidhi.json": {
+   "size": 7502436,
+   "sha256": "14abea6d17269a3970941b2dd71362037f7c467bcd87000c0cf62312a6836876"
+  },
+  "mutun/nahw/ajurrumiyya.json": {
+   "size": 70788,
+   "sha256": "49ec01c7094eb8c30fe0ade9e6121c8798093a4862bc48132a989698366fcc33"
+  },
+  "mutun/nahw/kids.json": {
+   "size": 117470,
+   "sha256": "6e81a565a8531aea6f93a893296243bb3ab9c5995b1ab149afd7c7ef412869f1"
+  },
+  "mutun/tajweed/jazariyya.json": {
+   "size": 48222,
+   "sha256": "b191c5da31b198545f2ecd819a01ff220fee9c16fb9e78ff7efea703a3fce268"
+  },
+  "mutun/tajweed/tuhfa.json": {
+   "size": 55882,
+   "sha256": "731ef8db3892ea917e6e22f5c8e6a2dd7ed5f3a6a1a471b4ab040129d664996e"
+  },
+  "prayer/cities.json": {
+   "size": 93390,
+   "sha256": "83bb5274a6f5f3861421094be81aabf8767cf84e21a50fe1920f969906c5d4a6"
+  },
+  "quran/coordinates/ayah-word-rects.sqlite": {
+   "size": 4259840,
+   "sha256": "360f5f57be9fcf32e7792f62b550f2cb6c2b255da6b20355f04fc567c3dfc700"
+  },
+  "quran/coordinates/line-coordinates.json": {
+   "size": 1702067,
+   "sha256": "08a8f0ad71c40ffdcca7b2e1015a1b645d3cd1eb79adb157b9184844919d0e98"
+  },
+  "quran/coordinates/medina2-ayah-rects.json": {
+   "size": 1350295,
+   "sha256": "f13b725c91798721799685a5e16cf4dca0dd4cf5439c764e9f8278ecc0515459"
+  },
+  "quran/coordinates/page-coordinates.json": {
+   "size": 145703,
+   "sha256": "34639014648a9a2b11a07144e9119c1733da4a594ef04a61324764dae26e34b2"
+  },
+  "quran/popular-ayat.json": {
+   "size": 7274,
+   "sha256": "641a16ebe88368b934f3849e19ad3612e35096268bc95ee53825695ab3bcf604"
+  },
+  "quran/quran-qpc.json": {
+   "size": 1346466,
+   "sha256": "da29f6d2a6cbabad9ea42320223eedc0e3ee506ab51f5cae7f005f7cb72e4e55"
+  },
+  "quran/quran.json": {
+   "size": 3186379,
+   "sha256": "3fda4d73d2e9b74e7e987397bb48c4e5dce19558caae4bbaa80733277f610a8b"
+  },
+  "quran/structure.json": {
+   "size": 12348,
+   "sha256": "b45bf605d8c8ba9e7ea07b00c3cb33e8be3f68d143ccbf6811c6d9e22e25d1d2"
+  },
+  "quran/translations/ar.muyassar.json": {
+   "size": 2513622,
+   "sha256": "5483e2cb8c87ce250e25e3ebdcda10280e4fc7d314e5e75d6e699dff6dcd094a"
+  },
+  "quran/translations/en.sahih.json": {
+   "size": 877912,
+   "sha256": "987ebbc7a96d9d9e590003b9e0e707249f800315b182fed041e87132f980c7a9"
+  },
+  "quran/translations/ku.asan.json": {
+   "size": 2539767,
+   "sha256": "0366457420f069b04bb8c491ca9f3810311ce92c0feef5349099788936d9ffc3"
+  },
+  "quran/translations/tr.diyanet.json": {
+   "size": 994551,
+   "sha256": "938c6d5fcc9af03a944a11a8b768d7a6ff07bca8085e0b07f84c8b6dcd08c217"
+  },
+  "quran/translations/ur.junagarhi.json": {
+   "size": 1427693,
+   "sha256": "6544d7f84d5c75fbbcdc0ff80c462d0bbf31109ff3f6a68ca271d71768d6dd45"
+  },
+  "tafsir/tafsir-baghawi.db": {
+   "size": 9904128,
+   "sha256": "94c7a9f8aeaa8e2650b881c22f9887be93aa4bfdc07141abf9ea431418a5d4a9"
+  },
+  "tafsir/tafsir-ibn-kathir.db": {
+   "size": 18771968,
+   "sha256": "a6823537084d53fa48e868e70ea38702557d99e2b4d175af73c1cf2c7c1461c9"
+  },
+  "tafsir/tafsir-qurtobi.db": {
+   "size": 23072768,
+   "sha256": "8e8562bf7163b92513c60ba26ecc1a5f9cfb48437a2ef931fa4e64dc9c66f6e1"
+  },
+  "tafsir/tafsir-saadi.db": {
+   "size": 8331264,
+   "sha256": "c53a06141c8723665741772516bdd049e3d9f3cccd9d9e5ded62440a5b581f35"
+  },
+  "thabat/thabat.json": {
+   "size": 19308,
+   "sha256": "0ceee9a9169b499af50cf09a90dc5665a33b89b759fc30d5475e5bc8ebffd087"
+  }
+ }
+}

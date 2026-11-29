@@ -1,706 +1,874 @@
 {
-  "stations": [
-    
-    {
-      "name": "إذاعة القرآن الكريم - القاهرة",
-      "url": "https://n0b.radiojar.com/8s5u5tpdtwzuv"
-    },
-    {
-      "name": "إذاعة القرآن الكريم - مكة",
-      "url": "https://stream.radiojar.com/0tpy1h0kxtzuv"
-    },
-    {
-      "name": "إذاعة القرآن الكريم - الشارقة",
-      "url": "https://quran-stream-proxy.solimananas2012.workers.dev/smcquranlive/quranradiolive/playlist.m3u8"
-    },
-    {
-      "name": "-الإذاعة العامة - اذاعة متنوعة لمختلف القراء",
-      "url": "https://backup.qurango.net/radio/mix"
-    },
-    {
-      "name": "إذاعة -تلاوات خاشعة-",
-      "url": "https://backup.qurango.net/radio/salma"
-    },
-    {
-      "name": "إذاعة تكبيرات العيد",
-      "url": "https://backup.qurango.net/radio/eid"
-    },
-    {
-      "name": "إذاعة الرقية الشرعية",
-      "url": "https://backup.qurango.net/radio/roqiah"
-    },
-    {
-      "name": "أذكار الصباح",
-      "url": "https://backup.qurango.net/radio/athkar_sabah"
-    },
-    {
-      "name": "أذكار المساء",
-      "url": "https://backup.qurango.net/radio/athkar_masa"
-    },
-    {
-      "name": "آيات السكينة",
-      "url": "https://backup.qurango.net/radio/sakeenah"
-    },
-    {
-      "name": "سورة الملك",
-      "url": "https://backup.qurango.net/radio/Surah_Al-Mulk"
-    },
-    {
-      "name": "إذاعة ---سورة البقرة - لعدد من القراء---",
-      "url": "https://backup.qurango.net/radio/albaqarah"
-    },
-    {
-      "name": "-تراتيل قصيرة متميزة-",
-      "url": "https://backup.qurango.net/radio/tarateel"
-    },
-
-    
-    {
-      "name": "إذاعة عبدالباسط عبدالصمد (ترتيل)",
-      "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad"
-    },
-    {
-      "name": "إذاعة عبدالباسط عبدالصمد (تجويد)",
-      "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad_mojawwad"
-    },
-    {
-      "name": "إذاعة عبدالباسط عبدالصمد (ورش)",
-      "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad_warsh"
-    },
-    {
-      "name": "إذاعة محمد صديق المنشاوي (ترتيل)",
-      "url": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi"
-    },
-    {
-      "name": "إذاعة محمد صديق المنشاوي (تجويد)",
-      "url": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi_mojawwad"
-    },
-    {
-      "name": "إذاعة محمود خليل الحصري (ترتيل)",
-      "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary"
-    },
-    {
-      "name": "إذاعة محمود خليل الحصري (تجويد)",
-      "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary_mojawwad"
-    },
-    {
-      "name": "إذاعة محمود خليل الحصري (ورش)",
-      "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary_warsh"
-    },
-    {
-      "name": "إذاعة مصطفى إسماعيل",
-      "url": "https://backup.qurango.net/radio/mustafa_ismail"
-    },
-    {
-      "name": "إذاعة محمود علي البنا (ترتيل)",
-      "url": "https://backup.qurango.net/radio/mahmoud_ali__albanna"
-    },
-    {
-      "name": "إذاعة محمود علي البنا (تجويد)",
-      "url": "https://backup.qurango.net/radio/mahmoud_ali__albanna_mojawwad"
-    },
-    {
-      "name": "إذاعة محمد الطبلاوي",
-      "url": "https://backup.qurango.net/radio/mohammad_altablaway"
-    },
-    {
-      "name": "إذاعة أحمد نعينع",
-      "url": "https://backup.qurango.net/radio/ahmad_nauina"
-    },
-    {
-      "name": "إذاعة عبدالرحمن السديس",
-      "url": "https://backup.qurango.net/radio/abdulrahman_alsudaes"
-    },
-    {
-      "name": "إذاعة سعود الشريم",
-      "url": "https://backup.qurango.net/radio/saud_alshuraim"
-    },
-    {
-      "name": "إذاعة ماهر المعيقلي",
-      "url": "https://backup.qurango.net/radio/maher"
-    },
-    {
-      "name": "إذاعة ياسر الدوسري",
-      "url": "https://backup.qurango.net/radio/yasser_aldosari"
-    },
-    {
-      "name": "إذاعة علي جابر",
-      "url": "https://backup.qurango.net/radio/ali_jaber"
-    },
-    {
-      "name": "إذاعة محمد أيوب",
-      "url": "https://backup.qurango.net/radio/mohammed_ayyub"
-    },
-    {
-      "name": "إذاعة محمد أيوب - قراءة مميزة",
-      "url": "https://backup.qurango.net/radio/ayyoub2"
-    },
-    {
-      "name": "إذاعة سعد الغامدي",
-      "url": "https://backup.qurango.net/radio/saad_alghamdi"
-    },
-    {
-      "name": "إذاعة صلاح البدير",
-      "url": "https://backup.qurango.net/radio/salah_albudair"
-    },
-    {
-      "name": "إذاعة عبدالمحسن القاسم",
-      "url": "https://backup.qurango.net/radio/abdulmohsen_alqasim"
-    },
-    {
-      "name": "إذاعة علي بن عبدالرحمن الحذيفي",
-      "url": "https://backup.qurango.net/radio/ali_alhuthaifi"
-    },
-    {
-      "name": "إذاعة علي الحذيفي (قالون)",
-      "url": "https://backup.qurango.net/radio/ali_alhuthaifi_qalon"
-    },
-    {
-      "name": "إذاعة عبدالله عواد الجهني",
-      "url": "https://backup.qurango.net/radio/abdullah_aljohany"
-    },
-    {
-      "name": "إذاعة عبدالله المطرود",
-      "url": "https://backup.qurango.net/radio/abdullah_almattrod"
-    },
-    {
-      "name": "إذاعة عبدالله بصفر",
-      "url": "https://backup.qurango.net/radio/abdullah_basfer"
-    },
-    {
-      "name": "إذاعة عبدالله خياط",
-      "url": "https://backup.qurango.net/radio/abdullah_khayyat"
-    },
-    {
-      "name": "إذاعة عبدالمحسن الحارثي",
-      "url": "https://backup.qurango.net/radio/abdulmohsin_alharthy"
-    },
-    {
-      "name": "إذاعة محمد اللحيدان",
-      "url": "https://backup.qurango.net/radio/mohammed_allohaidan"
-    },
-    {
-      "name": "إذاعة محمد جبريل",
-      "url": "https://backup.qurango.net/radio/mohammed_jibreel"
-    },
-    {
-      "name": "إذاعة مصطفى اللاهوني",
-      "url": "https://backup.qurango.net/radio/mustafa_allahoni"
-    },
-    {
-      "name": "إذاعة شيخ أبو بكر الشاطري",
-      "url": "https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri"
-    },
-    {
-      "name": "إذاعة مشاري العفاسي",
-      "url": "https://backup.qurango.net/radio/mishary_alafasi"
-    },
-    {
-      "name": "إذاعة أحمد العجمي",
-      "url": "https://backup.qurango.net/radio/ahmad_alajmy"
-    },
-    {
-      "name": "هزاع البلوشي",
-      "url": "https://backup.qurango.net/radio/hazza"
-    },
-    {
-      "name": "إذاعة ناصر القطامي",
-      "url": "https://backup.qurango.net/radio/nasser_alqatami"
-    },
-    
-    {
-      "name": "إذاعة إبراهيم الأخضر",
-      "url": "https://backup.qurango.net/radio/ibrahim_alakdar"
-    },
-    {
-      "name": "إذاعة أحمد الحواشي",
-      "url": "https://backup.qurango.net/radio/ahmad_alhawashi"
-    },
-    {
-      "name": "إذاعة خالد القحطاني",
-      "url": "https://backup.qurango.net/radio/khaled_alqahtani"
-    },
-    {
-      "name": "إذاعة خليفة الطنيجي",
-      "url": "https://backup.qurango.net/radio/khalifa_altunaiji"
-    },
-    {
-      "name": "إذاعة ياسر القرشي",
-      "url": "https://backup.qurango.net/radio/yasser_alqurashi"
-    },
-    {
-      "name": "إذاعة ياسر المزروعي",
-      "url": "https://backup.qurango.net/radio/yasser_almazroyee"
-    },
-    {
-      "name": "إذاعة وليد النائحي",
-      "url": "https://backup.qurango.net/radio/waleed_alnaehi"
-    },
-    {
-      "name": "إذاعة ناصر العصفور",
-      "url": "https://backup.qurango.net/radio/nasser_alosfor"
-    },
-    {
-      "name": "إذاعة صلاح بو خاطر",
-      "url": "https://backup.qurango.net/radio/slaah_bukhatir"
-    },
-    {
-      "name": "إذاعة صلاح الهاشم",
-      "url": "https://backup.qurango.net/radio/salah_alhashim"
-    },
-    {
-      "name": "إذاعة يوسف الشويعي",
-      "url": "https://backup.qurango.net/radio/yousef_alshoaey"
-    },
-    {
-      "name": "إذاعة عادل الكلباني",
-      "url": "https://backup.qurango.net/radio/adel_alkhalbany"
-    },
-    {
-      "name": "إذاعة بندر بليلة",
-      "url": "https://backup.qurango.net/radio/bandar_balilah"
-    },
-    {
-      "name": "إذاعة فارس عباد",
-      "url": "https://backup.qurango.net/radio/fares_abbad"
-    },
-    {
-      "name": "أحمد طالب بن حميد",
-      "url": "https://backup.qurango.net/radio/a_binhameed"
-    },
-    {
-      "name": "إذاعة عبدالبارئ الثبيتي",
-      "url": "https://backup.qurango.net/radio/abdelbari_altoubayti"
-    },
-    {
-      "name": "إذاعة أحمد صابر",
-      "url": "https://backup.qurango.net/radio/ahmad_saber"
-    },
-    {
-      "name": "إذاعة محمد عبدالكريم",
-      "url": "https://backup.qurango.net/radio/mohammad_abdullkarem"
-    },
-    {
-      "name": "إذاعة محمد عبدالكريم",
-      "url": "https://backup.qurango.net/radio/mohammad_abdullkarem_alasbahani"
-    },
-    {
-      "name": "إذاعة عبدالعزيز الأحمد",
-      "url": "https://backup.qurango.net/radio/abdul_aziz_alahmad"
-    },
-    {
-      "name": "إذاعة عبدالمحسن العبيكان",
-      "url": "https://backup.qurango.net/radio/abdulmohsin_alobaikan"
-    },
-    {
-      "name": "إذاعة عبدالرشيد صوفي",
-      "url": "https://backup.qurango.net/radio/abdulrasheed_soufi_khalaf"
-    },
-    {
-      "name": "إذاعة عبدالرشيد صوفي رواية السوسي",
-      "url": "https://backup.qurango.net/radio/abdulrasheed_soufi_assosi"
-    },
-    {
-      "name": "إذاعة مفتاح السلطني (الدوري عن أبي عمرو)",
-      "url": "https://backup.qurango.net/radio/muftah_alsaltany_aldori_an_abi_amr "
-    },
-    {
-      "name": "إذاعة مفتاح السلطني (الدوري)",
-      "url": "https://backup.qurango.net/radio/muftah_alsaltany_aldorai"
-    },
-    {
-      "name": "إذاعة مفتاح السلطني",
-      "url": "https://backup.qurango.net/radio/muftah_alsaltany"
-    },
-    {
-      "name": "إذاعة مفتاح السلطني (ابن ذكوان عن ابن عامر)",
-      "url": "https://backup.qurango.net/radio/muftah_alsaltany_ibn_thakwan_an_ibn_amr"
-    },
-    {
-      "name": "إذاعة محمد عبدالحكيم سعيد العبدالله (البزي)",
-      "url": "https://backup.qurango.net/radio/mohammad_alabdullah_albizi"
-    },
-    {
-      "name": "إذاعة محمد عبدالحكيم سعيد العبدالله (الدوري)",
-      "url": "https://backup.qurango.net/radio/mohammad_alabdullah_aldorai"
-    },
-    {
-      "name": "إذاعة عبدالرحمن الماجد",
-      "url": "https://backup.qurango.net/radio/abdulrahman_almajed"
-    },
-    {
-      "name": "إذاعة ناصر الماجد",
-      "url": "https://backup.qurango.net/radio/nasser_almajed"
-    },
-    {
-      "name": "إذاعة ماجد الزامل",
-      "url": "https://backup.qurango.net/radio/majed_alzamel"
-    },
-    {
-      "name": "بدر التركي",
-      "url": "https://backup.qurango.net/radio/bader"
-    },
-    {
-      "name": "إذاعة هيثم الجدعاني",
-      "url": "https://backup.qurango.net/radio/hitham_aljadani"
-    },
-    {
-      "name": "إذاعة عبدالله الموسى",
-      "url": "https://backup.qurango.net/radio/abdullah_almousa"
-    },
-    {
-      "name": "إذاعة عبدالله الخلف",
-      "url": "https://backup.qurango.net/radio/abdullah_alkhalaf"
-    },
-    {
-      "name": "إذاعة خالد الجليل",
-      "url": "https://backup.qurango.net/radio/khalid_aljileel"
-    },
-    {
-      "name": "صالح الهبدان",
-      "url": "https://backup.qurango.net/radio/saleh_alhabdan"
-    },
-    {
-      "name": "عبدالله البعيجان",
-      "url": "https://backup.qurango.net/radio/buajan"
-    },
-    {
-      "name": "إذاعة جمعان العصيمي",
-      "url": "https://backup.qurango.net/radio/jamaan_alosaimi"
-    },
-    {
-      "name": "إذاعة معيض الحارثي",
-      "url": "https://backup.qurango.net/radio/moeedh_alharthi"
-    },
-    {
-      "name": "إذاعة ابراهيم الدوسري",
-      "url": "https://backup.qurango.net/radio/ibrahim_aldosari"
-    },
-    {
-      "name": "إذاعة زكي داغستاني",
-      "url": "https://backup.qurango.net/radio/zaki_daghistani"
-    },
-    {
-      "name": "إذاعة شيرزاد عبدالرحمن طاهر",
-      "url": "https://backup.qurango.net/radio/shirazad_taher"
-    },
-    {
-      "name": "إذاعة أكرم العلاقمي",
-      "url": "https://backup.qurango.net/radio/akram_alalaqmi"
-    },
-    {
-      "name": "إذاعة إدريس أبكر",
-      "url": "https://backup.qurango.net/radio/idrees_abkr"
-    },
-    {
-      "name": "إذاعة الزين محمد أحمد",
-      "url": "https://backup.qurango.net/radio/alzain_mohammad_ahmad"
-    },
-    {
-      "name": "إذاعة القارئ ياسين",
-      "url": "https://backup.qurango.net/radio/alqaria_yassen"
-    },
-    {
-      "name": "إذاعة العيون الكوشي",
-      "url": "https://backup.qurango.net/radio/aloyoon_alkoshi"
-    },
-    {
-      "name": "إذاعة عمر القزابري",
-      "url": "https://backup.qurango.net/radio/omar_alqazabri"
-    },
-    {
-      "name": "إذاعة نعمة الحسان",
-      "url": "https://backup.qurango.net/radio/neamah_alhassan"
-    },
-    {
-      "name": "إذاعة يحيى حوا",
-      "url": "https://backup.qurango.net/radio/yahya_hawwa"
-    },
-    {
-      "name": "إذاعة محمد صالح عالم شاه",
-      "url": "https://backup.qurango.net/radio/mohammad_saleh_alim_shah"
-    },
-    {
-      "name": "إذاعة مصطفى رعد العزاوي",
-      "url": "https://backup.qurango.net/radio/mustafa_raad_alazawy"
-    },
-    {
-      "name": "إذاعة ماهر شخاشيرو",
-      "url": "https://backup.qurango.net/radio/maher_shakhashero"
-    },
-    {
-      "name": "إذاعة خالد المهنا",
-      "url": "https://backup.qurango.net/radio/khalid_almohana"
-    },
-    {
-      "name": "إذاعة موسى بلال",
-      "url": "https://backup.qurango.net/radio/mousa_bilal"
-    },
-    {
-      "name": "حاتم فريد الواعر",
-      "url": "https://backup.qurango.net/radio/hatem_fareed_alwaer"
-    },
-    {
-      "name": "إذاعة يوسف بن نوح أحمد",
-      "url": "https://backup.qurango.net/radio/yousef_bin_noah_ahmad"
-    },
-    {
-      "name": "إذاعة عبدالله الكندري",
-      "url": "https://backup.qurango.net/radio/abdullah_alkandari"
-    },
-    {
-      "name": "إذاعة محمد عثمان خان",
-      "url": "https://backup.qurango.net/radio/mohammed_osman_khan"
-    },
-    {
-      "name": "إذاعة الدوكالي محمد العالم",
-      "url": "https://backup.qurango.net/radio/addokali_mohammad_alalim"
-    },
-    {
-      "name": "إذاعة الفاتح محمد الزبير",
-      "url": "https://backup.qurango.net/radio/alfateh_alzubair"
-    },
-    {
-      "name": "إذاعة طارق عبدالغني دعوب",
-      "url": "https://backup.qurango.net/radio/tareq_abdulgani_daawob"
-    },
-    {
-      "name": "إذاعة أحمد ديبان",
-      "url": "https://backup.qurango.net/radio/ahmad_deban"
-    },
-    {
-      "name": "إذاعة محمد الأمين قنيوة",
-      "url": "https://backup.qurango.net/radio/qeniwa"
-    },
-    {
-      "name": "عبدالعزيز سحيم",
-      "url": "https://backup.qurango.net/radio/a_sheim"
-    },
-    
-    {
-      "name": "إذاعة خالد عبدالكافي",
-      "url": "https://backup.qurango.net/radio/khalid_abdulkafi"
-    },
-    {
-      "name": "إذاعة محمود الشيمي",
-      "url": "https://backup.qurango.net/radio/mahmood_alsheimy"
-    },
-    {
-      "name": "إذاعة عادل ريان",
-      "url": "https://backup.qurango.net/radio/adel_ryyan"
-    },
-    {
-      "name": "إذاعة صابر عبدالحكم",
-      "url": "https://backup.qurango.net/radio/saber_abdulhakm"
-    },
-    {
-      "name": "إذاعة سيد رمضان",
-      "url": "https://backup.qurango.net/radio/sayeed_ramadan"
-    },
-    {
-      "name": "إذاعة سهل ياسين",
-      "url": "https://backup.qurango.net/radio/sahl_yassin"
-    },
-    {
-      "name": "إذاعة توفيق الصايغ",
-      "url": "https://backup.qurango.net/radio/tawfeeq_assayegh"
-    },
-    {
-      "name": "إذاعة جمال شاكر عبدالله",
-      "url": "https://backup.qurango.net/radio/jamal_shaker_abdullah"
-    },
-    {
-      "name": "إذاعة علي حجاج السويسي",
-      "url": "https://backup.qurango.net/radio/ali_hajjaj_alsouasi"
-    },
-    {
-      "name": "إذاعة عماد زهير حافظ",
-      "url": "https://backup.qurango.net/radio/emad_hafez"
-    },
-    {
-      "name": "إذاعة نبيل الرفاعي",
-      "url": "https://backup.qurango.net/radio/nabil_al_rifay"
-    },
-    {
-      "name": "إذاعة هاني الرفاعي",
-      "url": "https://backup.qurango.net/radio/hani_arrifai"
-    },
-    {
-      "name": "إذاعة محمود الرفاعي",
-      "url": "https://backup.qurango.net/radio/mahmood_al_rifai"
-    },
-    {
-      "name": "إذاعة محمد رشاد الشريف",
-      "url": "https://backup.qurango.net/radio/mohammad_rashad_alshareef"
-    },
-    {
-      "name": "إذاعة أحمد خضر الطرابلسي",
-      "url": "https://backup.qurango.net/radio/ahmad_khader_altarabulsi"
-    },
-    {
-      "name": "إذاعة أحمد الطرابلسي",
-      "url": "https://backup.qurango.net/radio/ahmed_altrabulsi"
-    },
-    {
-      "name": "إذاعة أحمد عامر",
-      "url": "https://backup.qurango.net/radio/ahmed_amer"
-    },
-    {
-      "name": "إذاعة أحمد خليل شاهين",
-      "url": "https://backup.qurango.net/radio/ahmad_shaheen"
-    },
-    {
-      "name": "أذاعة محمد أبوسنينة",
-      "url": "https://backup.qurango.net/radio/sneineh"
-    },
-    {
-      "name": "إذاعة عبدالرحمن الشحات",
-      "url": "https://backup.qurango.net/radio/a_alshahhat"
-    },
-    
-        {
-      "name": "إذاعة --تفسير القران الكريم--",
-      "url": "https://backup.qurango.net/radio/tafseer"
-    },
-    {
-      "name": "تفسير القران الكريم-الخلاصة من تفسير الطبري",
-      "url": "https://backup.qurango.net/radio/tabri"
-    },
-    {
-      "name": "المختصر في تفسير القرآن الكريم",
-      "url": "https://backup.qurango.net/radio/mukhtasartafsir"
-    },
-    {
-      "name": "تفسير غريب القرآن",
-      "url": "https://backup.qurango.net/radio/gareeb-quran"
-    },
-    {
-      "name": "في ظلال السيرة النبوية - 400 حلقة عن سيرة نبينا محمد صلى الله عليه وسلم",
-      "url": "https://backup.qurango.net/radio/fi_zilal_alsiyra"
-    },
-    {
-      "name": "المختصر في السيرة النبوية",
-      "url": "https://backup.qurango.net/radio/almukhtasar_fi_alsiyra"
-    },
-    {
-      "name": "***قصص الأنبياء***",
-      "url": "https://backup.qurango.net/radio/alanbiya"
-    },
-    {
-      "name": "---إذاعة صور من حياة الصحابة والتابعين رضوان الله عليهم---",
-      "url": "https://backup.qurango.net/radio/sahabah"
-    },
-    {
-      "name": "رياض الصالحين",
-      "url": "https://backup.qurango.net/radio/riyad"
-    },
-    {
-      "name": "صحيح البخاري",
-      "url": "https://backup.qurango.net/radio/saheh-bokharee"
-    },
-    {
-      "name": "صحيح مسلم",
-      "url": "https://backup.qurango.net/radio/saheh-muslim"
-    },
-    {
-      "name": "كتاب الاختيارات الفقهية في مسائل العبادات والمعاملات",
-      "url": "https://backup.qurango.net/radio/alaikhtiarat_alfiqhayh_bin_baz"
-    },
-    {
-      "name": "فضل شهر رمضان",
-      "url": "https://backup.qurango.net/radio/ramadan"
-    },
-    {
-      "name": "إذاعة الفتاوى العامة",
-      "url": "https://backup.qurango.net/radio/fatwa"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الأوردية - عبدالباسط عبدالصمد",
-      "url": "https://backup.qurango.net/radio/translation_quran_urdu_basit"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الأوردية",
-      "url": "https://backup.qurango.net/radio/translation_quran_urdu_sds_shur"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الأوردية",
-      "url": "https://backup.qurango.net/radio/translation_quran_urdu_minsh"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الإنجليزية",
-      "url": "https://backup.qurango.net/radio/translation_quran_english_basit"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الإنجليزية",
-      "url": "https://backup.qurango.net/radio/translation_quran_english_bsfr"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الإنجليزية -ترجمة والك-",
-      "url": "https://backup.qurango.net/radio/translation_quran_english_walk_basit"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الفرنسية",
-      "url": "https://backup.qurango.net/radio/translation_quran_french"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الألمانية",
-      "url": "https://backup.qurango.net/radio/translation_quran_german"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الإسبانية",
-      "url": "https://backup.qurango.net/radio/translation_quran_spanish_afs"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة البرتغالية",
-      "url": "https://backup.qurango.net/radio/translation_quran_portuguese"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة التركية",
-      "url": "https://backup.qurango.net/radio/translation_quran_turkish"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الروسية",
-      "url": "https://backup.qurango.net/radio/translation_quran_Russia"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الصينية",
-      "url": "https://backup.qurango.net/radio/translation_quran_chinese"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الفارسية",
-      "url": "https://backup.qurango.net/radio/translation_quran_farsi"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الكردية",
-      "url": "https://backup.qurango.net/radio/translation_quran_kurdish"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة البوسنية",
-      "url": "https://backup.qurango.net/radio/translation_quran_bosnia"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الألبانية",
-      "url": "https://backup.qurango.net/radio/translation_quran_albanian"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الأمازيغية",
-      "url": "https://backup.qurango.net/radio/translation_quran_tamazight"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الهوسا",
-      "url": "https://backup.qurango.net/radio/Translation_Quran_Hausa"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة الكورية",
-      "url": "https://backup.qurango.net/radio/translation_quran_Korean"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة المجرية",
-      "url": "https://backup.qurango.net/radio/translation_quran_hungarian"
-    },
-    {
-      "name": "ترجمة معاني القرآن باللغة اليونانية",
-      "url": "https://backup.qurango.net/radio/translation_quran_greek"
-    }
-  ]
+ "stations": [
+  {
+   "name": "إذاعة القرآن الكريم - القاهرة (بث مباشر)",
+   "url": "https://stream.radiojar.com/8s5u5tpdtwzuv",
+   "name_en": "Holy Quran Radio – Cairo (Live)"
+  },
+  {
+   "name": "إذاعة القرآن الكريم - مكة",
+   "url": "https://backup.qurango.net/radio/maher",
+   "name_en": "Holy Quran Radio – Makkah"
+  },
+  {
+   "name": "إذاعة القرآن الكريم - الشارقة",
+   "url": "https://l3.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio",
+   "fallbacks": [
+    "https://svs.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio",
+    "https://quran-stream-proxy.solimananas2012.workers.dev/smcquranlive/quranradiolive/playlist.m3u8",
+    "https://svs.itworkscdn.net/smcquranlive/quranradiolive/playlist.m3u8"
+   ],
+   "name_en": "Holy Quran Radio – Sharjah"
+  },
+  {
+   "name": "-الإذاعة العامة - اذاعة متنوعة لمختلف القراء",
+   "url": "https://backup.qurango.net/radio/mix",
+   "name_en": "General Radio – Various Reciters"
+  },
+  {
+   "name": "إذاعة مصطفى إسماعيل",
+   "url": "https://backup.qurango.net/radio/mustafa_ismail",
+   "name_en": "Mustafa Ismail"
+  },
+  {
+   "name": "إذاعة -تلاوات خاشعة-",
+   "url": "https://backup.qurango.net/radio/salma",
+   "name_en": "Humble Recitations Radio"
+  },
+  {
+   "name": "إذاعة الرقية الشرعية",
+   "url": "https://backup.qurango.net/radio/roqiah",
+   "name_en": "Ruqyah Radio"
+  },
+  {
+   "name": "أذكار الصباح",
+   "url": "https://backup.qurango.net/radio/athkar_sabah",
+   "name_en": "Morning Adhkar"
+  },
+  {
+   "name": "أذكار المساء",
+   "url": "https://backup.qurango.net/radio/athkar_masa",
+   "name_en": "Evening Adhkar"
+  },
+  {
+   "name": "إذاعة ---سورة البقرة - لعدد من القراء---",
+   "url": "https://backup.qurango.net/radio/albaqarah",
+   "name_en": "Surah Al-Baqarah – Various Reciters"
+  },
+  {
+   "name": "-تراتيل قصيرة متميزة-",
+   "url": "https://backup.qurango.net/radio/tarateel",
+   "name_en": "Short Selected Recitations"
+  },
+  {
+   "name": "إذاعة عبدالباسط عبدالصمد (ترتيل)",
+   "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad",
+   "name_en": "Abdul Basit Abdul Samad (Murattal)"
+  },
+  {
+   "name": "إذاعة محمد صديق المنشاوي (تجويد)",
+   "url": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi_mojawwad",
+   "name_en": "Mohamed Siddiq Al-Minshawi (Mujawwad)"
+  },
+  {
+   "name": "إذاعة محمود خليل الحصري (ترتيل)",
+   "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary",
+   "name_en": "Mahmoud Khalil Al-Hussary (Murattal)"
+  },
+  {
+   "name": "إذاعة محمود خليل الحصري (تجويد)",
+   "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary_mojawwad",
+   "name_en": "Mahmoud Khalil Al-Hussary (Mujawwad)"
+  },
+  {
+   "name": "إذاعة محمود علي البنا (تجويد)",
+   "url": "https://backup.qurango.net/radio/mahmoud_ali__albanna_mojawwad",
+   "name_en": "Mahmoud Ali Al-Banna (Mujawwad)"
+  },
+  {
+   "name": "إذاعة محمد الطبلاوي",
+   "url": "https://backup.qurango.net/radio/mohammad_altablaway",
+   "name_en": "Mohammed Al-Tablawi"
+  },
+  {
+   "name": "إذاعة أحمد نعينع",
+   "url": "https://backup.qurango.net/radio/ahmad_nauina",
+   "name_en": "Ahmad Nuaina"
+  },
+  {
+   "name": "إذاعة عبدالرحمن السديس",
+   "url": "https://backup.qurango.net/radio/abdulrahman_alsudaes",
+   "name_en": "Abdul Rahman Al-Sudais"
+  },
+  {
+   "name": "إذاعة ماهر المعيقلي",
+   "url": "https://backup.qurango.net/radio/maher",
+   "name_en": "Maher Al-Muaiqly"
+  },
+  {
+   "name": "إذاعة ياسر الدوسري",
+   "url": "https://backup.qurango.net/radio/yasser_aldosari",
+   "name_en": "Yasser Al-Dosari"
+  },
+  {
+   "name": "إذاعة محمد أيوب - قراءة مميزة",
+   "url": "https://backup.qurango.net/radio/ayyoub2",
+   "name_en": "Mohammed Ayyoub – Special Recitation"
+  },
+  {
+   "name": "إذاعة صلاح البدير",
+   "url": "https://backup.qurango.net/radio/salah_albudair",
+   "name_en": "Salah Al-Budair"
+  },
+  {
+   "name": "إذاعة عبدالمحسن القاسم",
+   "url": "https://backup.qurango.net/radio/abdulmohsen_alqasim",
+   "name_en": "Abdul Mohsen Al-Qasim"
+  },
+  {
+   "name": "إذاعة علي بن عبدالرحمن الحذيفي",
+   "url": "https://backup.qurango.net/radio/ali_alhuthaifi",
+   "name_en": "Ali bin Abdul Rahman Al-Hudhaify"
+  },
+  {
+   "name": "إذاعة عبدالله المطرود",
+   "url": "https://backup.qurango.net/radio/abdullah_almattrod",
+   "name_en": "Abdullah Al-Matroud"
+  },
+  {
+   "name": "إذاعة محمد اللحيدان",
+   "url": "https://backup.qurango.net/radio/mohammed_allohaidan",
+   "name_en": "Mohammed Al-Luhaidan"
+  },
+  {
+   "name": "إذاعة مصطفى اللاهوني",
+   "url": "https://backup.qurango.net/radio/mustafa_allahoni",
+   "name_en": "Mustafa Al-Lahuni"
+  },
+  {
+   "name": "إذاعة شيخ أبو بكر الشاطري",
+   "url": "https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri",
+   "name_en": "Sheikh Abu Bakr Al-Shatri"
+  },
+  {
+   "name": "إذاعة مشاري العفاسي",
+   "url": "https://backup.qurango.net/radio/mishary_alafasi",
+   "name_en": "Mishary Alafasy"
+  },
+  {
+   "name": "إذاعة أحمد العجمي",
+   "url": "https://backup.qurango.net/radio/ahmad_alajmy",
+   "name_en": "Ahmad Al-Ajmi"
+  },
+  {
+   "name": "إذاعة ناصر القطامي",
+   "url": "https://backup.qurango.net/radio/nasser_alqatami",
+   "name_en": "Nasser Al-Qatami"
+  },
+  {
+   "name": "إذاعة وليد النائحي",
+   "url": "https://backup.qurango.net/radio/waleed_alnaehi",
+   "name_en": "Waleed Al-Naehi"
+  },
+  {
+   "name": "إذاعة صلاح بو خاطر",
+   "url": "https://backup.qurango.net/radio/slaah_bukhatir",
+   "name_en": "Salah Bukhatir"
+  },
+  {
+   "name": "إذاعة صلاح الهاشم",
+   "url": "https://backup.qurango.net/radio/salah_alhashim",
+   "name_en": "Salah Al-Hashim"
+  },
+  {
+   "name": "إذاعة يوسف الشويعي",
+   "url": "https://backup.qurango.net/radio/yousef_alshoaey",
+   "name_en": "Yousef Al-Shuwai'i"
+  },
+  {
+   "name": "إذاعة بندر بليلة",
+   "url": "https://backup.qurango.net/radio/bandar_balilah",
+   "name_en": "Bandar Baleela"
+  },
+  {
+   "name": "إذاعة فارس عباد",
+   "url": "https://backup.qurango.net/radio/fares_abbad",
+   "name_en": "Fares Abbad"
+  },
+  {
+   "name": "أحمد طالب بن حميد",
+   "url": "https://backup.qurango.net/radio/a_binhameed",
+   "name_en": "Ahmad Talib bin Humaid"
+  },
+  {
+   "name": "إذاعة عبدالبارئ الثبيتي",
+   "url": "https://backup.qurango.net/radio/abdelbari_altoubayti",
+   "name_en": "Abdul Bari Al-Thubaiti"
+  },
+  {
+   "name": "إذاعة أحمد صابر",
+   "url": "https://backup.qurango.net/radio/ahmad_saber",
+   "name_en": "Ahmad Saber"
+  },
+  {
+   "name": "إذاعة محمد عبدالكريم",
+   "url": "https://backup.qurango.net/radio/mohammad_abdullkarem",
+   "name_en": "Mohammed Abdul Karim"
+  },
+  {
+   "name": "إذاعة عبدالعزيز الأحمد",
+   "url": "https://backup.qurango.net/radio/abdul_aziz_alahmad",
+   "name_en": "Abdul Aziz Al-Ahmad"
+  },
+  {
+   "name": "إذاعة عبدالمحسن العبيكان",
+   "url": "https://backup.qurango.net/radio/abdulmohsin_alobaikan",
+   "name_en": "Abdul Mohsen Al-Obaikan"
+  },
+  {
+   "name": "إذاعة عبدالرشيد صوفي",
+   "url": "https://backup.qurango.net/radio/abdulrasheed_soufi_khalaf",
+   "name_en": "Abdul Rasheed Sufi"
+  },
+  {
+   "name": "إذاعة عبدالرشيد صوفي رواية السوسي",
+   "url": "https://backup.qurango.net/radio/abdulrasheed_soufi_assosi",
+   "name_en": "Abdul Rasheed Sufi (Al-Susi)"
+  },
+  {
+   "name": "إذاعة مفتاح السلطني (الدوري عن أبي عمرو)",
+   "url": "https://backup.qurango.net/radio/muftah_alsaltany_aldori_an_abi_amr ",
+   "name_en": "Muftah Al-Sultani (Al-Duri 'an Abi Amr)"
+  },
+  {
+   "name": "إذاعة مفتاح السلطني (الدوري)",
+   "url": "https://backup.qurango.net/radio/muftah_alsaltany_aldorai",
+   "name_en": "Muftah Al-Sultani (Al-Duri)"
+  },
+  {
+   "name": "إذاعة مفتاح السلطني (ابن ذكوان عن ابن عامر)",
+   "url": "https://backup.qurango.net/radio/muftah_alsaltany_ibn_thakwan_an_ibn_amr",
+   "name_en": "Muftah Al-Sultani (Ibn Dhakwan)"
+  },
+  {
+   "name": "إذاعة محمد عبدالحكيم سعيد العبدالله (البزي)",
+   "url": "https://backup.qurango.net/radio/mohammad_alabdullah_albizi",
+   "name_en": "Mohammed Abdul Hakim Al-Abdullah (Al-Bazzi)"
+  },
+  {
+   "name": "إذاعة محمد عبدالحكيم سعيد العبدالله (الدوري)",
+   "url": "https://backup.qurango.net/radio/mohammad_alabdullah_aldorai",
+   "name_en": "Mohammed Abdul Hakim Al-Abdullah (Al-Duri)"
+  },
+  {
+   "name": "إذاعة ناصر الماجد",
+   "url": "https://backup.qurango.net/radio/nasser_almajed",
+   "name_en": "Nasser Al-Majid"
+  },
+  {
+   "name": "إذاعة هيثم الجدعاني",
+   "url": "https://backup.qurango.net/radio/hitham_aljadani",
+   "name_en": "Haitham Al-Jad'ani"
+  },
+  {
+   "name": "إذاعة خالد الجليل",
+   "url": "https://backup.qurango.net/radio/khalid_aljileel",
+   "name_en": "Khalid Al-Jalil"
+  },
+  {
+   "name": "إذاعة معيض الحارثي",
+   "url": "https://backup.qurango.net/radio/moeedh_alharthi",
+   "name_en": "Mu'eedh Al-Harthi"
+  },
+  {
+   "name": "إذاعة زكي داغستاني",
+   "url": "https://backup.qurango.net/radio/zaki_daghistani",
+   "name_en": "Zaki Daghestani"
+  },
+  {
+   "name": "إذاعة شيرزاد عبدالرحمن طاهر",
+   "url": "https://backup.qurango.net/radio/shirazad_taher",
+   "name_en": "Sherzad Abdul Rahman Taher"
+  },
+  {
+   "name": "إذاعة أكرم العلاقمي",
+   "url": "https://backup.qurango.net/radio/akram_alalaqmi",
+   "name_en": "Akram Al-Alaqmi"
+  },
+  {
+   "name": "إذاعة إدريس أبكر",
+   "url": "https://backup.qurango.net/radio/idrees_abkr",
+   "name_en": "Idrees Abkar"
+  },
+  {
+   "name": "إذاعة الزين محمد أحمد",
+   "url": "https://backup.qurango.net/radio/alzain_mohammad_ahmad",
+   "name_en": "Al-Zain Mohammad Ahmad"
+  },
+  {
+   "name": "إذاعة القارئ ياسين",
+   "url": "https://backup.qurango.net/radio/alqaria_yassen",
+   "name_en": "Al-Qari Yaseen"
+  },
+  {
+   "name": "إذاعة عمر القزابري",
+   "url": "https://backup.qurango.net/radio/omar_alqazabri",
+   "name_en": "Omar Al-Qazabri"
+  },
+  {
+   "name": "إذاعة نعمة الحسان",
+   "url": "https://backup.qurango.net/radio/neamah_alhassan",
+   "name_en": "Ni'mah Al-Hassan"
+  },
+  {
+   "name": "إذاعة يحيى حوا",
+   "url": "https://backup.qurango.net/radio/yahya_hawwa",
+   "name_en": "Yahya Hawwa"
+  },
+  {
+   "name": "إذاعة محمد صالح عالم شاه",
+   "url": "https://backup.qurango.net/radio/mohammad_saleh_alim_shah",
+   "name_en": "Mohammad Saleh Alim Shah"
+  },
+  {
+   "name": "إذاعة مصطفى رعد العزاوي",
+   "url": "https://backup.qurango.net/radio/mustafa_raad_alazawy",
+   "name_en": "Mustafa Raad Al-Azzawi"
+  },
+  {
+   "name": "إذاعة ماهر شخاشيرو",
+   "url": "https://backup.qurango.net/radio/maher_shakhashero",
+   "name_en": "Maher Shakhashero"
+  },
+  {
+   "name": "إذاعة خالد المهنا",
+   "url": "https://backup.qurango.net/radio/khalid_almohana",
+   "name_en": "Khalid Al-Muhanna"
+  },
+  {
+   "name": "إذاعة موسى بلال",
+   "url": "https://backup.qurango.net/radio/mousa_bilal",
+   "name_en": "Musa Bilal"
+  },
+  {
+   "name": "إذاعة عبدالله الكندري",
+   "url": "https://backup.qurango.net/radio/abdullah_alkandari",
+   "name_en": "Abdullah Al-Kandari"
+  },
+  {
+   "name": "إذاعة محمد عثمان خان",
+   "url": "https://backup.qurango.net/radio/mohammed_osman_khan",
+   "name_en": "Mohammed Othman Khan"
+  },
+  {
+   "name": "إذاعة الدوكالي محمد العالم",
+   "url": "https://backup.qurango.net/radio/addokali_mohammad_alalim",
+   "name_en": "Al-Dukali Mohammad Al-Alem"
+  },
+  {
+   "name": "إذاعة الفاتح محمد الزبير",
+   "url": "https://backup.qurango.net/radio/alfateh_alzubair",
+   "name_en": "Al-Fateh Mohammad Al-Zubair"
+  },
+  {
+   "name": "إذاعة طارق عبدالغني دعوب",
+   "url": "https://backup.qurango.net/radio/tareq_abdulgani_daawob",
+   "name_en": "Tareq Abdul Ghani Daawob"
+  },
+  {
+   "name": "إذاعة أحمد ديبان",
+   "url": "https://backup.qurango.net/radio/ahmad_deban",
+   "name_en": "Ahmad Deeban"
+  },
+  {
+   "name": "إذاعة محمد الأمين قنيوة",
+   "url": "https://backup.qurango.net/radio/qeniwa",
+   "name_en": "Mohammed Al-Amin Qaniwa"
+  },
+  {
+   "name": "عبدالعزيز سحيم",
+   "url": "https://backup.qurango.net/radio/a_sheim",
+   "name_en": "Abdul Aziz Suhaim"
+  },
+  {
+   "name": "إذاعة خالد عبدالكافي",
+   "url": "https://backup.qurango.net/radio/khalid_abdulkafi",
+   "name_en": "Khalid Abdul Kafi"
+  },
+  {
+   "name": "إذاعة محمود الشيمي",
+   "url": "https://backup.qurango.net/radio/mahmood_alsheimy",
+   "name_en": "Mahmoud Al-Shimi"
+  },
+  {
+   "name": "إذاعة صابر عبدالحكم",
+   "url": "https://backup.qurango.net/radio/saber_abdulhakm",
+   "name_en": "Saber Abdul Hakam"
+  },
+  {
+   "name": "إذاعة سيد رمضان",
+   "url": "https://backup.qurango.net/radio/sayeed_ramadan",
+   "name_en": "Sayed Ramadan"
+  },
+  {
+   "name": "إذاعة سهل ياسين",
+   "url": "https://backup.qurango.net/radio/sahl_yassin",
+   "name_en": "Sahl Yaseen"
+  },
+  {
+   "name": "إذاعة توفيق الصايغ",
+   "url": "https://backup.qurango.net/radio/tawfeeq_assayegh",
+   "name_en": "Tawfeeq Al-Sayegh"
+  },
+  {
+   "name": "إذاعة جمال شاكر عبدالله",
+   "url": "https://backup.qurango.net/radio/jamal_shaker_abdullah",
+   "name_en": "Jamal Shaker Abdullah"
+  },
+  {
+   "name": "إذاعة علي حجاج السويسي",
+   "url": "https://backup.qurango.net/radio/ali_hajjaj_alsouasi",
+   "name_en": "Ali Hajjaj Al-Suwaisi"
+  },
+  {
+   "name": "إذاعة عماد زهير حافظ",
+   "url": "https://backup.qurango.net/radio/emad_hafez",
+   "name_en": "Imad Zuhair Hafez"
+  },
+  {
+   "name": "إذاعة هاني الرفاعي",
+   "url": "https://backup.qurango.net/radio/hani_arrifai",
+   "name_en": "Hani Al-Rifai"
+  },
+  {
+   "name": "إذاعة محمود الرفاعي",
+   "url": "https://backup.qurango.net/radio/mahmood_al_rifai",
+   "name_en": "Mahmoud Al-Rifai"
+  },
+  {
+   "name": "إذاعة محمد رشاد الشريف",
+   "url": "https://backup.qurango.net/radio/mohammad_rashad_alshareef",
+   "name_en": "Mohammed Rashad Al-Sharif"
+  },
+  {
+   "name": "إذاعة أحمد خضر الطرابلسي",
+   "url": "https://backup.qurango.net/radio/ahmad_khader_altarabulsi",
+   "name_en": "Ahmad Khader Al-Tarabulsi"
+  },
+  {
+   "name": "إذاعة أحمد الطرابلسي",
+   "url": "https://backup.qurango.net/radio/ahmed_altrabulsi",
+   "name_en": "Ahmed Al-Tarabulsi"
+  },
+  {
+   "name": "إذاعة أحمد خليل شاهين",
+   "url": "https://backup.qurango.net/radio/ahmad_shaheen",
+   "name_en": "Ahmad Khalil Shaheen"
+  },
+  {
+   "name": "أذاعة محمد أبوسنينة",
+   "url": "https://backup.qurango.net/radio/sneineh",
+   "name_en": "Mohammed Abu Snaineh"
+  },
+  {
+   "name": "إذاعة --تفسير القران الكريم--",
+   "url": "https://backup.qurango.net/radio/tafseer",
+   "name_en": "Holy Quran Tafsir"
+  },
+  {
+   "name": "تفسير القران الكريم-الخلاصة من تفسير الطبري",
+   "url": "https://backup.qurango.net/radio/tabri",
+   "name_en": "Quran Tafsir – Summary of Al-Tabari"
+  },
+  {
+   "name": "المختصر في تفسير القرآن الكريم",
+   "url": "https://backup.qurango.net/radio/mukhtasartafsir",
+   "name_en": "Concise Quran Tafsir"
+  },
+  {
+   "name": "تفسير غريب القرآن",
+   "url": "https://backup.qurango.net/radio/gareeb-quran",
+   "name_en": "Tafsir of Quran's Rare Words"
+  },
+  {
+   "name": "المختصر في السيرة النبوية",
+   "url": "https://backup.qurango.net/radio/almukhtasar_fi_alsiyra",
+   "name_en": "Concise Prophetic Biography"
+  },
+  {
+   "name": "***قصص الأنبياء***",
+   "url": "https://backup.qurango.net/radio/alanbiya",
+   "name_en": "Stories of the Prophets"
+  },
+  {
+   "name": "---إذاعة صور من حياة الصحابة والتابعين رضوان الله عليهم---",
+   "url": "https://backup.qurango.net/radio/sahabah",
+   "name_en": "Lives of the Companions"
+  },
+  {
+   "name": "رياض الصالحين",
+   "url": "https://backup.qurango.net/radio/riyad",
+   "name_en": "Riyad As-Salihin"
+  },
+  {
+   "name": "صحيح البخاري",
+   "url": "https://backup.qurango.net/radio/saheh-bokharee",
+   "name_en": "Sahih Al-Bukhari"
+  },
+  {
+   "name": "كتاب الاختيارات الفقهية في مسائل العبادات والمعاملات",
+   "url": "https://backup.qurango.net/radio/alaikhtiarat_alfiqhayh_bin_baz",
+   "name_en": "Jurisprudential Choices (Fiqh)"
+  },
+  {
+   "name": "فضل شهر رمضان",
+   "url": "https://backup.qurango.net/radio/ramadan",
+   "name_en": "Virtues of Ramadan"
+  },
+  {
+   "name": "إذاعة الفتاوى العامة",
+   "url": "https://backup.qurango.net/radio/fatwa",
+   "name_en": "General Fatwas"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الأوردية - عبدالباسط عبدالصمد",
+   "url": "https://backup.qurango.net/radio/translation_quran_urdu_basit",
+   "name_en": "Quran Translation – Urdu (Abdul Basit)"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الأوردية - السديس والشريم",
+   "url": "https://backup.qurango.net/radio/translation_quran_urdu_sds_shur",
+   "name_en": "Quran Translation – Urdu (Al-Sudais & Al-Shuraim)"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الأوردية - المنشاوي",
+   "url": "https://backup.qurango.net/radio/translation_quran_urdu_minsh",
+   "name_en": "Quran Translation – Urdu (Al-Minshawi)"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الإنجليزية - عبدالباسط عبدالصمد",
+   "url": "https://backup.qurango.net/radio/translation_quran_english_basit",
+   "name_en": "Quran Translation – English (Abdul Basit)"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الإنجليزية - عبدالله بصفر",
+   "url": "https://backup.qurango.net/radio/translation_quran_english_bsfr",
+   "name_en": "Quran Translation – English (Abdullah Basfar)"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الإنجليزية -ترجمة والك-",
+   "url": "https://backup.qurango.net/radio/translation_quran_english_walk_basit",
+   "name_en": "Quran Translation – English (Walk)"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الفرنسية",
+   "url": "https://backup.qurango.net/radio/translation_quran_french",
+   "name_en": "Quran Translation – French"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة البرتغالية",
+   "url": "https://backup.qurango.net/radio/translation_quran_portuguese",
+   "name_en": "Quran Translation – Portuguese"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الفارسية",
+   "url": "https://backup.qurango.net/radio/translation_quran_farsi",
+   "name_en": "Quran Translation – Persian"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الألبانية",
+   "url": "https://backup.qurango.net/radio/translation_quran_albanian",
+   "name_en": "Quran Translation – Albanian"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الأمازيغية",
+   "url": "https://backup.qurango.net/radio/translation_quran_tamazight",
+   "name_en": "Quran Translation – Amazigh"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الهوسا",
+   "url": "https://backup.qurango.net/radio/Translation_Quran_Hausa",
+   "name_en": "Quran Translation – Hausa"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة المجرية",
+   "url": "https://backup.qurango.net/radio/translation_quran_hungarian",
+   "name_en": "Quran Translation – Hungarian"
+  },
+  {
+   "name": "إذاعة تكبيرات العيد",
+   "url": "https://qurango.net/radio/eid",
+   "name_en": "Eid Takbeerat"
+  },
+  {
+   "name": "آيات السكينة",
+   "url": "https://qurango.net/radio/sakeenah",
+   "name_en": "Verses of Tranquility"
+  },
+  {
+   "name": "سورة الملك",
+   "url": "https://qurango.net/radio/Surah_Al-Mulk",
+   "name_en": "Surah Al-Mulk"
+  },
+  {
+   "name": "إذاعة عبدالباسط عبدالصمد (تجويد)",
+   "url": "https://qurango.net/radio/abdulbasit_abdulsamad_mojawwad",
+   "name_en": "Abdul Basit Abdul Samad (Mujawwad)"
+  },
+  {
+   "name": "إذاعة عبدالباسط عبدالصمد (ورش)",
+   "url": "https://qurango.net/radio/abdulbasit_abdulsamad_warsh",
+   "name_en": "Abdul Basit Abdul Samad (Warsh)"
+  },
+  {
+   "name": "إذاعة محمد صديق المنشاوي (ترتيل)",
+   "url": "https://qurango.net/radio/mohammed_siddiq_alminshawi",
+   "name_en": "Mohamed Siddiq Al-Minshawi (Murattal)"
+  },
+  {
+   "name": "إذاعة محمود خليل الحصري (ورش)",
+   "url": "https://qurango.net/radio/mahmoud_khalil_alhussary_warsh",
+   "name_en": "Mahmoud Khalil Al-Hussary (Warsh)"
+  },
+  {
+   "name": "إذاعة محمود علي البنا (ترتيل)",
+   "url": "https://qurango.net/radio/mahmoud_ali__albanna",
+   "name_en": "Mahmoud Ali Al-Banna (Murattal)"
+  },
+  {
+   "name": "إذاعة سعود الشريم",
+   "url": "https://qurango.net/radio/saud_alshuraim",
+   "name_en": "Saud Al-Shuraim"
+  },
+  {
+   "name": "إذاعة علي جابر",
+   "url": "https://qurango.net/radio/ali_jaber",
+   "name_en": "Ali Jaber"
+  },
+  {
+   "name": "إذاعة محمد أيوب",
+   "url": "https://qurango.net/radio/mohammed_ayyub",
+   "name_en": "Mohammed Ayyoub"
+  },
+  {
+   "name": "إذاعة سعد الغامدي",
+   "url": "https://qurango.net/radio/saad_alghamdi",
+   "name_en": "Saad Al-Ghamdi"
+  },
+  {
+   "name": "إذاعة علي الحذيفي (قالون)",
+   "url": "https://qurango.net/radio/ali_alhuthaifi_qalon",
+   "name_en": "Ali Al-Hudhaify (Qalun)"
+  },
+  {
+   "name": "إذاعة عبدالله عواد الجهني",
+   "url": "https://qurango.net/radio/abdullah_aljohany",
+   "name_en": "Abdullah Awad Al-Juhany"
+  },
+  {
+   "name": "إذاعة عبدالله بصفر",
+   "url": "https://qurango.net/radio/abdullah_basfer",
+   "name_en": "Abdullah Basfar"
+  },
+  {
+   "name": "إذاعة عبدالله خياط",
+   "url": "https://qurango.net/radio/abdullah_khayyat",
+   "name_en": "Abdullah Khayyat"
+  },
+  {
+   "name": "إذاعة عبدالمحسن الحارثي",
+   "url": "https://qurango.net/radio/abdulmohsin_alharthy",
+   "name_en": "Abdul Mohsen Al-Harthi"
+  },
+  {
+   "name": "إذاعة محمد جبريل",
+   "url": "https://qurango.net/radio/mohammed_jibreel",
+   "name_en": "Muhammad Jibreel"
+  },
+  {
+   "name": "هزاع البلوشي",
+   "url": "https://qurango.net/radio/hazza",
+   "name_en": "Hazza Al-Balushi"
+  },
+  {
+   "name": "إذاعة إبراهيم الأخضر",
+   "url": "https://qurango.net/radio/ibrahim_alakdar",
+   "name_en": "Ibrahim Al-Akhdar"
+  },
+  {
+   "name": "إذاعة أحمد الحواشي",
+   "url": "https://qurango.net/radio/ahmad_alhawashi",
+   "name_en": "Ahmad Al-Hawashi"
+  },
+  {
+   "name": "إذاعة خالد القحطاني",
+   "url": "https://qurango.net/radio/khaled_alqahtani",
+   "name_en": "Khaled Al-Qahtani"
+  },
+  {
+   "name": "إذاعة خليفة الطنيجي",
+   "url": "https://qurango.net/radio/khalifa_altunaiji",
+   "name_en": "Khalifa Al-Tunaiji"
+  },
+  {
+   "name": "إذاعة ياسر القرشي",
+   "url": "https://qurango.net/radio/yasser_alqurashi",
+   "name_en": "Yasser Al-Qurashi"
+  },
+  {
+   "name": "إذاعة ياسر المزروعي",
+   "url": "https://qurango.net/radio/yasser_almazroyee",
+   "name_en": "Yasser Al-Mazroyee"
+  },
+  {
+   "name": "إذاعة ناصر العصفور",
+   "url": "https://qurango.net/radio/nasser_alosfor",
+   "name_en": "Nasser Al-Osfor"
+  },
+  {
+   "name": "إذاعة عادل الكلباني",
+   "url": "https://qurango.net/radio/adel_alkhalbany",
+   "name_en": "Adel Al-Kalbani"
+  },
+  {
+   "name": "إذاعة محمد عبدالكريم الأصبهاني",
+   "url": "https://qurango.net/radio/mohammad_abdullkarem_alasbahani",
+   "name_en": "Mohammed Abdul Karim Al-Isbahani"
+  },
+  {
+   "name": "إذاعة عبدالرحمن الماجد",
+   "url": "https://qurango.net/radio/abdulrahman_almajed",
+   "name_en": "Abdul Rahman Al-Majid"
+  },
+  {
+   "name": "إذاعة ماجد الزامل",
+   "url": "https://qurango.net/radio/majed_alzamel",
+   "name_en": "Majid Al-Zamel"
+  },
+  {
+   "name": "بدر التركي",
+   "url": "https://qurango.net/radio/bader",
+   "name_en": "Bader Al-Turki"
+  },
+  {
+   "name": "إذاعة عبدالله الموسى",
+   "url": "https://qurango.net/radio/abdullah_almousa",
+   "name_en": "Abdullah Al-Mousa"
+  },
+  {
+   "name": "إذاعة عبدالله الخلف",
+   "url": "https://qurango.net/radio/abdullah_alkhalaf",
+   "name_en": "Abdullah Al-Khalaf"
+  },
+  {
+   "name": "صالح الهبدان",
+   "url": "https://qurango.net/radio/saleh_alhabdan",
+   "name_en": "Saleh Al-Habdan"
+  },
+  {
+   "name": "عبدالله البعيجان",
+   "url": "https://qurango.net/radio/buajan",
+   "name_en": "Abdullah Al-Buaijan"
+  },
+  {
+   "name": "إذاعة جمعان العصيمي",
+   "url": "https://qurango.net/radio/jamaan_alosaimi",
+   "name_en": "Jam'an Al-Osaimi"
+  },
+  {
+   "name": "إذاعة ابراهيم الدوسري",
+   "url": "https://qurango.net/radio/ibrahim_aldosari",
+   "name_en": "Ibrahim Al-Dosari"
+  },
+  {
+   "name": "إذاعة العيون الكوشي",
+   "url": "https://qurango.net/radio/aloyoon_alkoshi",
+   "name_en": "Al-Oyoun Al-Koshi"
+  },
+  {
+   "name": "حاتم فريد الواعر",
+   "url": "https://qurango.net/radio/hatem_fareed_alwaer",
+   "name_en": "Hatem Fareed Al-Waer"
+  },
+  {
+   "name": "إذاعة يوسف بن نوح أحمد",
+   "url": "https://qurango.net/radio/yousef_bin_noah_ahmad",
+   "name_en": "Yousef bin Nuh Ahmad"
+  },
+  {
+   "name": "إذاعة عادل ريان",
+   "url": "https://qurango.net/radio/adel_ryyan",
+   "name_en": "Adel Rayyan"
+  },
+  {
+   "name": "إذاعة نبيل الرفاعي",
+   "url": "https://qurango.net/radio/nabil_al_rifay",
+   "name_en": "Nabil Al-Rifai"
+  },
+  {
+   "name": "إذاعة أحمد عامر",
+   "url": "https://qurango.net/radio/ahmed_amer",
+   "name_en": "Ahmed Amer"
+  },
+  {
+   "name": "إذاعة عبدالرحمن الشحات",
+   "url": "https://qurango.net/radio/a_alshahhat",
+   "name_en": "Abdul Rahman Al-Shahhat"
+  },
+  {
+   "name": "في ظلال السيرة النبوية - 400 حلقة عن سيرة نبينا محمد صلى الله عليه وسلم",
+   "url": "https://qurango.net/radio/fi_zilal_alsiyra",
+   "name_en": "In the Shade of the Prophetic Biography"
+  },
+  {
+   "name": "صحيح مسلم",
+   "url": "https://qurango.net/radio/saheh-muslim",
+   "name_en": "Sahih Muslim"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الألمانية",
+   "url": "https://qurango.net/radio/translation_quran_german",
+   "name_en": "Quran Translation – German"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الإسبانية",
+   "url": "https://qurango.net/radio/translation_quran_spanish_afs",
+   "name_en": "Quran Translation – Spanish"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة التركية",
+   "url": "https://qurango.net/radio/translation_quran_turkish",
+   "name_en": "Quran Translation – Turkish"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الروسية",
+   "url": "https://qurango.net/radio/translation_quran_Russia",
+   "name_en": "Quran Translation – Russian"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الصينية",
+   "url": "https://qurango.net/radio/translation_quran_chinese",
+   "name_en": "Quran Translation – Chinese"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الكردية",
+   "url": "https://qurango.net/radio/translation_quran_kurdish",
+   "name_en": "Quran Translation – Kurdish"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة البوسنية",
+   "url": "https://qurango.net/radio/translation_quran_bosnia",
+   "name_en": "Quran Translation – Bosnian"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة الكورية",
+   "url": "https://qurango.net/radio/translation_quran_Korean",
+   "name_en": "Quran Translation – Korean"
+  },
+  {
+   "name": "ترجمة معاني القرآن باللغة اليونانية",
+   "url": "https://qurango.net/radio/translation_quran_greek",
+   "name_en": "Quran Translation – Greek"
+  }
+ ]
 }

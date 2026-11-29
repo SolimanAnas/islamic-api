@@ -2,113 +2,106 @@
 
 from fastapi import APIRouter, HTTPException, Query
 
+from app.services.data_loader import get_store
 from app.services.quran_images import (
+    MEDINA2_FRAME,
     MUSHAF_VERSIONS,
-    page_url,
-    line_url,
+    WORD_RECTS_FRAME,
     font_url,
-    get_page_coordinates,
     get_line_coordinates,
     get_line_forayah,
+    get_page_coordinates,
+    line_url,
+    medina2_rects,
+    page_url,
+    version_info,
+    word_rects,
 )
 
 router = APIRouter()
 
 
-@router.get("/versions")
-def list_versions():
-    """List available mushaf visual styles."""
-    return {
-        "versions": [
-            {
-                "id": vid,
-                "name": v["name"],
-                "format": v["format"],
-                "description": v["description"],
-            }
-            for vid, v in MUSHAF_VERSIONS.items()
-        ]
-    }
-
-
-@router.get("/{version}/page/{page}")
-def get_page(version: str, page: int):
-    """Get mushaf page image URL and coordinates."""
+def _check_page(page: int):
     if page < 1 or page > 604:
         raise HTTPException(status_code=400, detail="Page must be between 1 and 604")
 
-    try:
-        image_url = page_url(version, page)
-    except ValueError as e:
-        raise HTTPException(status_code=400, detail=str(e))
 
-    coords = get_page_coordinates(page)
+def _check_version(version: str):
+    if version not in MUSHAF_VERSIONS:
+        raise HTTPException(status_code=400, detail=f"Unknown version: {version}. Valid: {', '.join(MUSHAF_VERSIONS)}")
 
-    return {
-        "version": version,
-        "page": page,
-        "image_url": image_url,
-        "coordinates": coords,
-    }
+
+def _page_ayahs(page: int) -> list[dict]:
+    return get_store().unit_ayahs("page", page)
+
+
+def _rects(page: int, source: str, words: bool) -> dict:
+    if source == "words":
+        data = word_rects(page, words)
+        frame = WORD_RECTS_FRAME
+        note = "Word-level boxes (King Fahd 1421 page geometry), merged per ayah and line."
+    else:
+        data = medina2_rects(page, [(a["surah"], a["ayah"]) for a in _page_ayahs(page)])
+        frame = MEDINA2_FRAME
+        note = "Ayah segments merged per visual line, with the app's per-page offsets applied."
+    return {"page": page, "source": source, "frame": frame, "note": note, "ayahs": data}
+
+
+@router.get("/versions")
+def list_versions():
+    """List available mushaf visual styles."""
+    return {"versions": [version_info(vid) for vid in MUSHAF_VERSIONS]}
 
 
 @router.get("/page/{page}/lines")
 def get_page_lines(page: int):
     """Get all lines on a mushaf page with their ayah mappings."""
-    if page < 1 or page > 604:
-        raise HTTPException(status_code=400, detail="Page must be between 1 and 604")
-
+    _check_page(page)
     coords = get_line_coordinates(page)
     if not coords:
         return {"page": page, "lines": {}}
-
-    lines = coords.get("lines", {})
-    result = {}
-    for line_num, line_data in lines.items():
-        result[line_num] = {
-            "image_url": line_url(page, int(line_num)),
-            **line_data,
-        }
-
+    lines = {
+        num: {"image_url": line_url(page, int(num)), **data}
+        for num, data in coords.get("lines", {}).items()
+    }
     return {
         "page": page,
         "surah_start": coords.get("surah_start"),
         "surah_end": coords.get("surah_end"),
         "ayah_start": coords.get("ayah_start"),
         "ayah_end": coords.get("ayah_end"),
-        "lines": result,
+        "lines": lines,
     }
 
 
 @router.get("/page/{page}/line/{line}")
 def get_line(page: int, line: int):
     """Get a specific line image URL and ayah mapping."""
-    if page < 1 or page > 604:
-        raise HTTPException(status_code=400, detail="Page must be between 1 and 604")
+    _check_page(page)
     if line < 1 or line > 15:
         raise HTTPException(status_code=400, detail="Line must be between 1 and 15")
-
     coords = get_line_coordinates(page)
-    lines = coords.get("lines", {}) if coords else {}
-    line_data = lines.get(str(line))
-
+    line_data = (coords or {}).get("lines", {}).get(str(line))
     if not line_data:
         raise HTTPException(status_code=404, detail="Line not found")
+    return {"page": page, "line": line, "image_url": line_url(page, line), **line_data}
 
-    return {
-        "page": page,
-        "line": line,
-        "image_url": line_url(page, line),
-        **line_data,
-    }
+
+@router.get("/page/{page}/ayah-rects")
+def get_page_ayah_rects(
+    page: int,
+    source: str = Query("words", pattern="^(words|medina2)$", description="words (1024x1636 frame) or medina2 (415x650)"),
+    words: bool = Query(False, description="Include each word's box (source=words only)"),
+):
+    """Rectangles of every ayah on a page, for tap-to-select and highlighting."""
+    _check_page(page)
+    return _rects(page, source, words)
 
 
 @router.get("/font/{page}")
 def get_font(page: int):
     """Get WOFF2 font URL for a mushaf page."""
-    if page < 1 or page > 604:
-        raise HTTPException(status_code=400, detail="Page must be between 1 and 604")
-
+    _check_page(page)
     return {
         "page": page,
         "font_url": font_url(page),
@@ -119,43 +112,62 @@ def get_font(page: int):
 
 @router.get("/ayah-location/{surah}/{ayah}")
 def get_ayah_location(surah: int, ayah: int):
-    """Find which page and line an ayah is on."""
+    """Find which page (and line) an ayah is on."""
     if surah < 1 or surah > 114:
         raise HTTPException(status_code=400, detail="Surah must be between 1 and 114")
-
-    from app.services.data_loader import get_store
     store = get_store()
-
-    surah_data = next((s for s in store.quran_surahs if s["number"] == surah), None)
-    if not surah_data:
-        raise HTTPException(status_code=404, detail="Surah not found")
-
-    ayah_count = surah_data.get("ayah_count", 0)
-    if ayah < 1 or ayah > ayah_count:
-        raise HTTPException(status_code=400, detail=f"Ayah must be between 1 and {ayah_count}")
-
-    for page_num in range(1, 605):
-        line_coords = get_line_coordinates(page_num)
-        if not line_coords:
-            continue
-        lines = line_coords.get("lines", {})
-        for line_num, line_data in lines.items():
-            if line_data.get("surah") == surah:
-                if line_data.get("ayah_start") <= ayah <= line_data.get("ayah_end", ayah):
-                    return {
-                        "surah": surah,
-                        "ayah": ayah,
-                        "page": page_num,
-                        "line": int(line_num),
-                        "line_image_url": line_url(page_num, int(line_num)),
-                        "surah_name_ar": line_data.get("surah_name_ar"),
-                        "surah_name_en": line_data.get("surah_name_en"),
-                    }
-
+    count = store.quran_surahs[surah - 1]["ayah_count"]
+    if ayah < 1 or ayah > count:
+        raise HTTPException(status_code=400, detail=f"Ayah must be between 1 and {count}")
+    a = store.ayah(surah, ayah)
+    loc = get_line_forayah(a["page"], surah, ayah)
     return {
         "surah": surah,
         "ayah": ayah,
-        "page": None,
-        "line": None,
-        "note": "Coordinates not available for this ayah",
+        "page": a["page"],
+        "juz": a["juz"],
+        "hizb": a["hizb"],
+        "hizb_quarter": a["hizb_quarter"],
+        "line": loc["line"] if loc else None,
+        "line_image_url": line_url(a["page"], loc["line"]) if loc else None,
+        "surah_name_ar": store.quran_surahs[surah - 1]["name_ar"],
+        "surah_name_en": store.quran_surahs[surah - 1]["name_en"],
     }
+
+
+@router.get("/{version}/pages")
+def list_page_urls(version: str):
+    """All 604 page image URLs of a version (for prefetching or offline download)."""
+    _check_version(version)
+    return {"version": version, "pages": [{"page": p, "image_url": page_url(version, p)} for p in range(1, 605)]}
+
+
+@router.get("/{version}/page/{page}")
+def get_page(version: str, page: int):
+    """Get mushaf page image URL, the ayahs it holds and coordinates."""
+    _check_page(page)
+    _check_version(version)
+    ayahs = _page_ayahs(page)
+    return {
+        "version": version,
+        "page": page,
+        "image_url": page_url(version, page),
+        "start": {"surah": ayahs[0]["surah"], "ayah": ayahs[0]["ayah"]},
+        "end": {"surah": ayahs[-1]["surah"], "ayah": ayahs[-1]["ayah"]},
+        "juz": ayahs[0]["juz"],
+        "coordinates": get_page_coordinates(page),
+    }
+
+
+@router.get("/{version}/page/{page}/ayah-rects")
+def get_version_ayah_rects(version: str, page: int, words: bool = Query(False)):
+    """Ayah rectangles in the set (and with the calibration) the app uses for this version."""
+    _check_page(page)
+    _check_version(version)
+    v = MUSHAF_VERSIONS[version]
+    out = _rects(page, v.get("highlight_source", "words"), words)
+    out["version"] = version
+    out["image_url"] = page_url(version, page)
+    if v.get("calibration"):
+        out["calibration"] = v["calibration"]
+    return out

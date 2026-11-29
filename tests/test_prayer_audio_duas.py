@@ -51,7 +51,8 @@ class TestDuas:
         assert response.status_code == 200
         data = response.json()
         assert data["success"] is True
-        assert len(data["data"]) == 5
+        assert len(data["data"]) == 6  # Bustan ad-Du'a + 5 books
+        assert data["data"][0]["id"] == "bustan"
 
     def test_get_book(self, client):
         response = client.get("/v1/duas/book-1")
