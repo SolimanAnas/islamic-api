@@ -13,6 +13,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # The prayer-time parity test runs the app's adhan.js under Node.js.
+      - name: Check out Zad Al-Muslim's adhan.js
+        uses: actions/checkout@v4
+        with:
+          repository: SolimanAnas/Tasbee7
+          path: .tasbee7
+          sparse-checkout: data/adhan.js
+          sparse-checkout-cone-mode: false
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -22,7 +31,6 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run tests
+        env:
+          TASBEE7_DIR: ${{ github.workspace }}/.tasbee7
         run: python -m pytest --tb=short -q
-
-      - name: Run tests with coverage
-        run: python -m pytest --cov=app --cov-report=term-missing
