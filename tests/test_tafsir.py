@@ -7,7 +7,7 @@ class TestTafsirBooks:
         assert response.status_code == 200
         data = response.json()
         assert data["success"] is True
-        assert len(data["data"]) == 4
+        assert len(data["data"]) == 5  # 4 SQLite books + al-Muyassar
 
     def test_book_has_fields(self, client):
         response = client.get("/v1/tafsir/books")

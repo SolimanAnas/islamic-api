@@ -8,10 +8,11 @@ class TestMushafVersions:
         resp = client.get("/v1/mushaf/versions")
         assert resp.status_code == 200
         data = resp.json()["versions"]
-        assert len(data) == 6
+        assert len(data) == 11  # 6 quran-data-library sets + 5 Zad Al-Muslim editions
         ids = [v["id"] for v in data]
         assert "madina-1421" in ids
         assert "tajweed-colored" in ids
+        assert "zad-madina-1441" in ids
 
     def test_version_has_fields(self, client):
         resp = client.get("/v1/mushaf/versions")

@@ -1,19 +1,25 @@
-from pathlib import Path
 from functools import lru_cache
-from pydantic_settings import BaseSettings
+from pathlib import Path
 
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
+STATIC_DIR = BASE_DIR / "static"
 
 
 class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
+
     APP_NAME: str = "Islamic API"
-    APP_VERSION: str = "1.0.0"
+    APP_VERSION: str = "2.0.0"
     APP_DESCRIPTION: str = (
-        "Free Islamic Data API providing Quran text, Hadith collections, "
-        "Hisn Muslim adhkar, duas, tafsir, prayer times, and audio resources. "
-        "All data is sourced from authenticated Islamic references."
+        "Free, open Islamic data API: the Quran (Uthmani and QPC Hafs text, 5 translations, "
+        "juz/hizb/page structure, mushaf images and ayah coordinates), 4 tafsir books plus "
+        "al-Muyassar, 13 hadith collections, Hisn al-Muslim and the daily adhkar, duas, "
+        "263 reciters and 173 radio stations, offline prayer times, qibla and the Hijri "
+        "calendar, and classical tajweed and Arabic grammar texts. All data comes from the "
+        "Zad Al-Muslim app (github.com/SolimanAnas/Tasbee7)."
     )
     APP_URL: str = "https://islamic-api.fly.dev"
     DOCS_URL: str = "/docs"
@@ -24,15 +30,9 @@ class Settings(BaseSettings):
     DEBUG: bool = False
 
     CORS_ORIGINS: list[str] = ["*"]
-
-    RATE_LIMIT: int = 100
-    RATE_LIMIT_WINDOW: int = 60
+    CACHE_MAX_AGE: int = 86400
 
     TAFSIR_DIR: str = str(DATA_DIR / "tafsir")
-
-    class Config:
-        env_file = ".env"
-        env_file_encoding = "utf-8"
 
 
 @lru_cache()
