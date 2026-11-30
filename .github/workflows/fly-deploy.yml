@@ -1,0 +1,52 @@
+name: Deploy to Fly.io
+
+# Deploys main after the Tests workflow has passed on it, or on demand.
+# Needs the repository secret FLY_API_TOKEN (an organisation token, so the
+# first run can create the app: `fly tokens create org`).
+on:
+  workflow_run:
+    workflows: [Tests]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: fly-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    env:
+      FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+      FLY_APP: islamic-api
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+      - uses: superfly/flyctl-actions/setup-flyctl@master
+
+      - name: Check the token
+        run: |
+          if [ -z "$FLY_API_TOKEN" ]; then
+            echo "::error::Add the FLY_API_TOKEN repository secret (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+
+      - name: Create the app on the first deploy
+        run: |
+          if ! flyctl status --app "$FLY_APP" >/dev/null 2>&1; then
+            flyctl apps create "$FLY_APP" --org personal
+          fi
+
+      - name: Deploy
+        run: flyctl deploy --remote-only --app "$FLY_APP"
+
+      - name: Smoke test
+        run: |
+          curl -fsS --retry 10 --retry-delay 6 --retry-all-errors "https://$FLY_APP.fly.dev/health"
+          curl -fsS "https://$FLY_APP.fly.dev/v1" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['version'], d['data_source'])"
+          curl -fsS -G "https://$FLY_APP.fly.dev/v1/prayer/times" --data-urlencode "city=Cairo" > /dev/null

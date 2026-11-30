@@ -134,7 +134,9 @@ that both give the same minutes.
 
 ## Deployment
 
-Fly.io (`fly deploy`, using `fly.toml`) — see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). The API
+Fly.io: the **Deploy to Fly.io** workflow deploys `main` after the tests pass (it needs the
+`FLY_API_TOKEN` repository secret), or run `fly deploy` by hand — see
+[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). The API
 holds all data in memory: about 160 MB after start-up and about 300 MB with every search index
 built, so the 512 MB VM is enough.
 
