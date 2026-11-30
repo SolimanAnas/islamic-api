@@ -2,6 +2,21 @@
 
 ## Fly.io (Recommended)
 
+### Automatic deploys (GitHub Actions)
+
+`.github/workflows/fly-deploy.yml` deploys `main` to Fly.io every time the Tests workflow passes
+on it, and can be run by hand from the Actions tab. One-time setup:
+
+1. Create a token: `fly tokens create org` (an organisation token, so the first run can create
+   the app; `fly tokens create deploy -a islamic-api` is enough once the app exists).
+2. Add it to the repository as the secret **`FLY_API_TOKEN`**
+   (Settings > Secrets and variables > Actions > New repository secret).
+3. Run **Deploy to Fly.io** from the Actions tab, or merge to `main`.
+
+The workflow creates the `islamic-api` app if it does not exist, deploys with Fly's remote
+builder, and checks `/health`, `/v1` and a prayer-times request on the live URL. Fly itself
+only routes traffic to a new release once `/health` answers (see `fly.toml`).
+
 ### Prerequisites
 - GitHub account
 - Fly.io account ([fly.io](https://fly.io) — free tier works)
