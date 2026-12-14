@@ -23,6 +23,8 @@ The data of the **[Zad Al-Muslim (زاد المسلم)](https://github.com/Solim
 
 ## Quick start
 
+[![Islamic API landing page with the API introduction and links to documentation and source code](docs/screenshots/api-overview.jpg)](https://solimananas.github.io/islamic-api/)
+
 No API key, no sign-up. Every endpoint is a `GET`.
 
 ```bash
