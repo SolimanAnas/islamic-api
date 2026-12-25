@@ -1,10 +1,12 @@
 # Data sources and attribution
 
-Every file in `data/` and `static/` is generated from the **Zad Al-Muslim** app
+The existing files in `data/` and `static/` originated in the **Zad Al-Muslim** app
 ([SolimanAnas/Tasbee7](https://github.com/SolimanAnas/Tasbee7)) by
 `scripts/sync_from_tasbee7.py`. `data/manifest.json` records the Tasbee7 commit, the sync time and a
-SHA-256 of every file, and `/v1` reports the commit and sync time. Corrections are made in Tasbee7
-and synced, never by hand here.
+SHA-256 of every file, and `/v1` reports the original import plus the separate catalog-only sync provenance.
+The current sync command updates audio and book metadata only; other datasets and DB files are untouched.
+The table below describes the historical import and transformations. Source corrections are reported upstream
+and reviewed before syncing.
 
 | API file | Tasbee7 source | How it is synced |
 |---|---|---|
@@ -101,12 +103,12 @@ archive.org).
 
 ## Audio
 
-* **Reciters** — full-surah recordings from [mp3quran.net](https://mp3quran.net),
+* **Reciters** — 260 active recitation entries (not distinct people); legacy IDs 220, 92, 245 remain available via direct lookup. Full-surah recordings from [mp3quran.net](https://mp3quran.net),
   [way2quran.com](https://way2quran.com), archive.org and this repository's own release
   (Muhammad Siddiq al-Minshawi, the new murattal); the recitations remain the work of their reciters.
   Photos from way2quran.com, square, ≤ 320 px; the pictures remain the property of their owners.
 * **Ayah by ayah** — [everyayah.com](https://everyayah.com) folders.
-* **Radio** — public live streams of Quran radio stations, with the app's fallback URLs.
+* **Radio** — 173 station metadata records; stable IDs, updated Cairo metadata and Makkah listed first. Provider URL reachability is not verified in this release.
 
 ## Prayer times, qibla, calendar
 
@@ -129,7 +131,7 @@ archive.org).
   review with a qualified teacher.
 * **رسالة الحرمين** — 19 PDF books of the Presidency of Religious Affairs at the two Holy Mosques
   ([risala.prh.gov.sa](https://risala.prh.gov.sa)); titles, authors and summaries as published there,
-  PDFs linked from the publisher, small cover copies served with the source credited.
+  PDFs linked from the publisher, small cover copies served with the source credited. SHA-256 values are supplied by the Tasbee7 source catalog; this update did not download PDFs or add mirror URLs.
 
 ## Suggested attribution
 

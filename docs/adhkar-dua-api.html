@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adhkar, Hisn al-Muslim &amp; Dua API</title>
+  <meta name="description" content="Build an Islamic reminder app using daily adhkar, Hisn al-Muslim chapters and Quran and Sunnah duas with JSON and REST examples.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Anas Soliman">
+  <link rel="canonical" href="https://solimananas.github.io/islamic-api/docs/adhkar-dua-api.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solimananas.github.io/islamic-api/docs/adhkar-dua-api.html">
+  <meta property="og:title" content="Adhkar, Hisn al-Muslim &amp; Dua API">
+  <meta property="og:description" content="Build an Islamic reminder app using daily adhkar, Hisn al-Muslim chapters and Quran and Sunnah duas with JSON and REST examples.">
+  <meta property="og:site_name" content="Islamic API">
+  <meta property="og:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Islamic API project branding">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Adhkar, Hisn al-Muslim &amp; Dua API">
+  <meta name="twitter:description" content="Build an Islamic reminder app using daily adhkar, Hisn al-Muslim chapters and Quran and Sunnah duas with JSON and REST examples.">
+  <meta name="twitter:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta name="twitter:image:alt" content="Islamic API project branding">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Adhkar, Hisn al-Muslim & Dua API",
+  "description": "Build an Islamic reminder app using daily adhkar, Hisn al-Muslim chapters and Quran and Sunnah duas with JSON and REST examples.",
+  "url": "https://solimananas.github.io/islamic-api/docs/adhkar-dua-api.html",
+  "inLanguage": "en"
+}</script>
+
+  <link rel="stylesheet" href="../static/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary navigation"><a class="brand" href="../">☪ Islamic API</a><a href="../docs/">Guides</a><a href="../docs/datasets.html">Datasets</a><a href="https://github.com/SolimanAnas/islamic-api">GitHub</a><a href="../ar/">العربية</a></nav></header>
+<main id="main">
+<p class="eyebrow">Developer guide</p><h1>Adhkar, Hisn al-Muslim &amp; Dua API</h1><p lang="ar" dir="rtl" class="arabic-title">الأذكار · حصن المسلم · الدعاء</p><p class="lead">Build an Islamic reminder app using daily adhkar, Hisn al-Muslim chapters and Quran and Sunnah duas with JSON and REST examples.</p><aside><strong>Start locally:</strong> <a href="index.html#quickstart">Run the API</a> on port 8000. The configured hosted endpoint is <a href="https://islamic-api.fly.dev/health">https://islamic-api.fly.dev</a>; check availability before depending on it. JSON files below can be read without the server.</aside><section><h2>Daily supplications</h2><p>Morning, evening, sleep, post-prayer and ruqyah sections retain supplied source and virtue information. Preserve wording and repetition counts instead of shortening them for a reminder.</p></section><section><h2>Hisn al-Muslim</h2><p>The collection is organized into 132 chapters and 267 adhkar with Arabic, available English, transliteration and full references. Use chapter identifiers from the chapter listing.</p></section><section><h2>Bustan ad-Du&#x27;a</h2><p>Browse dua chapters and five source books. Retain source references and distinguish Quran ayat from supplications quoted in hadith. Audio references remain subject to provider terms.</p></section><section><h2>REST API examples</h2><div class="table-wrap"><table><thead><tr><th>Request</th><th>Purpose</th></tr></thead><tbody><tr><td><code>GET /v1/azkar/morning</code></td><td>Morning adhkar.</td></tr><tr><td><code>GET /v1/azkar/evening</code></td><td>Evening adhkar.</td></tr><tr><td><code>GET /v1/azkar/post-salah</code></td><td>Adhkar after prayer.</td></tr><tr><td><code>GET /v1/azkar/hisn/chapters</code></td><td>Discover Hisn chapters.</td></tr><tr><td><code>GET /v1/duas/books</code></td><td>List dua books.</td></tr><tr><td><code>GET /v1/duas/bustan</code></td><td>Browse Bustan ad-Du&#x27;a.</td></tr></tbody></table></div><pre><code>curl &quot;http://localhost:8000/v1/azkar/morning&quot;
+curl &quot;http://localhost:8000/v1/azkar/evening&quot;</code></pre></section><section><h2>Static JSON datasets</h2><p>These data files are not the REST response envelope; retain source references and applicable terms.</p><ul><li><a href="../data/azkar/azkar.json">Daily adhkar JSON</a></li><li><a href="../data/azkar/hisn.json">Hisn al-Muslim JSON</a></li><li><a href="../data/azkar/salah.json">Post-prayer adhkar JSON</a></li><li><a href="../data/duas/duaa-book.json">Bustan ad-Du&#x27;a JSON</a></li></ul></section><section><h2>Continue exploring</h2><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/ENDPOINTS.md">Complete endpoint reference</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Data sources and licenses</a> · <a href="datasets.html">All datasets</a></p><ul><li><a href="quran-api.html">Quran, mushaf &amp; tafsir</a></li><li><a href="hadith-api.html">Hadith collections</a></li><li><a href="quran-audio-radio-api.html">Quran audio &amp; radio</a></li><li><a href="prayer-calendar-api.html">Prayer times &amp; Hijri calendar</a></li><li><a href="islamic-texts-api.html">Classical texts &amp; books</a></li></ul></section>
+</main>
+<footer><p>Islamic API · built on Zad Al-Muslim data.</p><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Source &amp; attribution</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/LICENSE">License for code</a> · <a href="https://github.com/SolimanAnas/islamic-api/pulls">Contribute</a></p></footer>
+</body>
+</html>

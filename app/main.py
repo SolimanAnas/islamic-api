@@ -36,7 +36,7 @@ TAGS = [
     {"name": "Hadith", "description": "13 collections with sections, grades, English, daily hadith"},
     {"name": "Adhkar", "description": "Morning, evening, sleep, after-prayer, ruqyah and Hisn al-Muslim"},
     {"name": "Duas", "description": "Bustan ad-Du'a and the dua books"},
-    {"name": "Audio", "description": "263 reciters, ayah-by-ayah audio and 173 radio stations"},
+    {"name": "Audio", "description": "260 active recitation entries, ayah-by-ayah audio and 173 radio stations"},
     {"name": "Prayer", "description": "Offline prayer times (the app's Adhan algorithm), qibla, cities"},
     {"name": "Calendar", "description": "Hijri (Umm al-Qura) conversion and Islamic occasions"},
     {"name": "Mutun", "description": "Tajweed and nahw texts with explanation and timed audio"},
@@ -159,6 +159,7 @@ def api_info():
             "app": "Zad Al-Muslim (https://github.com/SolimanAnas/Tasbee7)",
             "commit": store.manifest.get("source_commit"),
             "synced_at": store.manifest.get("synced_at"),
+            "catalog_sync": store.manifest.get("catalog_sync"),
         },
     }
 

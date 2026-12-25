@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Islamic API Documentation | Developer Guides &amp; REST Quickstart</title>
+  <meta name="description" content="Learn how to use Islamic API locally or read static JSON data. Quran, hadith, adhkar, Quran audio, prayer times, Hijri calendar and Islamic texts.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Anas Soliman">
+  <link rel="canonical" href="https://solimananas.github.io/islamic-api/docs/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solimananas.github.io/islamic-api/docs/">
+  <meta property="og:title" content="Islamic API Documentation | Developer Guides &amp; REST Quickstart">
+  <meta property="og:description" content="Learn how to use Islamic API locally or read static JSON data. Quran, hadith, adhkar, Quran audio, prayer times, Hijri calendar and Islamic texts.">
+  <meta property="og:site_name" content="Islamic API">
+  <meta property="og:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Islamic API project branding">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Islamic API Documentation | Developer Guides &amp; REST Quickstart">
+  <meta name="twitter:description" content="Learn how to use Islamic API locally or read static JSON data. Quran, hadith, adhkar, Quran audio, prayer times, Hijri calendar and Islamic texts.">
+  <meta name="twitter:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta name="twitter:image:alt" content="Islamic API project branding">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Islamic API Documentation | Developer Guides & REST Quickstart",
+  "description": "Learn how to use Islamic API locally or read static JSON data. Quran, hadith, adhkar, Quran audio, prayer times, Hijri calendar and Islamic texts.",
+  "url": "https://solimananas.github.io/islamic-api/docs/",
+  "inLanguage": "en"
+}</script>
+
+  <link rel="stylesheet" href="../static/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary navigation"><a class="brand" href="../">☪ Islamic API</a><a href="../docs/">Guides</a><a href="../docs/datasets.html">Datasets</a><a href="https://github.com/SolimanAnas/islamic-api">GitHub</a><a href="../ar/">العربية</a></nav></header>
+<main id="main">
+<p class="eyebrow">Developer documentation</p><h1>Islamic API developer guides</h1><p class="lead">Learn how to use Islamic API locally or read static JSON data. Quran, hadith, adhkar, Quran audio, prayer times, Hijri calendar and Islamic texts.</p>
+<p><a href="endpoints.html">Search every REST endpoint</a> · <a href="openapi.json">Download OpenAPI JSON</a></p>
+<div class="guide-grid"><article><h2><a href="quran-api.html">Quran, mushaf &amp; tafsir</a></h2><p>Arabic Quran text, translations, Mushaf page images, ayah coordinates and tafsir JSON. Build a Quran reader with stable verse identifiers.</p></article><article><h2><a href="hadith-api.html">Hadith collections</a></h2><p>Explore 13 hadith collections, Arabic hadith search, chapters, available English translations and source grading.</p></article><article><h2><a href="adhkar-dua-api.html">Adhkar &amp; duas</a></h2><p>Build an Islamic reminder app using daily adhkar, Hisn al-Muslim chapters and Quran and Sunnah duas with JSON and REST examples.</p></article><article><h2><a href="quran-audio-radio-api.html">Quran audio &amp; radio</a></h2><p>Quran recitation and radio metadata for developers: 260 active recitation entries, 173 station entries, surah lookup and ayah-by-ayah references.</p></article><article><h2><a href="prayer-calendar-api.html">Prayer times &amp; Hijri calendar</a></h2><p>REST examples for offline prayer-time calculation, monthly salah calendars, qibla direction, Hijri date conversion and Islamic occasions.</p></article><article><h2><a href="islamic-texts-api.html">Classical texts &amp; books</a></h2><p>Browse classical tajweed and Arabic grammar texts, Islamic book catalog metadata and Thabat content using JSON and REST.</p></article></div>
+<section id="quickstart"><h2>Run the REST API locally</h2><p>The API implementation is read-only and needs no API key. Clone the source and create an isolated Python environment:</p>
+<pre><code>git clone https://github.com/SolimanAnas/islamic-api.git
+cd islamic-api
+python -m venv .venv
+# Linux/macOS:
+source .venv/bin/activate
+# Windows PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000</code></pre>
+<p>Open the local <code>/docs</code> interactive reference or request an ayah:</p>
+<pre><code>curl "http://localhost:8000/v1/quran/ayah/2/255?translation=en,ur"
+curl -G "http://localhost:8000/v1/quran/search" --data-urlencode "q=الحمد لله"</code></pre>
+<h3>What is the public base URL?</h3><p>The configured hosted endpoint is <a href="https://islamic-api.fly.dev">https://islamic-api.fly.dev</a>. Check <a href="https://islamic-api.fly.dev/health">health</a> before depending on it. If unavailable, self-host or use the <a href="datasets.html">static JSON catalog</a>. The static website cannot run Python endpoints.</p></section>
+<section><h2>Response conventions</h2><p>Most successful responses carry <code>success: true</code> and <code>data</code>. Paginated responses include <code>meta</code> with page, size and total information. Errors include an error object and compatible detail field. Health and metadata endpoints return their own objects. Handle HTTP errors, empty data and missing optional fields.</p><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/ENDPOINTS.md">Complete endpoint reference</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Source and attribution</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DEPLOYMENT.md">Deployment guide</a></p></section>
+</main>
+<footer><p>Islamic API · built on Zad Al-Muslim data.</p><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Source &amp; attribution</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/LICENSE">License for code</a> · <a href="https://github.com/SolimanAnas/islamic-api/pulls">Contribute</a></p></footer>
+</body>
+</html>

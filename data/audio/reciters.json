@@ -3,55 +3,54 @@
   {
    "id": "basit_murattal",
    "name": "عبدالباسط عبدالصمد (مرتل)",
-   "photo": "reciters/abdul-basit-abdul-samad.webp",
    "type": "surah",
    "baseUrl": "https://server7.mp3quran.net/basit/",
-   "englishName": "Abdul Basit Abdul Samad (Murattal)"
+   "englishName": "Abdul Basit Abdul Samad (Murattal)",
+   "photo": "reciters/abdul-basit-abdul-samad.webp"
   },
   {
    "id": "basit_mujawwad",
    "name": "عبدالباسط عبدالصمد (مجود)",
-   "photo": "reciters/abdul-basit-abdul-samad.webp",
    "type": "surah",
    "baseUrl": "https://server7.mp3quran.net/basit/Almusshaf-Al-Mojawwad/",
-   "englishName": "Abdul Basit Abdul Samad (Mujawwad)"
+   "englishName": "Abdul Basit Abdul Samad (Mujawwad)",
+   "photo": "reciters/abdul-basit-abdul-samad.webp"
   },
   {
    "id": "husary_murattal",
    "name": "محمود خليل الحصري (مرتل)",
-   "photo": "reciters/mahmoud-khalil-al-hosary.webp",
    "type": "surah",
    "baseUrl": "https://server13.mp3quran.net/husr/",
-   "englishName": "Mahmoud Khalil Al-Hussary (Murattal)"
+   "englishName": "Mahmoud Khalil Al-Hussary (Murattal)",
+   "photo": "reciters/mahmoud-khalil-al-hosary.webp"
   },
   {
    "id": "husary_mujawwad",
    "name": "محمود خليل الحصري (مجود)",
-   "photo": "reciters/mahmoud-khalil-al-hosary.webp",
    "type": "surah",
    "baseUrl": "https://server13.mp3quran.net/husr/Almusshaf-Al-Mojawwad/",
-   "englishName": "Mahmoud Khalil Al-Hussary (Mujawwad)"
+   "englishName": "Mahmoud Khalil Al-Hussary (Mujawwad)",
+   "photo": "reciters/mahmoud-khalil-al-hosary.webp"
   },
   {
    "id": "husary_warsh",
    "name": "محمود خليل الحصري (رواية ورش)",
-   "photo": "reciters/mahmoud-khalil-al-hosary.webp",
    "type": "surah",
    "baseUrl": "https://server13.mp3quran.net/husr/Rewayat-Warsh-A-n-Nafi/",
-   "englishName": "Mahmoud Khalil Al-Hussary (Warsh)"
+   "englishName": "Mahmoud Khalil Al-Hussary (Warsh)",
+   "photo": "reciters/mahmoud-khalil-al-hosary.webp"
   },
   {
    "id": "minshawi_murattal",
    "name": "محمد صديق المنشاوي (مرتل)",
-   "photo": "reciters/muhammad-siddiq-al-minshawi.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/minsh/",
-   "englishName": "Mohamed Siddiq Al-Minshawi (Murattal)"
+   "englishName": "Mohamed Siddiq Al-Minshawi (Murattal)",
+   "photo": "reciters/muhammad-siddiq-al-minshawi.webp"
   },
   {
    "id": "minshawi_new",
    "name": "محمد صديق المنشاوي (المصحف الجديد)",
-   "photo": "reciters/muhammad-siddiq-al-minshawi.webp",
    "type": "custom",
    "items": [
     {
@@ -605,64 +604,64 @@
      "url": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/114.mp3"
     }
    ],
-   "englishName": "Mohamed Siddiq Al-Minshawi (New Recitation)"
+   "englishName": "Mohamed Siddiq Al-Minshawi (New Recitation)",
+   "photo": "reciters/muhammad-siddiq-al-minshawi.webp"
   },
   {
    "id": "minshawi_mujawwad",
    "name": "محمد صديق المنشاوي (مجود)",
-   "photo": "reciters/muhammad-siddiq-al-minshawi.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/minsh/Almusshaf-Al-Mojawwad/",
-   "englishName": "Mohamed Siddiq Al-Minshawi (Mujawwad)"
+   "englishName": "Mohamed Siddiq Al-Minshawi (Mujawwad)",
+   "photo": "reciters/muhammad-siddiq-al-minshawi.webp"
   },
   {
    "id": "minshawi_molim",
    "name": "محمد صديق المنشاوي (المصحف المعلم)",
-   "photo": "reciters/muhammad-siddiq-al-minshawi.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/minsh/Almusshaf-Al-Mo-lim/",
-   "englishName": "Mohamed Siddiq Al-Minshawi (Mu'allim)"
+   "englishName": "Mohamed Siddiq Al-Minshawi (Mu'allim)",
+   "photo": "reciters/muhammad-siddiq-al-minshawi.webp"
   },
   {
    "id": "banna_murattal",
    "name": "محمود علي البنا (مرتل)",
-   "photo": "reciters/mahmoud-ali-al-banna.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/bna/",
-   "englishName": "Mahmoud Ali Al-Banna (Murattal)"
+   "englishName": "Mahmoud Ali Al-Banna (Murattal)",
+   "photo": "reciters/mahmoud-ali-al-banna.webp"
   },
   {
    "id": "jibreel",
    "name": "محمد جبريل",
-   "photo": "reciters/muhammad-jibril.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/jbrl/",
-   "englishName": "Muhammad Jibreel"
+   "englishName": "Muhammad Jibreel",
+   "photo": "reciters/muhammad-jibril.webp"
   },
   {
    "id": "ahmed-kaseb",
    "name": "أحمد كاسب",
    "englishName": "Ahmed Kaseb",
-   "photo": "reciters/ahmed-kaseb.webp",
    "type": "surah",
    "baseUrl": "https://media.way2quran.com/ahmed-kaseb/hafs-an-asim/",
    "overrides": {
     "099": "https://media.way2quran.com/ahmed-kaseb/hafs-an-asim/99.mp3"
-   }
+   },
+   "photo": "reciters/ahmed-kaseb.webp"
   },
   {
    "id": "mustafa_ismail",
    "name": "مصطفى إسماعيل",
-   "photo": "reciters/mustafa-ismail.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/mustafa/",
-   "englishName": "Mustafa Ismail"
+   "englishName": "Mustafa Ismail",
+   "photo": "reciters/mustafa-ismail.webp"
   },
   {
    "id": "alsayed-metwally",
    "name": "السيد متولي",
    "englishName": "Alsayed Metwally",
-   "photo": "reciters/alsayed-metwally.webp",
    "type": "custom",
    "items": [
     {
@@ -845,13 +844,13 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/alsayed-metwally/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/alsayed-metwally.webp"
   },
   {
    "id": "alsaid-saeed",
    "name": "السيد سعيد",
    "englishName": "Alsaid Saeed",
-   "photo": "reciters/alsaid-saeed.webp",
    "type": "custom",
    "items": [
     {
@@ -954,13 +953,13 @@
      "name": "108 - سورة الكوثر",
      "url": "https://media.way2quran.com/alsaid-saeed/hafs-an-asim/108.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/alsaid-saeed.webp"
   },
   {
    "id": "nasr-al-din-tubar",
    "name": "نصر الدين طوبار",
    "englishName": "Nasr Al Din Tubar",
-   "photo": "reciters/nasr-al-din-tubar.webp",
    "type": "custom",
    "items": [
     {
@@ -1043,93 +1042,93 @@
      "name": "83 - سورة المطففين",
      "url": "https://media.way2quran.com/nasr-al-din-tubar/hafs-an-asim/083.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/nasr-al-din-tubar.webp"
   },
   {
    "id": "sudais",
    "name": "عبدالرحمن السديس",
-   "photo": "reciters/abdul-rahman-al-sudais.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/sds/",
-   "englishName": "Abdul Rahman Al-Sudais"
+   "englishName": "Abdul Rahman Al-Sudais",
+   "photo": "reciters/abdul-rahman-al-sudais.webp"
   },
   {
    "id": "shuraim",
    "name": "سعود الشريم",
-   "photo": "reciters/saud-al-shuraim.webp",
    "type": "surah",
    "baseUrl": "https://server7.mp3quran.net/shur/",
-   "englishName": "Saud Al-Shuraim"
+   "englishName": "Saud Al-Shuraim",
+   "photo": "reciters/saud-al-shuraim.webp"
   },
   {
    "id": "muaiqly",
    "name": "ماهر المعيقلي",
-   "photo": "reciters/maher-almaikulai.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/maher/",
-   "englishName": "Maher Al-Muaiqly"
+   "englishName": "Maher Al-Muaiqly",
+   "photo": "reciters/maher-almaikulai.webp"
   },
   {
    "id": "dosari",
    "name": "ياسر الدوسري",
-   "photo": "reciters/yasser-al-dosary.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/yasser/",
-   "englishName": "Yasser Al-Dosari"
+   "englishName": "Yasser Al-Dosari",
+   "photo": "reciters/yasser-al-dosary.webp"
   },
   {
    "id": "juhany",
    "name": "عبدالله الجهني",
-   "photo": "reciters/abdullah-al-juhani.webp",
    "type": "surah",
    "baseUrl": "https://server13.mp3quran.net/jhn/",
-   "englishName": "Abdullah Al-Juhany"
+   "englishName": "Abdullah Al-Juhany",
+   "photo": "reciters/abdullah-al-juhani.webp"
   },
   {
    "id": "budair",
    "name": "صلاح البدير",
-   "photo": "reciters/salah-al-badir.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/s_bud/",
-   "englishName": "Salah Al-Budair"
+   "englishName": "Salah Al-Budair",
+   "photo": "reciters/salah-al-badir.webp"
   },
   {
    "id": "hudhaify",
    "name": "علي الحذيفي",
-   "photo": "reciters/ali-abdul-rahman-al-hudhaifi.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/hthfi/",
-   "englishName": "Ali Al-Hudhaify"
+   "englishName": "Ali Al-Hudhaify",
+   "photo": "reciters/ali-abdul-rahman-al-hudhaifi.webp"
   },
   {
    "id": "alaa-aql",
    "name": "علاء عقل",
    "englishName": "Alaa Aql",
-   "photo": "reciters/alaa-aql.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/alaa-aql/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/alaa-aql/hafs-an-asim/",
+   "photo": "reciters/alaa-aql.webp"
   },
   {
    "id": "haitham-al-dukhin",
    "name": "هيثم الدخين",
    "englishName": "Haitham Al Dukhin",
-   "photo": "reciters/haitham-al-dukhin.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/haitham-al-dukhin/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/haitham-al-dukhin/hafs-an-asim/",
+   "photo": "reciters/haitham-al-dukhin.webp"
   },
   {
    "id": "muhammad-al-ghazali",
    "name": "محمد الغزالي",
    "englishName": "Muhammad Al Ghazali",
-   "photo": "reciters/muhammad-al-ghazali.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/muhammad-al-ghazali/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/muhammad-al-ghazali/hafs-an-asim/",
+   "photo": "reciters/muhammad-al-ghazali.webp"
   },
   {
    "id": "islam-sobhi",
    "name": "إسلام صبحي",
    "englishName": "Islam Sobhi",
-   "photo": "reciters/islam-sobhi.webp",
    "type": "custom",
    "items": [
     {
@@ -1702,21 +1701,21 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/islam-sobhi/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/islam-sobhi.webp"
   },
   {
    "id": "muhammad-abadh",
    "name": "محمد عبادة",
    "englishName": "Mohamed Obada",
-   "photo": "reciters/muhammad-abadh.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/muhammad-abadh/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/muhammad-abadh/hafs-an-asim/",
+   "photo": "reciters/muhammad-abadh.webp"
   },
   {
    "id": "hamid-al-hooti",
    "name": "حميد الهوتي",
    "englishName": "Hamid Al Hooti",
-   "photo": "reciters/hamid-al-hooti.webp",
    "type": "custom",
    "items": [
     {
@@ -1869,36 +1868,36 @@
      "name": "112 - سورة الإخلاص",
      "url": "https://media.way2quran.com/hamid-al-hooti/hafs-an-asim/112.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/hamid-al-hooti.webp"
   },
   {
    "id": "mansour-al-salmi",
    "name": "منصور السالمي",
    "englishName": "Mansour Al Salmi",
-   "photo": "reciters/mansour-al-salmi.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/mansour-al-salmi/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/mansour-al-salmi/hafs-an-asim/",
+   "photo": "reciters/mansour-al-salmi.webp"
   },
   {
    "id": "ajmi",
    "name": "أحمد العجمي",
-   "photo": "reciters/ahmed-al-agamy.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/ajm/",
-   "englishName": "Ahmad Al-Ajmi"
+   "englishName": "Ahmad Al-Ajmi",
+   "photo": "reciters/ahmed-al-agamy.webp"
   },
   {
    "id": "ghamdi",
    "name": "سعد الغامدي",
-   "photo": "reciters/saad-al-ghamdi.webp",
    "type": "surah",
    "baseUrl": "https://server7.mp3quran.net/s_gmd/",
-   "englishName": "Saad Al-Ghamdi"
+   "englishName": "Saad Al-Ghamdi",
+   "photo": "reciters/saad-al-ghamdi.webp"
   },
   {
    "id": "mishary_alafasy",
    "name": "مشاري راشد العفاسي (أجزاء)",
-   "photo": "reciters/mishary-alafasy.webp",
    "type": "juz",
    "items": [
     {
@@ -2052,23 +2051,24 @@
      "url": "https://archive.org/download/MisharyRasyidPerJuz/Mishary/30.mp3"
     }
    ],
-   "englishName": "Mishary Rashid Alafasy (Juz')"
+   "englishName": "Mishary Rashid Alafasy (Juz')",
+   "photo": "reciters/mishary-alafasy.webp"
   },
   {
    "id": "1",
    "name": "إبراهيم الأخضر",
-   "photo": "reciters/ibrahim-al-akhdar.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/akdr/",
-   "englishName": "Ibrahim Al-Akhdar"
+   "englishName": "Ibrahim Al-Akhdar",
+   "photo": "reciters/ibrahim-al-akhdar.webp"
   },
   {
    "id": "10",
    "name": "أكرم العلاقمي",
-   "photo": "reciters/akram-al-alaqmi.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/akrm/",
-   "englishName": "Akram Al-Alaqmi"
+   "englishName": "Akram Al-Alaqmi",
+   "photo": "reciters/akram-al-alaqmi.webp"
   },
   {
    "id": "100",
@@ -2646,7 +2646,6 @@
   {
    "id": "104",
    "name": "محمد الأيراوي",
-   "photo": "reciters/muhammad-al-ayrawy.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/earawi/",
    "missing": [
@@ -2654,20 +2653,12 @@
     6,
     41
    ],
-   "englishName": "Mohammed Al-Ayrawi"
-  },
-  {
-   "id": "220",
-   "name": "أحمد نعينع - مرتل",
-   "photo": "reciters/ahmed-nainaa.webp",
-   "type": "surah",
-   "baseUrl": "https://server11.mp3quran.net/ahmad_nu/",
-   "englishName": "Ahmad Nuaina (Murattal)"
+   "englishName": "Mohammed Al-Ayrawi",
+   "photo": "reciters/muhammad-al-ayrawy.webp"
   },
   {
    "id": "221",
    "name": "مشاري العفاسي - رواية الدوري عن الكسائي",
-   "photo": "reciters/mishary-alafasy.webp",
    "type": "custom",
    "items": [
     {
@@ -2695,12 +2686,12 @@
      "url": "https://server8.mp3quran.net/afs/Rewayat-AlDorai-A-n-Al-Kisa-ai/099.mp3"
     }
    ],
-   "englishName": "Mishary Alafasy (Al-Duri 'an Al-Kisa'i)"
+   "englishName": "Mishary Alafasy (Al-Duri 'an Al-Kisa'i)",
+   "photo": "reciters/mishary-alafasy.webp"
   },
   {
    "id": "105",
    "name": "محمد البراك",
-   "photo": "reciters/mohamed-albarak.webp",
    "type": "custom",
    "items": [
     {
@@ -2956,55 +2947,56 @@
      "url": "https://server13.mp3quran.net/braak/114.mp3"
     }
    ],
-   "englishName": "Mohammed Al-Barrak"
+   "englishName": "Mohammed Al-Barrak",
+   "photo": "reciters/mohamed-albarak.webp"
   },
   {
    "id": "106",
    "name": "محمد الطبلاوي",
-   "photo": "reciters/muhammad-mahmoud-al-tablawi.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/tblawi/Al-Mojawwad/",
-   "englishName": "Mohammed Al-Tablawi"
+   "englishName": "Mohammed Al-Tablawi",
+   "photo": "reciters/muhammad-mahmoud-al-tablawi.webp"
   },
   {
    "id": "107",
    "name": "محمد اللحيدان",
-   "photo": "reciters/mohamed-ellhidan.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/lhdan/",
-   "englishName": "Mohammed Al-Luhaidan"
+   "englishName": "Mohammed Al-Luhaidan",
+   "photo": "reciters/mohamed-ellhidan.webp"
   },
   {
    "id": "108",
    "name": "محمد المحيسني",
-   "photo": "reciters/muhammad-al-muhaisni.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/mhsny/",
-   "englishName": "Mohammed Al-Muhaisni"
+   "englishName": "Mohammed Al-Muhaisni",
+   "photo": "reciters/muhammad-al-muhaisni.webp"
   },
   {
    "id": "109",
    "name": "محمد أيوب",
-   "photo": "reciters/mohamed-ayoub.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/ayyoub2/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Mohammed Ayyoub"
+   "englishName": "Mohammed Ayyoub",
+   "photo": "reciters/mohamed-ayoub.webp"
   },
   {
    "id": "110",
    "name": "محمد صالح عالم شاه",
-   "photo": "reciters/muhammad-saleh-alam-shah.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/shah/",
-   "englishName": "Mohammed Saleh Alim Shah"
+   "englishName": "Mohammed Saleh Alim Shah",
+   "photo": "reciters/muhammad-saleh-alam-shah.webp"
   },
   {
    "id": "115",
    "name": "محمد عبدالكريم",
-   "photo": "reciters/mohammad-abd-al-kareem.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/m_krm/Rewayat-Warsh-A-n-Nafi-Men-Tariq-Abi-Baker-Alasbahani/",
-   "englishName": "Mohammed Abdul Karim"
+   "englishName": "Mohammed Abdul Karim",
+   "photo": "reciters/mohammad-abd-al-kareem.webp"
   },
   {
    "id": "116",
@@ -3016,71 +3008,70 @@
   {
    "id": "118",
    "name": "محمود خليل الحصري (قالون)",
-   "photo": "reciters/mahmoud-khalil-al-hosary.webp",
    "type": "surah",
    "baseUrl": "https://server13.mp3quran.net/husr/Rewayat-Qalon-A-n-Nafi/",
-   "englishName": "Mahmoud Khalil Al-Hussary (Qalun)"
+   "englishName": "Mahmoud Khalil Al-Hussary (Qalun)",
+   "photo": "reciters/mahmoud-khalil-al-hosary.webp"
   },
   {
    "id": "123",
    "name": "مشاري العفاسي",
-   "photo": "reciters/mishary-alafasy.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/afs/",
-   "englishName": "Mishary Alafasy"
+   "englishName": "Mishary Alafasy",
+   "photo": "reciters/mishary-alafasy.webp"
   },
   {
    "id": "126",
    "name": "مصطفى اللاهوني",
-   "photo": "reciters/mustafa-al-lahouni.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/lahoni/",
-   "englishName": "Mustafa Al-Lahuni"
+   "englishName": "Mustafa Al-Lahuni",
+   "photo": "reciters/mustafa-al-lahouni.webp"
   },
   {
    "id": "127",
    "name": "مصطفى رعد العزاوي",
-   "photo": "reciters/mustafa-bin-raad-al-azzawi.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/ra3ad/",
-   "englishName": "Mustafa Raad Al-Azzawi"
+   "englishName": "Mustafa Raad Al-Azzawi",
+   "photo": "reciters/mustafa-bin-raad-al-azzawi.webp"
   },
   {
    "id": "129",
    "name": "مفتاح السلطني",
-   "photo": "reciters/muftah-al-saltani.webp",
    "type": "surah",
    "baseUrl": "https://server14.mp3quran.net/muftah_sultany/Rewayat_Ibn-Thakwan-A-n-Ibn-Amer/",
-   "englishName": "Muftah Al-Sultani"
+   "englishName": "Muftah Al-Sultani",
+   "photo": "reciters/muftah-al-saltani.webp"
   },
   {
    "id": "13",
    "name": "الزين محمد أحمد",
-   "photo": "reciters/al-zein-muhammad-ahmed.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/alzain/",
-   "englishName": "Al-Zain Mohammad Ahmad"
+   "englishName": "Al-Zain Mohammad Ahmad",
+   "photo": "reciters/al-zein-muhammad-ahmed.webp"
   },
   {
    "id": "134",
    "name": "محمد سايد",
-   "photo": "reciters/mohamed-sayad.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/m_sayed/Rewayat-Warsh-A-n-Nafi/",
-   "englishName": "Mohammed Sayed"
+   "englishName": "Mohammed Sayed",
+   "photo": "reciters/mohamed-sayad.webp"
   },
   {
    "id": "136",
    "name": "عبدالإله بن عون",
-   "photo": "reciters/abdul-ilah-bin-aoun.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/a_binaoun/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Abdul Ilah bin Awn"
+   "englishName": "Abdul Ilah bin Awn",
+   "photo": "reciters/abdul-ilah-bin-aoun.webp"
   },
   {
    "id": "137",
    "name": "أحمد طالب بن حميد",
-   "photo": "reciters/ahmed-bin-talib-hamid.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/a_binhameed/Rewayat-Hafs-A-n-Assem/",
    "missing": [
@@ -3092,23 +3083,24 @@
     24,
     33
    ],
-   "englishName": "Ahmad Talib bin Humaid"
+   "englishName": "Ahmad Talib bin Humaid",
+   "photo": "reciters/ahmed-bin-talib-hamid.webp"
   },
   {
    "id": "138",
    "name": "نورين محمد صديق",
-   "photo": "reciters/noreen-muhammad-siddiq.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/nourin_siddig/Rewayat-Aldori-A-n-Abi-Amr/",
-   "englishName": "Noreen Mohammad Siddiq"
+   "englishName": "Noreen Mohammad Siddiq",
+   "photo": "reciters/noreen-muhammad-siddiq.webp"
   },
   {
    "id": "139",
    "name": "ماجد الزامل",
-   "photo": "reciters/majed-al-zamil.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/zaml/",
-   "englishName": "Majid Al-Zamel"
+   "englishName": "Majid Al-Zamel",
+   "photo": "reciters/majed-al-zamil.webp"
   },
   {
    "id": "14",
@@ -3120,27 +3112,26 @@
   {
    "id": "149",
    "name": "ماهر شخاشيرو",
-   "photo": "reciters/maher-shakhashero.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/shaksh/",
-   "englishName": "Maher Shakhashero"
+   "englishName": "Maher Shakhashero",
+   "photo": "reciters/maher-shakhashero.webp"
   },
   {
    "id": "15",
    "name": "العشري عمران",
-   "photo": "reciters/al-ashry-imran.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/omran/",
    "missing": [
     65
    ],
-   "englishName": "Al-Ushari Imran"
+   "englishName": "Al-Ushari Imran",
+   "photo": "reciters/al-ashry-imran.webp"
   },
   {
    "id": "150",
    "name": "محمد المنشد",
    "englishName": "Mohammad Al-Munshid",
-   "photo": "reciters/muhammad-al-munshid.webp",
    "type": "custom",
    "items": [
     {
@@ -3693,117 +3684,117 @@
      "name": "114 - سورة الناس",
      "url": "https://server10.mp3quran.net/monshed/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/muhammad-al-munshid.webp"
   },
   {
    "id": "151",
    "name": "محمود الشيمي",
-   "photo": "reciters/mahmoud-al-shimi.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/sheimy/",
-   "englishName": "Mahmoud Al-Shimi"
+   "englishName": "Mahmoud Al-Shimi",
+   "photo": "reciters/mahmoud-al-shimi.webp"
   },
   {
    "id": "152",
    "name": "ياسر سلامة",
-   "photo": "reciters/yasser-salama.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/salamah/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Yasser Salamah"
+   "englishName": "Yasser Salamah",
+   "photo": "reciters/yasser-salama.webp"
   },
   {
    "id": "159",
    "name": "خالد المهنا",
-   "photo": "reciters/khaled-al-mihanna.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/mohna/",
-   "englishName": "Khalid Al-Muhanna"
+   "englishName": "Khalid Al-Muhanna",
+   "photo": "reciters/khaled-al-mihanna.webp"
   },
   {
    "id": "16",
    "name": "العيون الكوشي",
-   "photo": "reciters/al-uyoun-al-kushi.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/koshi/",
-   "englishName": "Al-Oyoun Al-Koshi"
+   "englishName": "Al-Oyoun Al-Koshi",
+   "photo": "reciters/al-uyoun-al-kushi.webp"
   },
   {
    "id": "160",
    "name": "عادل الكلباني",
-   "photo": "reciters/adel-alkalbani.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/a_klb/",
-   "englishName": "Adel Al-Kalbani"
+   "englishName": "Adel Al-Kalbani",
+   "photo": "reciters/adel-alkalbani.webp"
   },
   {
    "id": "161",
    "name": "موسى بلال",
-   "photo": "reciters/musa-bilal.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/bilal/",
-   "englishName": "Musa Bilal"
+   "englishName": "Musa Bilal",
+   "photo": "reciters/musa-bilal.webp"
   },
   {
    "id": "163",
    "name": "حاتم فريد الواعر",
-   "photo": "reciters/hatem-farid-al-waer.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/hatem/",
-   "englishName": "Hatem Fareed Al-Waer"
+   "englishName": "Hatem Fareed Al-Waer",
+   "photo": "reciters/hatem-farid-al-waer.webp"
   },
   {
    "id": "164",
    "name": "إبراهيم الجرمي",
-   "photo": "reciters/ibrahim-aljarmi.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/jormy/",
-   "englishName": "Ibrahim Al-Jarmi"
+   "englishName": "Ibrahim Al-Jarmi",
+   "photo": "reciters/ibrahim-aljarmi.webp"
   },
   {
    "id": "165",
    "name": "محمود الرفاعي",
-   "photo": "reciters/mahmoud-al-rifai.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/mrifai/",
-   "englishName": "Mahmoud Al-Rifai"
+   "englishName": "Mahmoud Al-Rifai",
+   "photo": "reciters/mahmoud-al-rifai.webp"
   },
   {
    "id": "17",
    "name": "توفيق الصايغ",
-   "photo": "reciters/tawfiq-al-sayegh.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/twfeeq/",
-   "englishName": "Tawfeeq Al-Sayegh"
+   "englishName": "Tawfeeq Al-Sayegh",
+   "photo": "reciters/tawfiq-al-sayegh.webp"
   },
   {
    "id": "178",
    "name": "إبراهيم الدوسري",
-   "photo": "reciters/ibrahim-al-dosari.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/ibrahim_dosri/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Ibrahim Al-Dosari"
+   "englishName": "Ibrahim Al-Dosari",
+   "photo": "reciters/ibrahim-al-dosari.webp"
   },
   {
    "id": "18",
    "name": "جمال شاكر عبدالله",
-   "photo": "reciters/jamal-shaker-abdullah.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/jamal/",
-   "englishName": "Jamal Shaker Abdullah"
+   "englishName": "Jamal Shaker Abdullah",
+   "photo": "reciters/jamal-shaker-abdullah.webp"
   },
   {
    "id": "181",
    "name": "جمعان العصيمي",
-   "photo": "reciters/juman-al-osaimi.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/jaman/",
-   "englishName": "Jam'an Al-Osaimi"
+   "englishName": "Jam'an Al-Osaimi",
+   "photo": "reciters/juman-al-osaimi.webp"
   },
   {
    "id": "188",
    "name": "عبدالغني عبدالله",
    "englishName": "Abdul Ghani Abdullah",
-   "photo": "reciters/abdul-ghani-abdullah.webp",
    "type": "custom",
    "items": [
     {
@@ -3871,7 +3862,8 @@
      "name": "114 - سورة الناس",
      "url": "https://server12.mp3quran.net/malaysia/abdulgani/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/abdul-ghani-abdullah.webp"
   },
   {
    "id": "189",
@@ -3904,7 +3896,6 @@
   {
    "id": "19",
    "name": "حمد الدغريري",
-   "photo": "reciters/hamad-al-dghryry.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/hamad/",
    "missing": [
@@ -3935,7 +3926,8 @@
     35,
     37
    ],
-   "englishName": "Hamad Al-Daghreeri"
+   "englishName": "Hamad Al-Daghreeri",
+   "photo": "reciters/hamad-al-dghryry.webp"
   },
   {
    "id": "190",
@@ -4024,16 +4016,15 @@
   {
    "id": "193",
    "name": "يوسف بن نوح أحمد",
-   "photo": "reciters/youssef-nouh-ahmed.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/noah/",
-   "englishName": "Yousef bin Nuh Ahmad"
+   "englishName": "Yousef bin Nuh Ahmad",
+   "photo": "reciters/youssef-nouh-ahmed.webp"
   },
   {
    "id": "194",
    "name": "جمال الدين الزيلعي",
    "englishName": "Jamal Al-Din Al-Zayla'i",
-   "photo": "reciters/jamal-al-din-alzalee.webp",
    "type": "custom",
    "items": [
     {
@@ -4076,7 +4067,8 @@
      "name": "91 - سورة الشمس",
      "url": "https://server11.mp3quran.net/zilaie/091.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/jamal-al-din-alzalee.webp"
   },
   {
    "id": "197",
@@ -4088,15 +4080,14 @@
   {
    "id": "198",
    "name": "محمد رشاد الشريف",
-   "photo": "reciters/muhammad-rashad-al-sharif.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/rashad/",
-   "englishName": "Mohammed Rashad Al-Sharif"
+   "englishName": "Mohammed Rashad Al-Sharif",
+   "photo": "reciters/muhammad-rashad-al-sharif.webp"
   },
   {
    "id": "2",
    "name": "إبراهيم الجبرين",
-   "photo": "reciters/ibrahim-al-jabreen.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/jbreen/",
    "missing": [
@@ -4108,45 +4099,45 @@
     42,
     43
    ],
-   "englishName": "Ibrahim Al-Jibrin"
+   "englishName": "Ibrahim Al-Jibrin",
+   "photo": "reciters/ibrahim-al-jabreen.webp"
   },
   {
    "id": "20",
    "name": "خالد الجليل",
-   "photo": "reciters/khalid-al-galilee.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/jleel/",
-   "englishName": "Khalid Al-Jalil"
+   "englishName": "Khalid Al-Jalil",
+   "photo": "reciters/khalid-al-galilee.webp"
   },
   {
    "id": "201",
    "name": "أحمد الطرابلسي",
-   "photo": "reciters/ahmed-trabelsi.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/trabulsi/",
-   "englishName": "Ahmad Al-Tarabulsi"
+   "englishName": "Ahmad Al-Tarabulsi",
+   "photo": "reciters/ahmed-trabelsi.webp"
   },
   {
    "id": "202",
    "name": "عبدالله الكندري",
-   "photo": "reciters/abdullah-al-kandari.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/Abdullahk/",
-   "englishName": "Abdullah Al-Kandari"
+   "englishName": "Abdullah Al-Kandari",
+   "photo": "reciters/abdullah-al-kandari.webp"
   },
   {
    "id": "203",
    "name": "أحمد عامر",
-   "photo": "reciters/ahmed-amer.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/Aamer/",
-   "englishName": "Ahmad Amer"
+   "englishName": "Ahmad Amer",
+   "photo": "reciters/ahmed-amer.webp"
   },
   {
    "id": "204",
    "name": "إبراهيم السعدان",
    "englishName": "Ibrahim Al-Saadan",
-   "photo": "reciters/ibrahim-al-saadan.webp",
    "type": "custom",
    "items": [
     {
@@ -4399,12 +4390,12 @@
      "name": "114 - سورة الناس",
      "url": "https://server10.mp3quran.net/IbrahemSadan/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ibrahim-al-saadan.webp"
   },
   {
    "id": "205",
    "name": "أحمد الحذيفي",
-   "photo": "reciters/ahmed-ali-al-hudhaifi.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/ahmad_huth/",
    "missing": [
@@ -4413,21 +4404,21 @@
     40,
     46
    ],
-   "englishName": "Ahmad Al-Hudhaify"
+   "englishName": "Ahmad Al-Hudhaify",
+   "photo": "reciters/ahmed-ali-al-hudhaifi.webp"
   },
   {
    "id": "206",
    "name": "محمد عثمان خان",
-   "photo": "reciters/muhammad-usman-khan.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/khan/",
-   "englishName": "Mohammed Othman Khan"
+   "englishName": "Mohammed Othman Khan",
+   "photo": "reciters/muhammad-usman-khan.webp"
   },
   {
    "id": "207",
    "name": "يوسف الدغوش",
    "englishName": "Yousef Al-Daghoush",
-   "photo": "reciters/youssef-al-daghouch.webp",
    "type": "custom",
    "items": [
     {
@@ -4560,101 +4551,101 @@
      "name": "114 - سورة الناس",
      "url": "https://server7.mp3quran.net/dgsh/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/youssef-al-daghouch.webp"
   },
   {
    "id": "208",
    "name": "الدوكالي محمد العالم",
-   "photo": "reciters/doukali-muhammad-al-alam.webp",
    "type": "surah",
    "baseUrl": "https://server7.mp3quran.net/dokali/",
-   "englishName": "Al-Dukali Mohammad Al-Alem"
+   "englishName": "Al-Dukali Mohammad Al-Alem",
+   "photo": "reciters/doukali-muhammad-al-alam.webp"
   },
   {
    "id": "21",
    "name": "خالد القحطاني",
-   "photo": "reciters/khalid-al-qahtani.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/qht/",
-   "englishName": "Khalid Al-Qahtani"
+   "englishName": "Khalid Al-Qahtani",
+   "photo": "reciters/khalid-al-qahtani.webp"
   },
   {
    "id": "211",
    "name": "الفاتح محمد الزبير",
-   "photo": "reciters/al-fatih-muhammad-al-zubair.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/fateh/",
-   "englishName": "Al-Fateh Mohammad Al-Zubair"
+   "englishName": "Al-Fateh Mohammad Al-Zubair",
+   "photo": "reciters/al-fatih-muhammad-al-zubair.webp"
   },
   {
    "id": "21136",
    "name": "عبدالله القرافي",
-   "photo": "reciters/abdullah-al-qarafi.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/a_alqrafi/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Abdullah Al-Qarafi"
+   "englishName": "Abdullah Al-Qarafi",
+   "photo": "reciters/abdullah-al-qarafi.webp"
   },
   {
    "id": "21148",
    "name": "عبدالبديع غيلان",
-   "photo": "reciters/abdulbadi-ghailan.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/A-Ghailan/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Abdul Badi' Ghailan"
+   "englishName": "Abdul Badi' Ghailan",
+   "photo": "reciters/abdulbadi-ghailan.webp"
   },
   {
    "id": "21181",
    "name": "محمد برهجي",
-   "photo": "reciters/mohammed-barhaji.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/M_Burhaji/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Mohammed Burhaji"
+   "englishName": "Mohammed Burhaji",
+   "photo": "reciters/mohammed-barhaji.webp"
   },
   {
    "id": "21182",
    "name": "يوسف العيدروس",
-   "photo": "reciters/youssef-al-aidarous.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/Y_ALaidroos/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Yousef Al-Aidaroos"
+   "englishName": "Yousef Al-Aidaroos",
+   "photo": "reciters/youssef-al-aidarous.webp"
   },
   {
    "id": "21183",
    "name": "حسن الدغريري",
-   "photo": "reciters/hassan-bin-muhammad-bin-yahya-al-dghryry.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/H-Aldaghriri/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Hassan Al-Daghreeri"
+   "englishName": "Hassan Al-Daghreeri",
+   "photo": "reciters/hassan-bin-muhammad-bin-yahya-al-dghryry.webp"
   },
   {
    "id": "21184",
    "name": "محمد الفقيه",
-   "photo": "reciters/mohammed-alfaqih.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/M_Alfaqih/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Mohammed Al-Faqih"
+   "englishName": "Mohammed Al-Faqih",
+   "photo": "reciters/mohammed-alfaqih.webp"
   },
   {
    "id": "21186",
    "name": "جنيد آدم عبدالله",
-   "photo": "reciters/junaid-adam-abdullah.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/J-Abdullah/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Junaid Adam Abdullah"
+   "englishName": "Junaid Adam Abdullah",
+   "photo": "reciters/junaid-adam-abdullah.webp"
   },
   {
    "id": "21187",
    "name": "خالد الزيادي",
-   "photo": "reciters/khalid-al-ziyadi.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/K-Alzadi/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Khalid Al-Ziyadi"
+   "englishName": "Khalid Al-Ziyadi",
+   "photo": "reciters/khalid-al-ziyadi.webp"
   },
   {
    "id": "21188",
    "name": "الوليد الشمسان",
    "englishName": "Al-Waleed Al-Shamsan",
-   "photo": "reciters/al-waleed-al-shamsan.webp",
    "type": "custom",
    "items": [
     {
@@ -5007,15 +4998,16 @@
      "name": "114 - سورة الناس",
      "url": "https://server14.mp3quran.net/shamsan/Rewayat-Hafs-A-n-Assem/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/al-waleed-al-shamsan.webp"
   },
   {
    "id": "21191",
    "name": "إبراهيم الشهري",
-   "photo": "reciters/ibrahim-al-shahri.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/Ibrahim-Al-Shahri/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Ibrahim Al-Shahri"
+   "englishName": "Ibrahim Al-Shahri",
+   "photo": "reciters/ibrahim-al-shahri.webp"
   },
   {
    "id": "21193",
@@ -5034,23 +5026,22 @@
   {
    "id": "21197",
    "name": "محمد الزبيدي",
-   "photo": "reciters/mohammed-alzubaidi.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/M-AlZubaidi/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Mohammed Al-Zubaidi"
+   "englishName": "Mohammed Al-Zubaidi",
+   "photo": "reciters/mohammed-alzubaidi.webp"
   },
   {
    "id": "212",
    "name": "طارق عبدالغني دعوب",
-   "photo": "reciters/tariq-daoub.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/tareq/",
-   "englishName": "Tareq Abdul Ghani Daawob"
+   "englishName": "Tareq Abdul Ghani Daawob",
+   "photo": "reciters/tariq-daoub.webp"
   },
   {
    "id": "216",
    "name": "عثمان الأنصاري",
-   "photo": "reciters/othman-al-ansari.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/Othmn/",
    "missing": [
@@ -5093,21 +5084,21 @@
     72,
     73
    ],
-   "englishName": "Othman Al-Ansari"
+   "englishName": "Othman Al-Ansari",
+   "photo": "reciters/othman-al-ansari.webp"
   },
   {
    "id": "217",
    "name": "بندر بليله",
-   "photo": "reciters/bandar-balila.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/balilah/",
-   "englishName": "Bandar Baleela"
+   "englishName": "Bandar Baleela",
+   "photo": "reciters/bandar-balila.webp"
   },
   {
    "id": "218",
    "name": "خالد الشريمي",
    "englishName": "Khalid Al-Shuraimi",
-   "photo": "reciters/khalid-al-shrymy.webp",
    "type": "custom",
    "items": [
     {
@@ -5475,55 +5466,56 @@
      "name": "114 - سورة الناس",
      "url": "https://server12.mp3quran.net/shoraimy/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/khalid-al-shrymy.webp"
   },
   {
    "id": "219",
    "name": "وديع اليمني",
-   "photo": "reciters/wadih-al-yamani.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/wdee3/",
-   "englishName": "Wadee Al-Yamani"
+   "englishName": "Wadee Al-Yamani",
+   "photo": "reciters/wadih-al-yamani.webp"
   },
   {
    "id": "22",
    "name": "خالد عبدالكافي",
-   "photo": "reciters/khaled-abdel-kafi.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/kafi/",
-   "englishName": "Khalid Abdul Kafi"
+   "englishName": "Khalid Abdul Kafi",
+   "photo": "reciters/khaled-abdel-kafi.webp"
   },
   {
    "id": "63",
    "name": "عبدالله غيلان",
-   "photo": "reciters/abdullah-ghailan.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/gulan/",
-   "englishName": "Abdullah Ghailan"
+   "englishName": "Abdullah Ghailan",
+   "photo": "reciters/abdullah-ghailan.webp"
   },
   {
    "id": "64",
    "name": "عبدالرشيد صوفي",
-   "photo": "reciters/abdul-rashid-sufi.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/soufi/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Abdul Rasheed Sufi"
+   "englishName": "Abdul Rasheed Sufi",
+   "photo": "reciters/abdul-rashid-sufi.webp"
   },
   {
    "id": "66",
    "name": "عبدالمحسن الحارثي",
-   "photo": "reciters/abdul-mohsen-al-harithi.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/mohsin_harthi/",
-   "englishName": "Abdul Mohsen Al-Harthi"
+   "englishName": "Abdul Mohsen Al-Harthi",
+   "photo": "reciters/abdul-mohsen-al-harithi.webp"
   },
   {
    "id": "67",
    "name": "عبدالمحسن القاسم",
-   "photo": "reciters/abdul-mohsen-al-qasim.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/qasm/",
-   "englishName": "Abdul Mohsen Al-Qasim"
+   "englishName": "Abdul Mohsen Al-Qasim",
+   "photo": "reciters/abdul-mohsen-al-qasim.webp"
   },
   {
    "id": "68",
@@ -5556,104 +5548,103 @@
   {
    "id": "69",
    "name": "عبدالمحسن العبيكان",
-   "photo": "reciters/abdul-mohsen-al-obaikan.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/obk/",
-   "englishName": "Abdul Mohsen Al-Obaikan"
+   "englishName": "Abdul Mohsen Al-Obaikan",
+   "photo": "reciters/abdul-mohsen-al-obaikan.webp"
   },
   {
    "id": "70",
    "name": "عبدالهادي أحمد كناكري",
-   "photo": "reciters/abdul-hadi-al-kanakri.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/kanakeri/",
-   "englishName": "Abdul Hadi Ahmad Kanakari"
+   "englishName": "Abdul Hadi Ahmad Kanakari",
+   "photo": "reciters/abdul-hadi-al-kanakri.webp"
   },
   {
    "id": "71",
    "name": "عبدالودود حنيف",
-   "photo": "reciters/abdul-wadud-hanif.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/wdod/",
-   "englishName": "Abdul Wadood Hanif"
+   "englishName": "Abdul Wadood Hanif",
+   "photo": "reciters/abdul-wadud-hanif.webp"
   },
   {
    "id": "72",
    "name": "عبدالولي الأركاني",
-   "photo": "reciters/abdul-wali-al-arkany.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/arkani/",
-   "englishName": "Abdul Wali Al-Arkani"
+   "englishName": "Abdul Wali Al-Arkani",
+   "photo": "reciters/abdul-wali-al-arkany.webp"
   },
   {
    "id": "74",
    "name": "علي بن عبدالرحمن الحذيفي",
-   "photo": "reciters/ali-abdul-rahman-al-hudhaifi.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/hthfi/Rewayat-Sho-bah-A-n-Asim/",
-   "englishName": "Ali bin Abdul Rahman Al-Hudhaify"
+   "englishName": "Ali bin Abdul Rahman Al-Hudhaify",
+   "photo": "reciters/ali-abdul-rahman-al-hudhaifi.webp"
   },
   {
    "id": "76",
    "name": "علي جابر",
-   "photo": "reciters/ali-jaber.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/a_jbr/",
-   "englishName": "Ali Jaber"
+   "englishName": "Ali Jaber",
+   "photo": "reciters/ali-jaber.webp"
   },
   {
    "id": "77",
    "name": "علي حجاج السويسي",
-   "photo": "reciters/ali-hjaj-al-swysy.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/hajjaj/",
-   "englishName": "Ali Hajjaj Al-Suwaisi"
+   "englishName": "Ali Hajjaj Al-Suwaisi",
+   "photo": "reciters/ali-hjaj-al-swysy.webp"
   },
   {
    "id": "78",
    "name": "عماد زهير حافظ",
-   "photo": "reciters/imad-zuhair-hafez.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/hafz/",
-   "englishName": "Imad Zuhair Hafez"
+   "englishName": "Imad Zuhair Hafez",
+   "photo": "reciters/imad-zuhair-hafez.webp"
   },
   {
    "id": "79",
    "name": "عبدالعزيز التركي",
-   "photo": "reciters/abdulaziz-al-turki.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/a_turki/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Abdul Aziz Al-Turki"
+   "englishName": "Abdul Aziz Al-Turki",
+   "photo": "reciters/abdulaziz-al-turki.webp"
   },
   {
    "id": "8",
    "name": "أحمد صابر",
-   "photo": "reciters/ahmed-saber.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/saber/",
-   "englishName": "Ahmad Saber"
+   "englishName": "Ahmad Saber",
+   "photo": "reciters/ahmed-saber.webp"
   },
   {
    "id": "80",
    "name": "عمر القزابري",
-   "photo": "reciters/omar-al-qazabri.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/omar_warsh/",
-   "englishName": "Omar Al-Qazabri"
+   "englishName": "Omar Al-Qazabri",
+   "photo": "reciters/omar-al-qazabri.webp"
   },
   {
    "id": "81",
    "name": "فارس عباد",
-   "photo": "reciters/fares-abbad.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/frs_a/",
-   "englishName": "Fares Abbad"
+   "englishName": "Fares Abbad",
+   "photo": "reciters/fares-abbad.webp"
   },
   {
    "id": "83",
    "name": "فهد الكندري",
    "englishName": "Fahd Al-Kandari",
-   "photo": "reciters/fahd-al-kandari.webp",
    "type": "custom",
    "items": [
     {
@@ -6041,13 +6032,13 @@
      "name": "114 - سورة الناس",
      "url": "https://server11.mp3quran.net/kndri/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/fahd-al-kandari.webp"
   },
   {
    "id": "84",
    "name": "فواز الكعبي",
    "englishName": "Fawaz Al-Ka'bi",
-   "photo": "reciters/fwaz-al-kaabi.webp",
    "type": "custom",
    "items": [
     {
@@ -6295,53 +6286,53 @@
      "name": "112 - سورة الإخلاص",
      "url": "https://server8.mp3quran.net/fawaz/112.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/fwaz-al-kaabi.webp"
   },
   {
    "id": "86",
    "name": "ناصر القطامي",
-   "photo": "reciters/naser-al-katamy.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/qtm/",
-   "englishName": "Nasser Al-Qatami"
+   "englishName": "Nasser Al-Qatami",
+   "photo": "reciters/naser-al-katamy.webp"
   },
   {
    "id": "87",
    "name": "نبيل الرفاعي",
-   "photo": "reciters/nabil-al-rifai.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/nabil/",
-   "englishName": "Nabil Al-Rifai"
+   "englishName": "Nabil Al-Rifai",
+   "photo": "reciters/nabil-al-rifai.webp"
   },
   {
    "id": "88",
    "name": "نعمة الحسان",
-   "photo": "reciters/namah-alhassan.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/namh/",
-   "englishName": "Ni'mah Al-Hassan"
+   "englishName": "Ni'mah Al-Hassan",
+   "photo": "reciters/namah-alhassan.webp"
   },
   {
    "id": "89",
    "name": "هاني الرفاعي",
-   "photo": "reciters/hani-al-rifai.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/hani/",
-   "englishName": "Hani Al-Rifai"
+   "englishName": "Hani Al-Rifai",
+   "photo": "reciters/hani-al-rifai.webp"
   },
   {
    "id": "9",
    "name": "أحمد نعينع",
-   "photo": "reciters/ahmed-nainaa.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/ahmad_nu/",
-   "englishName": "Ahmad Nuaina"
+   "englishName": "Ahmad Nuaina",
+   "photo": "reciters/ahmed-nainaa.webp"
   },
   {
    "id": "90",
    "name": "وليد الدليمي",
    "englishName": "Waleed Al-Dulaimi",
-   "photo": "reciters/walid-al-dulaimi.webp",
    "type": "custom",
    "items": [
     {
@@ -6634,37 +6625,29 @@
      "name": "114 - سورة الناس",
      "url": "https://server8.mp3quran.net/dlami/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/walid-al-dulaimi.webp"
   },
   {
    "id": "91",
    "name": "وليد النائحي",
-   "photo": "reciters/waleed-alnayhi.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/waleed/",
-   "englishName": "Waleed Al-Naehi"
-  },
-  {
-   "id": "92",
-   "name": "ياسر الدوسري",
-   "photo": "reciters/yasser-al-dosary.webp",
-   "type": "surah",
-   "baseUrl": "https://server11.mp3quran.net/yasser/",
-   "englishName": "Yasser Al-Dosari"
+   "englishName": "Waleed Al-Naehi",
+   "photo": "reciters/waleed-alnayhi.webp"
   },
   {
    "id": "93",
    "name": "ياسر القرشي",
-   "photo": "reciters/yasser-al-qurashi.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/qurashi/",
-   "englishName": "Yasser Al-Qurashi"
+   "englishName": "Yasser Al-Qurashi",
+   "photo": "reciters/yasser-al-qurashi.webp"
   },
   {
    "id": "94",
    "name": "ياسر الفيلكاوي",
    "englishName": "Yasser Al-Filkawi",
-   "photo": "reciters/yasser-al-faylakawi.webp",
    "type": "custom",
    "items": [
     {
@@ -7107,15 +7090,16 @@
      "name": "114 - سورة الناس",
      "url": "https://server6.mp3quran.net/fyl/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/yasser-al-faylakawi.webp"
   },
   {
    "id": "95",
    "name": "ياسر المزروعي ",
-   "photo": "reciters/yasser-al-mazroui.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/mzroyee/",
-   "englishName": "Yasser Al-Mazroyee"
+   "englishName": "Yasser Al-Mazroyee",
+   "photo": "reciters/yasser-al-mazroui.webp"
   },
   {
    "id": "96",
@@ -7127,10 +7111,10 @@
   {
    "id": "97",
    "name": "يوسف الشويعي",
-   "photo": "reciters/youssef-al-shuwaii.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/yousef/",
-   "englishName": "Yousef Al-Shuwai'i"
+   "englishName": "Yousef Al-Shuwai'i",
+   "photo": "reciters/youssef-al-shuwaii.webp"
   },
   {
    "id": "98",
@@ -7142,16 +7126,15 @@
   {
    "id": "221_alt",
    "name": "رعد محمد الكردي",
-   "photo": "reciters/raad-al-kurdi.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/kurdi/",
-   "englishName": "Raad Mohammad Al-Kurdi"
+   "englishName": "Raad Mohammad Al-Kurdi",
+   "photo": "reciters/raad-al-kurdi.webp"
   },
   {
    "id": "226",
    "name": "خالد الغامدي",
    "englishName": "Khalid Al-Ghamdi",
-   "photo": "reciters/khaled-bin-ali-al-ghamdi.webp",
    "type": "custom",
    "items": [
     {
@@ -7634,12 +7617,12 @@
      "name": "114 - سورة الناس",
      "url": "https://server6.mp3quran.net/ghamdi/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/khaled-bin-ali-al-ghamdi.webp"
   },
   {
    "id": "227",
    "name": "رمضان شكور",
-   "photo": "reciters/ramadan-shakur.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/shakoor/",
    "missing": [
@@ -7693,13 +7676,13 @@
     81,
     110
    ],
-   "englishName": "Ramadan Shakoor"
+   "englishName": "Ramadan Shakoor",
+   "photo": "reciters/ramadan-shakur.webp"
   },
   {
    "id": "228",
    "name": "عبدالمجيد الأركاني",
    "englishName": "Abdul Majid Al-Arkani",
-   "photo": "reciters/abdul-majeed-al-arkany.webp",
    "type": "custom",
    "items": [
     {
@@ -7952,21 +7935,21 @@
      "name": "114 - سورة الناس",
      "url": "https://server7.mp3quran.net/m_arkani/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/abdul-majeed-al-arkany.webp"
   },
   {
    "id": "229",
    "name": "محمد خليل القارئ",
-   "photo": "reciters/mohammed-khalil-al-qari.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/m_qari/",
-   "englishName": "Mohammed Khalil Al-Qari"
+   "englishName": "Mohammed Khalil Al-Qari",
+   "photo": "reciters/mohammed-khalil-al-qari.webp"
   },
   {
    "id": "23",
    "name": "خالد الوهيبي",
    "englishName": "Khalid Al-Wuhaibi",
-   "photo": "reciters/khaled-al-wahaibi.webp",
    "type": "custom",
    "items": [
     {
@@ -8099,44 +8082,44 @@
      "name": "55 - سورة الرحمن",
      "url": "https://server11.mp3quran.net/whabi/055.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/khaled-al-wahaibi.webp"
   },
   {
    "id": "230",
    "name": "رامي الدعيس",
-   "photo": "reciters/rami-al-dais.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/rami/",
-   "englishName": "Rami Al-Du'ais"
+   "englishName": "Rami Al-Du'ais",
+   "photo": "reciters/rami-al-dais.webp"
   },
   {
    "id": "236",
    "name": "عبدالرحمن الماجد",
-   "photo": "reciters/abdul-rahman-al-majid.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/a_majed/",
-   "englishName": "Abdul Rahman Al-Majid"
+   "englishName": "Abdul Rahman Al-Majid",
+   "photo": "reciters/abdul-rahman-al-majid.webp"
   },
   {
    "id": "237",
    "name": "مروان العكري",
-   "photo": "reciters/mrwan-al-akry.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/m_akri/Rewayat-Qalon-A-n-Nafi/",
-   "englishName": "Marwan Al-Akkari"
+   "englishName": "Marwan Al-Akkari",
+   "photo": "reciters/mrwan-al-akry.webp"
   },
   {
    "id": "24",
    "name": "خليفة الطنيجي",
-   "photo": "reciters/khalifa-al-taniji.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/tnjy/",
-   "englishName": "Khalifa Al-Tunaiji"
+   "englishName": "Khalifa Al-Tunaiji",
+   "photo": "reciters/khalifa-al-taniji.webp"
   },
   {
    "id": "240",
    "name": "سلمان العتيبي",
-   "photo": "reciters/slman-al-atyby.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/salman/",
    "missing": [
@@ -8181,13 +8164,13 @@
     60,
     65
    ],
-   "englishName": "Salman Al-Otaibi"
+   "englishName": "Salman Al-Otaibi",
+   "photo": "reciters/slman-al-atyby.webp"
   },
   {
    "id": "241",
    "name": "محمد رفعت",
    "englishName": "Mohammed Rifat",
-   "photo": "reciters/mohamed-refaat.webp",
    "type": "custom",
    "items": [
     {
@@ -8345,13 +8328,13 @@
      "name": "100 - سورة العاديات",
      "url": "https://server14.mp3quran.net/refat/100.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/mohamed-refaat.webp"
   },
   {
    "id": "243",
    "name": "عبدالله الموسى",
    "englishName": "Abdullah Al-Mousa",
-   "photo": "reciters/abdullah-al-musa.webp",
    "type": "custom",
    "items": [
     {
@@ -8544,76 +8527,68 @@
      "name": "114 - سورة الناس",
      "url": "https://server14.mp3quran.net/mousa/Almusshaf-Al-Mo-lim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/abdullah-al-musa.webp"
   },
   {
    "id": "244",
    "name": "عبدالله الخلف",
-   "photo": "reciters/abdullah-al-khalaf.webp",
    "type": "surah",
    "baseUrl": "https://server14.mp3quran.net/khalf/",
-   "englishName": "Abdullah Al-Khalaf"
-  },
-  {
-   "id": "245",
-   "name": "منصور السالمي",
-   "photo": "reciters/mansour-al-salmi.webp",
-   "type": "surah",
-   "baseUrl": "https://server14.mp3quran.net/mansor/",
-   "englishName": "Mansour Al-Salmi"
+   "englishName": "Abdullah Al-Khalaf",
+   "photo": "reciters/abdullah-al-khalaf.webp"
   },
   {
    "id": "248",
    "name": "ناصر العصفور",
-   "photo": "reciters/nasser-saad-al-asfour.webp",
    "type": "surah",
    "baseUrl": "https://server14.mp3quran.net/alosfor/",
-   "englishName": "Nasser Al-Osfor"
+   "englishName": "Nasser Al-Osfor",
+   "photo": "reciters/nasser-saad-al-asfour.webp"
   },
   {
    "id": "25",
    "name": "داود حمزة",
-   "photo": "reciters/dawood-hamza.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/hamza/",
-   "englishName": "Dawood Hamza"
+   "englishName": "Dawood Hamza",
+   "photo": "reciters/dawood-hamza.webp"
   },
   {
    "id": "250",
    "name": "محمد البخيت",
-   "photo": "reciters/muhammad-al-bakhit.webp",
    "type": "surah",
    "baseUrl": "https://server14.mp3quran.net/bukheet/",
-   "englishName": "Mohammed Al-Bukhait"
+   "englishName": "Mohammed Al-Bukhait",
+   "photo": "reciters/muhammad-al-bakhit.webp"
   },
   {
    "id": "251",
    "name": "ناصر الماجد",
-   "photo": "reciters/nasser-almajed.webp",
    "type": "surah",
    "baseUrl": "https://server14.mp3quran.net/nasser_almajed/",
-   "englishName": "Nasser Al-Majid"
+   "englishName": "Nasser Al-Majid",
+   "photo": "reciters/nasser-almajed.webp"
   },
   {
    "id": "252",
    "name": "أحمد السويلم",
-   "photo": "reciters/ahmed-najeeb-al-suwailem.webp",
    "type": "surah",
    "baseUrl": "https://server14.mp3quran.net/swlim/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Ahmad Al-Suwailem"
+   "englishName": "Ahmad Al-Suwailem",
+   "photo": "reciters/ahmed-najeeb-al-suwailem.webp"
   },
   {
    "id": "254",
    "name": "بدر التركي",
-   "photo": "reciters/badr-al-turki.webp",
    "type": "surah",
    "baseUrl": "https://server10.mp3quran.net/bader/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Bader Al-Turki"
+   "englishName": "Bader Al-Turki",
+   "photo": "reciters/badr-al-turki.webp"
   },
   {
    "id": "255",
    "name": "هيثم الجدعاني",
-   "photo": "reciters/haitham-al-jadaani.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/hitham/Rewayat-Hafs-A-n-Assem/",
    "missing": [
@@ -8631,37 +8606,37 @@
     74,
     86
    ],
-   "englishName": "Haitham Al-Jad'ani"
+   "englishName": "Haitham Al-Jad'ani",
+   "photo": "reciters/haitham-al-jadaani.webp"
   },
   {
    "id": "256",
    "name": "أحمد خليل شاهين",
-   "photo": "reciters/ahmed-khalil-shaheen.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/shaheen/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Ahmad Khalil Shaheen"
+   "englishName": "Ahmad Khalil Shaheen",
+   "photo": "reciters/ahmed-khalil-shaheen.webp"
   },
   {
    "id": "257",
    "name": "سعد المقرن",
-   "photo": "reciters/saad-almqren.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/saad/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Saad Al-Muqrin"
+   "englishName": "Saad Al-Muqrin",
+   "photo": "reciters/saad-almqren.webp"
   },
   {
    "id": "260",
    "name": "عمر الدريويز",
-   "photo": "reciters/omar-al-dariwez.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/darweez/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Omar Al-Duraiwiz"
+   "englishName": "Omar Al-Duraiwiz",
+   "photo": "reciters/omar-al-dariwez.webp"
   },
   {
    "id": "263",
    "name": "عبدالعزيز العسيري",
    "englishName": "Abdul Aziz Al-Asiri",
-   "photo": "reciters/abdul-aziz-al-asiri.webp",
    "type": "custom",
    "items": [
     {
@@ -9024,13 +8999,13 @@
      "name": "112 - سورة الإخلاص",
      "url": "https://server16.mp3quran.net/abdulazizasiri/Rewayat-Hafs-A-n-Assem/112.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/abdul-aziz-al-asiri.webp"
   },
   {
    "id": "264",
    "name": "يونس اسويلص",
    "englishName": "Younes Aswailes",
-   "photo": "reciters/younes-souilass.webp",
    "type": "custom",
    "items": [
     {
@@ -9358,13 +9333,13 @@
      "name": "112 - سورة الإخلاص",
      "url": "https://server16.mp3quran.net/souilass/Rewayat-Warsh-A-n-Nafi/112.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/younes-souilass.webp"
   },
   {
    "id": "265",
    "name": "أحمد ديبان",
    "englishName": "Ahmad Deeban",
-   "photo": "reciters/ahmed-diban.webp",
    "type": "custom",
    "items": [
     {
@@ -9382,87 +9357,88 @@
      "name": "100 - سورة العاديات",
      "url": "https://server16.mp3quran.net/deban/Rewayat-Ibn-Jammaz-A-n-Abi-Ja-far/100.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-diban.webp"
   },
   {
    "id": "267",
    "name": "عبدالله كامل",
-   "photo": "reciters/abdullah-kamel.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/kamel/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Abdullah Kamel"
+   "englishName": "Abdullah Kamel",
+   "photo": "reciters/abdullah-kamel.webp"
   },
   {
    "id": "268",
    "name": "بيشه وا قادر الكردي",
-   "photo": "reciters/bisha-al-kurdi.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/peshawa/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Beshawa Qadir Al-Kurdi"
+   "englishName": "Beshawa Qadir Al-Kurdi",
+   "photo": "reciters/bisha-al-kurdi.webp"
   },
   {
    "id": "271",
    "name": "نذير المالكي",
-   "photo": "reciters/nadhir-almaliki.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net//nathier/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Nadheer Al-Maliki"
+   "englishName": "Nadheer Al-Maliki",
+   "photo": "reciters/nadhir-almaliki.webp"
   },
   {
    "id": "272",
    "name": "عكاشة كميني",
-   "photo": "reciters/okasha-kameny.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/okasha/Rewayat-Albizi-A-n-Ibn-Katheer/",
-   "englishName": "Okasha Kameni"
+   "englishName": "Okasha Kameni",
+   "photo": "reciters/okasha-kameny.webp"
   },
   {
    "id": "274",
    "name": "محمد أبو سنينة",
-   "photo": "reciters/muhammad-abu-snynh.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/sneineh/Rewayat-Qalon-A-n-Nafi/",
-   "englishName": "Mohammed Abu Snaineh"
+   "englishName": "Mohammed Abu Snaineh",
+   "photo": "reciters/muhammad-abu-snynh.webp"
   },
   {
    "id": "275",
    "name": "محمد الأمين قنيوة",
-   "photo": "reciters/al-amin-muhammad-qanwa.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/qeniwa/Rewayat-Qalon-A-n-Nafi/",
-   "englishName": "Mohammed Al-Amin Qaniwa"
+   "englishName": "Mohammed Al-Amin Qaniwa",
+   "photo": "reciters/al-amin-muhammad-qanwa.webp"
   },
   {
    "id": "277",
    "name": "محمود عبدالحكم",
-   "photo": "reciters/mahmoud-abdel-hakam.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/m_abdelhakam/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Mahmoud Abdul Hakam"
+   "englishName": "Mahmoud Abdul Hakam",
+   "photo": "reciters/mahmoud-abdel-hakam.webp"
   },
   {
    "id": "279",
    "name": "إبراهيم كشيدان",
-   "photo": "reciters/ibrahim-muhammad-kashidan.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/i_kshidan/Rewayat-Qalon-A-n-Nafi/",
-   "englishName": "Ibrahim Kasheedan"
+   "englishName": "Ibrahim Kasheedan",
+   "photo": "reciters/ibrahim-muhammad-kashidan.webp"
   },
   {
    "id": "280",
    "name": "هاشم أبو دلال",
-   "photo": "reciters/hashim-abu-dallal.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/h_abudalal/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Hashem Abu Dalal"
+   "englishName": "Hashem Abu Dalal",
+   "photo": "reciters/hashim-abu-dallal.webp"
   },
   {
    "id": "281",
    "name": "فؤاد الخامري",
-   "photo": "reciters/fouad-al-khamri.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/f_khamery/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Fuad Al-Khamri"
+   "englishName": "Fuad Al-Khamri",
+   "photo": "reciters/fouad-al-khamri.webp"
   },
   {
    "id": "282",
@@ -9474,26 +9450,26 @@
   {
    "id": "283",
    "name": "خالد كريم محمدي",
-   "photo": "reciters/khaled-karim-mohammadi.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/kh_mohammadi/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Khalid Karim Mohammadi"
+   "englishName": "Khalid Karim Mohammadi",
+   "photo": "reciters/khaled-karim-mohammadi.webp"
   },
   {
    "id": "284",
    "name": "مال الله عبدالرحمن الجابر",
-   "photo": "reciters/mal-allah-al-jaber.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/mal-allah_jaber/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Mal Allah Abdul Rahman Al-Jaber"
+   "englishName": "Mal Allah Abdul Rahman Al-Jaber",
+   "photo": "reciters/mal-allah-al-jaber.webp"
   },
   {
    "id": "285",
    "name": "سلمان الصديق",
-   "photo": "reciters/salman-al-siddiq.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/s_sadeiq/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Salman Al-Siddiq"
+   "englishName": "Salman Al-Siddiq",
+   "photo": "reciters/salman-al-siddiq.webp"
   },
   {
    "id": "286",
@@ -9505,10 +9481,10 @@
   {
    "id": "287",
    "name": "عبدالرحمن الشحات",
-   "photo": "reciters/abdul-rahman-al-shahat.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/a_alshahhat/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Abdul Rahman Al-Shahhat"
+   "englishName": "Abdul Rahman Al-Shahhat",
+   "photo": "reciters/abdul-rahman-al-shahat.webp"
   },
   {
    "id": "288",
@@ -9521,14 +9497,13 @@
    "id": "289",
    "name": "هارون بقائي",
    "englishName": "Haroon Baqai",
-   "photo": "reciters/haroun-bqayy.webp",
    "type": "custom",
-   "items": []
+   "items": [],
+   "photo": "reciters/haroun-bqayy.webp"
   },
   {
    "id": "29",
    "name": "عبدالله بخاري",
-   "photo": "reciters/abdullah-bkhary.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/a_bukhari/Rewayat-Hafs-A-n-Assem/",
    "missing": [
@@ -9567,189 +9542,189 @@
     35,
     41
    ],
-   "englishName": "Abdullah Bukhari"
+   "englishName": "Abdullah Bukhari",
+   "photo": "reciters/abdullah-bkhary.webp"
   },
   {
    "id": "290",
    "name": "صالح القريشي",
-   "photo": "reciters/saleh-alquraishi.webp",
    "type": "surah",
    "baseUrl": "https://server16.mp3quran.net/s_alquraishi/Rewayat-Hafs-A-n-Assem/",
-   "englishName": "Saleh Al-Quraishi"
+   "englishName": "Saleh Al-Quraishi",
+   "photo": "reciters/saleh-alquraishi.webp"
   },
   {
    "id": "3",
    "name": "إبراهيم العسيري",
-   "photo": "reciters/ibrahim-al-asiri.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/3siri/",
-   "englishName": "Ibrahim Al-Asiri"
+   "englishName": "Ibrahim Al-Asiri",
+   "photo": "reciters/ibrahim-al-asiri.webp"
   },
   {
    "id": "32",
    "name": "سهل ياسين",
-   "photo": "reciters/sahl-yassin.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/shl/",
-   "englishName": "Sahl Yaseen"
+   "englishName": "Sahl Yaseen",
+   "photo": "reciters/sahl-yassin.webp"
   },
   {
    "id": "33",
    "name": "زكي داغستاني",
-   "photo": "reciters/zaki-daghestani.webp",
    "type": "surah",
    "baseUrl": "https://server9.mp3quran.net/zaki/",
-   "englishName": "Zaki Daghestani"
+   "englishName": "Zaki Daghestani",
+   "photo": "reciters/zaki-daghestani.webp"
   },
   {
    "id": "34",
    "name": "سامي الحسن",
    "englishName": "Sami Al-Hassan",
-   "photo": "reciters/sami-al-hassan.webp",
    "type": "custom",
-   "items": []
+   "items": [],
+   "photo": "reciters/sami-al-hassan.webp"
   },
   {
    "id": "36",
    "name": "سيد رمضان",
-   "photo": "reciters/sayed-ramadan.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/sayed/",
-   "englishName": "Sayed Ramadan"
+   "englishName": "Sayed Ramadan",
+   "photo": "reciters/sayed-ramadan.webp"
   },
   {
    "id": "38",
    "name": "شيرزاد عبدالرحمن طاهر",
-   "photo": "reciters/sherzad-tahir.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/taher/",
-   "englishName": "Sherzad Abdul Rahman Taher"
+   "englishName": "Sherzad Abdul Rahman Taher",
+   "photo": "reciters/sherzad-tahir.webp"
   },
   {
    "id": "39",
    "name": "صابر عبدالحكم",
-   "photo": "reciters/saber-abdel-hakam.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/hkm/",
-   "englishName": "Saber Abdul Hakam"
+   "englishName": "Saber Abdul Hakam",
+   "photo": "reciters/saber-abdel-hakam.webp"
   },
   {
    "id": "40",
    "name": "صالح الصاهود",
-   "photo": "reciters/saleh-al-sahoud.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/sahood/",
-   "englishName": "Saleh Al-Sahoud"
+   "englishName": "Saleh Al-Sahoud",
+   "photo": "reciters/saleh-al-sahoud.webp"
   },
   {
    "id": "41",
    "name": "صالح آل طالب",
    "englishName": "Saleh Al Talib",
-   "photo": "reciters/saleh-al-talib.webp",
    "type": "custom",
-   "items": []
+   "items": [],
+   "photo": "reciters/saleh-al-talib.webp"
   },
   {
    "id": "42",
    "name": "صالح الهبدان",
-   "photo": "reciters/saleh-al-habdan.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/habdan/",
-   "englishName": "Saleh Al-Habdan"
+   "englishName": "Saleh Al-Habdan",
+   "photo": "reciters/saleh-al-habdan.webp"
   },
   {
    "id": "44",
    "name": "صلاح الهاشم",
    "englishName": "Salah Al-Hashim",
-   "photo": "reciters/salah-al-hashem.webp",
    "type": "custom",
-   "items": []
+   "items": [],
+   "photo": "reciters/salah-al-hashem.webp"
   },
   {
    "id": "46",
    "name": "صلاح بو خاطر",
-   "photo": "reciters/salah-boukhatir.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/bu_khtr/",
-   "englishName": "Salah Bukhatir"
+   "englishName": "Salah Bukhatir",
+   "photo": "reciters/salah-boukhatir.webp"
   },
   {
    "id": "48",
    "name": "عادل ريان",
-   "photo": "reciters/adel-rayan.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/ryan/",
-   "englishName": "Adel Rayyan"
+   "englishName": "Adel Rayyan",
+   "photo": "reciters/adel-rayan.webp"
   },
   {
    "id": "49",
    "name": "عبدالبارئ الثبيتي",
-   "photo": "reciters/abdul-bari-al-thubaiti.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/thubti/",
-   "englishName": "Abdul Bari Al-Thubaiti"
+   "englishName": "Abdul Bari Al-Thubaiti",
+   "photo": "reciters/abdul-bari-al-thubaiti.webp"
   },
   {
    "id": "50",
    "name": "عبدالبارئ محمد",
    "englishName": "Abdul Bari Mohammad",
-   "photo": "reciters/abdul-bari-muhammad.webp",
    "type": "custom",
-   "items": []
+   "items": [],
+   "photo": "reciters/abdul-bari-muhammad.webp"
   },
   {
    "id": "55",
    "name": "عبدالعزيز الأحمد",
-   "photo": "reciters/abdul-aziz-al-ahmad.webp",
    "type": "surah",
    "baseUrl": "https://server11.mp3quran.net/a_ahmed/",
-   "englishName": "Abdul Aziz Al-Ahmad"
+   "englishName": "Abdul Aziz Al-Ahmad",
+   "photo": "reciters/abdul-aziz-al-ahmad.webp"
   },
   {
    "id": "57",
    "name": "عبدالله البريمي",
    "englishName": "Abdullah Al-Buraimi",
-   "photo": "reciters/abdullah-al-buraimi.webp",
    "type": "custom",
-   "items": []
+   "items": [],
+   "photo": "reciters/abdullah-al-buraimi.webp"
   },
   {
    "id": "58",
    "name": "عبدالله البعيجان",
-   "photo": "reciters/abdullah-al-buaijan.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/buajan/",
-   "englishName": "Abdullah Al-Buaijan"
+   "englishName": "Abdullah Al-Buaijan",
+   "photo": "reciters/abdullah-al-buaijan.webp"
   },
   {
    "id": "59",
    "name": "عبدالله المطرود",
-   "photo": "reciters/abdullah-al-matroud.webp",
    "type": "surah",
    "baseUrl": "https://server8.mp3quran.net/mtrod/",
-   "englishName": "Abdullah Al-Matroud"
+   "englishName": "Abdullah Al-Matroud",
+   "photo": "reciters/abdullah-al-matroud.webp"
   },
   {
    "id": "60",
    "name": "عبدالله بصفر",
-   "photo": "reciters/abdullah-basfar.webp",
    "type": "surah",
    "baseUrl": "https://server6.mp3quran.net/bsfr/",
-   "englishName": "Abdullah Basfar"
+   "englishName": "Abdullah Basfar",
+   "photo": "reciters/abdullah-basfar.webp"
   },
   {
    "id": "61",
    "name": "عبدالله خياط",
-   "photo": "reciters/abdullah-al-khayyat.webp",
    "type": "surah",
    "baseUrl": "https://server12.mp3quran.net/kyat/",
-   "englishName": "Abdullah Khayyat"
+   "englishName": "Abdullah Khayyat",
+   "photo": "reciters/abdullah-al-khayyat.webp"
   },
   {
    "id": "abu-al-ainin-shisha",
    "name": "أبو العينين شعيشع",
    "englishName": "Abu Al Ainin Shisha",
-   "photo": "reciters/abu-al-ainin-shisha.webp",
    "type": "custom",
    "items": [
     {
@@ -9777,13 +9752,13 @@
      "name": "106 - سورة قريش",
      "url": "https://media.way2quran.com/abu-al-ainin-shisha/hafs-an-asim/106.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/abu-al-ainin-shisha.webp"
   },
   {
    "id": "abu-al-khyr-abdalltyf-bary",
    "name": "أبو الخير عبداللطيف باري",
    "englishName": "Abu Al-Khyr Abdalltyf Bary",
-   "photo": "reciters/abu-al-khyr-abdalltyf-bary.webp",
    "type": "custom",
    "items": [
     {
@@ -10176,13 +10151,13 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/abu-al-khyr-abdalltyf-bary/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/abu-al-khyr-abdalltyf-bary.webp"
   },
   {
    "id": "abu-asem-al-barakati-al-masry",
    "name": "أبو عاصم البركاتي المصري",
    "englishName": "Abu Asem Al Barakati Al Masry",
-   "photo": "reciters/abu-asem-al-barakati-al-masry.webp",
    "type": "custom",
    "items": [
     {
@@ -10435,39 +10410,40 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/abu-asem-al-barakati-al-masry/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/abu-asem-al-barakati-al-masry.webp"
   },
   {
    "id": "abu-bakr-al-hajjaji",
    "name": "أبو بكر الحجاجي",
    "englishName": "Abu Bakr Al Hajjaji",
-   "photo": "reciters/abu-bakr-al-hajjaji.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/abu-bakr-al-hajjaji/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/abu-bakr-al-hajjaji/hafs-an-asim/",
+   "photo": "reciters/abu-bakr-al-hajjaji.webp"
   },
   {
    "id": "abu-bakr-al-shatri",
    "name": "أبو بكر الشاطري",
    "englishName": "Abu Bakr Al Shatri",
-   "photo": "reciters/abu-bakr-al-shatri.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/abu-bakr-al-shatri/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/abu-bakr-al-shatri/hafs-an-asim/",
+   "photo": "reciters/abu-bakr-al-shatri.webp"
   },
   {
    "id": "abu-bakr-al-zabi-al-yemeni",
    "name": "أبو بكر الظبي اليمني",
    "englishName": "Abu Bakr al-Zabi al Yemeni",
-   "photo": "reciters/abu-bakr-al-zabi-al-yemeni.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/abu-bakr-al-zabi-al-yemeni/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/abu-bakr-al-zabi-al-yemeni/hafs-an-asim/",
+   "photo": "reciters/abu-bakr-al-zabi-al-yemeni.webp"
   },
   {
    "id": "abu-bakr-attia-abdel-motaal",
    "name": "أبو بكر عطية عبد المتعال",
    "englishName": "Abu Bakr Attia Abdel Motaal",
-   "photo": "reciters/abu-bakr-attia-abdel-motaal.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/abu-bakr-attia-abdel-motaal/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/abu-bakr-attia-abdel-motaal/hafs-an-asim/",
+   "photo": "reciters/abu-bakr-attia-abdel-motaal.webp"
   },
   {
    "id": "abu-hatem-al-salmi",
@@ -10626,7 +10602,6 @@
    "id": "abu-ishaq-al-huwayni",
    "name": "أبو إسحاق الحويني",
    "englishName": "Abu Ishaq Al Huwayni",
-   "photo": "reciters/abu-ishaq-al-huwayni.webp",
    "type": "custom",
    "items": [
     {
@@ -10639,7 +10614,8 @@
      "name": "92 - سورة الليل",
      "url": "https://media.way2quran.com/abu-ishaq-al-huwayni/hafs-an-asim/092.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/abu-ishaq-al-huwayni.webp"
   },
   {
    "id": "abu-talha-al-busaidi",
@@ -11271,7 +11247,6 @@
    "id": "ahmed-abu-al-maati",
    "name": "أحمد أبو المعاطي",
    "englishName": "Ahmed Abu Al Maati",
-   "photo": "reciters/ahmed-abu-al-maati.webp",
    "type": "custom",
    "items": [
     {
@@ -11314,13 +11289,13 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/ahmed-abu-al-maati/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-abu-al-maati.webp"
   },
   {
    "id": "ahmed-abu-bakr-nafid",
    "name": "أحمد أبو بكر نافد",
    "englishName": "Ahmed Abu Bakr Nafid",
-   "photo": "reciters/ahmed-abu-bakr-nafid.webp",
    "type": "custom",
    "items": [
     {
@@ -11388,21 +11363,21 @@
      "name": "113 - سورة الفلق",
      "url": "https://media.way2quran.com/ahmed-abu-bakr-nafid/hafs-an-asim/113.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-abu-bakr-nafid.webp"
   },
   {
    "id": "ahmed-abu-zeid",
    "name": "أحمد أبو زيد",
    "englishName": "Ahmed Abu Zeid",
-   "photo": "reciters/ahmed-abu-zeid.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/ahmed-abu-zeid/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/ahmed-abu-zeid/hafs-an-asim/",
+   "photo": "reciters/ahmed-abu-zeid.webp"
   },
   {
    "id": "ahmed-al-amiri",
    "name": "أحمد البراء الأميري",
    "englishName": "Ahmed Al Amiri",
-   "photo": "reciters/ahmed-al-amiri.webp",
    "type": "custom",
    "items": [
     {
@@ -11720,13 +11695,13 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/ahmed-al-amiri/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-al-amiri.webp"
   },
   {
    "id": "ahmed-al-arabi",
    "name": "أحمد العربي",
    "englishName": "Ahmed Al Arabi",
-   "photo": "reciters/ahmed-al-arabi.webp",
    "type": "custom",
    "items": [
     {
@@ -11969,29 +11944,29 @@
      "name": "93 - سورة الضحى",
      "url": "https://media.way2quran.com/ahmed-al-arabi/hafs-an-asim/093.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-al-arabi.webp"
   },
   {
    "id": "ahmed-al-bishr",
    "name": "أحمد البشر",
    "englishName": "Ahmed AL Bishr",
-   "photo": "reciters/ahmed-al-bishr.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/ahmed-al-bishr/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/ahmed-al-bishr/hafs-an-asim/",
+   "photo": "reciters/ahmed-al-bishr.webp"
   },
   {
    "id": "ahmed-al-haddad",
    "name": "أحمد الحداد",
    "englishName": "Ahmed Al Haddad",
-   "photo": "reciters/ahmed-al-haddad.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/ahmed-al-haddad/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/ahmed-al-haddad/hafs-an-asim/",
+   "photo": "reciters/ahmed-al-haddad.webp"
   },
   {
    "id": "ahmed-al-halabiyya",
    "name": "أحمد الحلبية",
    "englishName": "Ahmed Al Halabiyya",
-   "photo": "reciters/ahmed-al-halabiyya.webp",
    "type": "custom",
    "items": [
     {
@@ -12069,15 +12044,16 @@
      "name": "100 - سورة العاديات",
      "url": "https://media.way2quran.com/ahmed-al-halabiyya/hafs-an-asim/100.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-al-halabiyya.webp"
   },
   {
    "id": "ahmed-al-hawashi",
    "name": "أحمد الحواشي",
    "englishName": "Ahmed Al Hawashi",
-   "photo": "reciters/ahmed-al-hawashi.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/ahmed-al-hawashi/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/ahmed-al-hawashi/hafs-an-asim/",
+   "photo": "reciters/ahmed-al-hawashi.webp"
   },
   {
    "id": "ahmed-al-jaghsi",
@@ -12090,31 +12066,30 @@
    "id": "ahmed-al-karasi",
    "name": "أحمد الكراسي",
    "englishName": "Ahmed Al Karasi",
-   "photo": "reciters/ahmed-al-karasi.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/ahmed-al-karasi/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/ahmed-al-karasi/hafs-an-asim/",
+   "photo": "reciters/ahmed-al-karasi.webp"
   },
   {
    "id": "ahmed-al-lahdan-al-dosari",
    "name": "أحمد اللحدان الدوسري",
    "englishName": "Ahmed Al Lahdan Al Dosari",
-   "photo": "reciters/ahmed-al-lahdan-al-dosari.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/ahmed-al-lahdan-al-dosari/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/ahmed-al-lahdan-al-dosari/hafs-an-asim/",
+   "photo": "reciters/ahmed-al-lahdan-al-dosari.webp"
   },
   {
    "id": "ahmed-al-marshoud",
    "name": "أحمد المرشود",
    "englishName": "Ahmed Al Marshoud",
-   "photo": "reciters/ahmed-al-marshoud.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/ahmed-al-marshoud/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/ahmed-al-marshoud/hafs-an-asim/",
+   "photo": "reciters/ahmed-al-marshoud.webp"
   },
   {
    "id": "ahmed-al-mesbahi",
    "name": "أحمد المصباحي",
    "englishName": "Ahmed Al Mesbahi",
-   "photo": "reciters/ahmed-al-mesbahi.webp",
    "type": "custom",
    "items": [
     {
@@ -12607,21 +12582,21 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/ahmed-al-mesbahi/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-al-mesbahi.webp"
   },
   {
    "id": "ahmed-al-nafis",
    "name": "أحمد النفيس",
    "englishName": "Ahmed Al Nafis",
-   "photo": "reciters/ahmed-al-nafis.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/ahmed-al-nafis/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/ahmed-al-nafis/hafs-an-asim/",
+   "photo": "reciters/ahmed-al-nafis.webp"
   },
   {
    "id": "ahmed-al-rubai",
    "name": "أحمد الرباعي",
    "englishName": "Ahmed Al Rubai",
-   "photo": "reciters/ahmed-al-rubai.webp",
    "type": "custom",
    "items": [
     {
@@ -13089,13 +13064,13 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/ahmed-al-rubai/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-al-rubai.webp"
   },
   {
    "id": "ahmed-al-ruzaiqi",
    "name": "أحمد الرزيقي",
    "englishName": "Ahmed Al-Ruzaiqi",
-   "photo": "reciters/ahmed-al-ruzaiqi.webp",
    "type": "custom",
    "items": [
     {
@@ -13663,13 +13638,13 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/ahmed-al-ruzaiqi/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-al-ruzaiqi.webp"
   },
   {
    "id": "ahmed-al-saeed-mandour",
    "name": "أحمد السعيد مندور",
    "englishName": "Ahmed Al Saeed Mandour",
-   "photo": "reciters/ahmed-al-saeed-mandour.webp",
    "type": "custom",
    "items": [
     {
@@ -13952,13 +13927,13 @@
      "name": "97 - سورة القدر",
      "url": "https://media.way2quran.com/ahmed-al-saeed-mandour/hafs-an-asim/097.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-al-saeed-mandour.webp"
   },
   {
    "id": "ahmed-al-shafi'i",
    "name": "أحمد الشافعي",
    "englishName": "Ahmed Al Shafi’i",
-   "photo": "reciters/ahmed-al-shafi'i.webp",
    "type": "custom",
    "items": [
     {
@@ -14266,13 +14241,13 @@
      "name": "99 - سورة الزلزلة",
      "url": "https://media.way2quran.com/ahmed-al-shafi'i/hafs-an-asim/099.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-al-shafi'i.webp"
   },
   {
    "id": "ahmed-al-shawi",
    "name": "أحمد الشاوي",
    "englishName": "Ahmed Al Shawi",
-   "photo": "reciters/ahmed-al-shawi.webp",
    "type": "custom",
    "items": [
     {
@@ -14460,7 +14435,8 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/ahmed-al-shawi/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-al-shawi.webp"
   },
   {
    "id": "ahmed-al-silawi",
@@ -14586,7 +14562,6 @@
    "id": "ahmed-bin-hussein-al-majarshi",
    "name": "أحمد بن حسين المجرشي",
    "englishName": "Ahmed bin Hussein Al Majarshi",
-   "photo": "reciters/ahmed-bin-hussein-al-majarshi.webp",
    "type": "custom",
    "items": [
     {
@@ -15154,26 +15129,27 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/ahmed-bin-hussein-al-majarshi/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-bin-hussein-al-majarshi.webp"
   },
   {
    "id": "ahmed-bin-talib-hamid",
    "name": "أحمد بن طالب حميد",
    "englishName": "Ahmed bin Talib Hamid",
-   "photo": "reciters/ahmed-bin-talib-hamid.webp",
    "type": "surah",
    "baseUrl": "https://media.way2quran.com/ahmed-bin-talib-hamid/hafs-an-asim/",
    "missing": [
     23
-   ]
+   ],
+   "photo": "reciters/ahmed-bin-talib-hamid.webp"
   },
   {
    "id": "ahmed-el-batal",
    "name": "أحمد البطل",
    "englishName": "Ahmed El Batal",
-   "photo": "reciters/ahmed-el-batal.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/ahmed-el-batal/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/ahmed-el-batal/hafs-an-asim/",
+   "photo": "reciters/ahmed-el-batal.webp"
   },
   {
    "id": "ahmed-ibrahim",
@@ -15392,7 +15368,6 @@
    "id": "ahmed-ibrahim-gohar",
    "name": "أحمد إبراهيم جوهر",
    "englishName": "Ahmed Ibrahim Gohar",
-   "photo": "reciters/ahmed-ibrahim-gohar.webp",
    "type": "custom",
    "items": [
     {
@@ -15910,13 +15885,13 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/ahmed-ibrahim-gohar/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-ibrahim-gohar.webp"
   },
   {
    "id": "ahmed-ismail",
    "name": "أحمد إسماعيل",
    "englishName": "Ahmed Ismail",
-   "photo": "reciters/ahmed-ismail.webp",
    "type": "custom",
    "items": [
     {
@@ -16079,14 +16054,14 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/ahmed-ismail/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-ismail.webp"
   },
   {
    "id": "ahmed-nasr",
    "name": "أحمد عبد الرازق نصر",
    "englishName": "Ahmed Abdel Razeq Nasr",
    "shortName": "أحمد نصر",
-   "photo": "reciters/ahmed-nasr.webp",
    "type": "custom",
    "items": [
     {
@@ -16419,7 +16394,8 @@
      "name": "85 - سورة البروج",
      "url": "https://media.way2quran.com/ahmed-nasr/hafs-an-asim/085.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/ahmed-nasr.webp"
   },
   {
    "id": "ahmed-osama-al-turjman",
@@ -16513,23 +16489,22 @@
    "id": "imams-of-the-prophet's-masjid",
    "name": "أئمة المسجد النبوي",
    "englishName": "Imams of the Prophet's Masjid",
-   "photo": "reciters/imams-of-the-prophet's-masjid.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/imams-of-the-prophet's-masjid/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/imams-of-the-prophet's-masjid/hafs-an-asim/",
+   "photo": "reciters/imams-of-the-prophet's-masjid.webp"
   },
   {
    "id": "immas-of-al-masjed-al-haram",
    "name": "أئمة الحرم المكي",
    "englishName": "Immas of Al Masjed Al Haram",
-   "photo": "reciters/immas-of-al-masjed-al-haram.webp",
    "type": "surah",
-   "baseUrl": "https://media.way2quran.com/immas-of-al-masjed-al-haram/hafs-an-asim/"
+   "baseUrl": "https://media.way2quran.com/immas-of-al-masjed-al-haram/hafs-an-asim/",
+   "photo": "reciters/immas-of-al-masjed-al-haram.webp"
   },
   {
    "id": "omar-diaa-al-din",
    "name": "عمر ضياء الدين",
    "englishName": "Omar Diaa al-Din",
-   "photo": "reciters/omar-diaa-al-din.webp",
    "type": "custom",
    "items": [
     {
@@ -16787,13 +16762,13 @@
      "name": "78 - سورة النبأ",
      "url": "https://media.way2quran.com/omar-diaa-al-din/hafs-an-asim/078.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/omar-diaa-al-din.webp"
   },
   {
    "id": "abdul-rahman-musaad",
    "name": "عبد الرحمن مسعد",
    "englishName": "Abdul Rahman Musaad",
-   "photo": "reciters/abdul-rahman-musaad.webp",
    "type": "custom",
    "items": [
     {
@@ -17036,7 +17011,38 @@
      "name": "114 - سورة الناس",
      "url": "https://media.way2quran.com/abdul-rahman-musaad/hafs-an-asim/114.mp3"
     }
-   ]
+   ],
+   "photo": "reciters/abdul-rahman-musaad.webp"
+  },
+  {
+   "id": "220",
+   "name": "أحمد نعينع - مرتل",
+   "photo": "reciters/ahmed-nainaa.webp",
+   "type": "surah",
+   "baseUrl": "https://server11.mp3quran.net/ahmad_nu/",
+   "englishName": "Ahmad Nuaina (Murattal)",
+   "deprecated": true,
+   "canonical_id": "9"
+  },
+  {
+   "id": "92",
+   "name": "ياسر الدوسري",
+   "photo": "reciters/yasser-al-dosary.webp",
+   "type": "surah",
+   "baseUrl": "https://server11.mp3quran.net/yasser/",
+   "englishName": "Yasser Al-Dosari",
+   "deprecated": true,
+   "canonical_id": "dosari"
+  },
+  {
+   "id": "245",
+   "name": "منصور السالمي",
+   "photo": "reciters/mansour-al-salmi.webp",
+   "type": "surah",
+   "baseUrl": "https://server14.mp3quran.net/mansor/",
+   "englishName": "Mansour Al-Salmi",
+   "deprecated": true,
+   "canonical_id": "mansour-al-salmi"
   }
  ]
 }

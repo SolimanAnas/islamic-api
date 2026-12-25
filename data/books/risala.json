@@ -48,7 +48,8 @@
    "translations": 71,
    "pdf": "https://risala.prh.gov.sa/storage/contents/489/ar-tsalatsatul_usul-2.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/489",
-   "cover": "books/risala-489.webp"
+   "cover": "books/risala-489.webp",
+   "sha256": "538a06dd7cbc2b0f98811f88657a3d7ac7c4072413cb43ac4aab1cad910982f8"
   },
   {
    "id": "risala-234",
@@ -61,7 +62,8 @@
    "translations": 50,
    "pdf": "https://risala.prh.gov.sa/storage/contents/234/ar-aqidah_sohihah-5.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/234",
-   "cover": "books/risala-234.webp"
+   "cover": "books/risala-234.webp",
+   "sha256": "26c42e1eb9e89485b14de5413ef70a1375f345ca38ce58dabc87ae0121c35e1d"
   },
   {
    "id": "risala-381",
@@ -74,7 +76,8 @@
    "translations": 45,
    "pdf": "https://risala.prh.gov.sa/storage/contents/381/ar-nubzah_fil_aqidah-1.2.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/381",
-   "cover": "books/risala-381.webp"
+   "cover": "books/risala-381.webp",
+   "sha256": "2f00b781c076b376155507a5b0d0ced9e70e43c5aa2a2c0fb13e08a2a65d69ae"
   },
   {
    "id": "risala-107",
@@ -87,7 +90,8 @@
    "translations": 50,
    "pdf": "https://risala.prh.gov.sa/storage/contents/107/ar-hirasah-tauhid-5.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/107",
-   "cover": "books/risala-107.webp"
+   "cover": "books/risala-107.webp",
+   "sha256": "94616ce6452da3cb1dcf9e76ee4a9af0a6a3b21bdbe5431ac76c8abe3e71e22d"
   },
   {
    "id": "risala-235",
@@ -100,7 +104,8 @@
    "translations": 48,
    "pdf": "https://risala.prh.gov.sa/storage/contents/235/ar-tahzir_min_bida.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/235",
-   "cover": "books/risala-235.webp"
+   "cover": "books/risala-235.webp",
+   "sha256": "60a56a74083493d55e8dbafc63390a0c9c248a1b3bf1a6f466e8cc743c4668cf"
   },
   {
    "id": "risala-247",
@@ -113,7 +118,8 @@
    "translations": 58,
    "pdf": "https://risala.prh.gov.sa/storage/contents/247/ar-addurus_almuhimmah-2.1.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/247",
-   "cover": "books/risala-247.webp"
+   "cover": "books/risala-247.webp",
+   "sha256": "f68eba27ddba87e44173080f4e102ada891f6c8c4f8e256b2bb95f92fe327a64"
   },
   {
    "id": "risala-251",
@@ -126,7 +132,8 @@
    "translations": 62,
    "pdf": "https://risala.prh.gov.sa/storage/contents/251/ar-ma_la_yasa-3.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/251",
-   "cover": "books/risala-251.webp"
+   "cover": "books/risala-251.webp",
+   "sha256": "b5a5b89c396560f1b4d3501f80bc0f24a68972654c7f6ba0f40cda99d4e27948"
   },
   {
    "id": "risala-1",
@@ -139,7 +146,8 @@
    "translations": 0,
    "pdf": "https://risala.prh.gov.sa/storage/contents/1/ar-risalah_mujazah_mushtamilah-2.0.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/1",
-   "cover": "books/risala-1.webp"
+   "cover": "books/risala-1.webp",
+   "sha256": "f640e407abfcb4ef67857b797264b89bf7762eb6693a16eab02d280e79a6c52b"
   },
   {
    "id": "risala-106",
@@ -152,7 +160,8 @@
    "translations": 78,
    "pdf": "https://risala.prh.gov.sa/storage/contents/106/ar-kaifiyah_solat_nabi-2.1.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/106",
-   "cover": "books/risala-106.webp"
+   "cover": "books/risala-106.webp",
+   "sha256": "cb715ce0256d2c77592d87e6635205a0cc54f4ea196cb69b1f3de524a26afd11"
   },
   {
    "id": "risala-262",
@@ -165,7 +174,8 @@
    "translations": 5,
    "pdf": "https://risala.prh.gov.sa/storage/contents/262/ar_min-ahkam-toharah-solat_2.0.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/262",
-   "cover": "books/risala-262.webp"
+   "cover": "books/risala-262.webp",
+   "sha256": "84d45fa7b35b9dc2cbbcdfa27d9d1d63dd18bdef5a3ec7d34fb554dcfa2202ff"
   },
   {
    "id": "risala-342",
@@ -178,7 +188,8 @@
    "translations": 53,
    "pdf": "https://risala.prh.gov.sa/storage/contents/342/ar-risalah_fi_dima-3.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/342",
-   "cover": "books/risala-342.webp"
+   "cover": "books/risala-342.webp",
+   "sha256": "457b37d84974201753c610ffdc491a23b7c0d99c7e02247aa3a2946fbcf2a5d3"
   },
   {
    "id": "risala-174",
@@ -191,7 +202,8 @@
    "translations": 43,
    "pdf": "https://risala.prh.gov.sa/storage/contents/174/ar-risalatan_mujizatan-2.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/174",
-   "cover": "books/risala-174.webp"
+   "cover": "books/risala-174.webp",
+   "sha256": "59677157363d058e47f8a8fa9cdb58f88824b21f81f5cbfcb95614c1b36c49bc"
   },
   {
    "id": "risala-209",
@@ -204,7 +216,8 @@
    "translations": 27,
    "pdf": "https://risala.prh.gov.sa/storage/contents/209/ar-attahqiq_walidoh-3.1.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/209",
-   "cover": "books/risala-209.webp"
+   "cover": "books/risala-209.webp",
+   "sha256": "b33f658bda5c1d5f1f06127ef5c1b168d65388f7886b02c62c60dae10f62d6c6"
   },
   {
    "id": "risala-66",
@@ -217,7 +230,8 @@
    "translations": 0,
    "pdf": "https://risala.prh.gov.sa/storage/contents/66/ar_sifat_alhajj_wa_doaa.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/66",
-   "cover": "books/risala-66.webp"
+   "cover": "books/risala-66.webp",
+   "sha256": "d6bc38754c8055555b5f3b04ef841109a2f289cab963e4149135e527b9d5a816"
   },
   {
    "id": "risala-63",
@@ -230,7 +244,8 @@
    "translations": 26,
    "pdf": "https://risala.prh.gov.sa/storage/contents/63/ar-sifat_umrah-2.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/63",
-   "cover": "books/risala-63.webp"
+   "cover": "books/risala-63.webp",
+   "sha256": "7c4bcb747893e38f3ec153234715f0518cde9915c93a4dae861836aa4391dc63"
   },
   {
    "id": "risala-51",
@@ -243,7 +258,8 @@
    "translations": 31,
    "pdf": "https://risala.prh.gov.sa/storage/contents/51/ar-hisnul_muslim-5.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/51",
-   "cover": "books/risala-51.webp"
+   "cover": "books/risala-51.webp",
+   "sha256": "2cf50bfa08f476509668c5b801d9f1d5f3aa247291555e3a1bfcf25861ecf62e"
   },
   {
    "id": "risala-70",
@@ -256,7 +272,8 @@
    "translations": 0,
    "pdf": "https://risala.prh.gov.sa/storage/contents/70/ar_aldoaa_mn_alkitab.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/70",
-   "cover": "books/risala-70.webp"
+   "cover": "books/risala-70.webp",
+   "sha256": "bf5d04e0603a3771e7433ab25fe77aafef3d03c684885b4ff84b6b153ea8b451"
   },
   {
    "id": "risala-208",
@@ -269,7 +286,8 @@
    "translations": 5,
    "pdf": "https://risala.prh.gov.sa/storage/contents/208/ar-addua_arruqa-4.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/208",
-   "cover": "books/risala-208.webp"
+   "cover": "books/risala-208.webp",
+   "sha256": "e28e4e3499a8d3608c6c7b0817395d442d954e3a5723f860147b1a771b51c68b"
   },
   {
    "id": "risala-57",
@@ -282,7 +300,8 @@
    "translations": 72,
    "pdf": "https://risala.prh.gov.sa/storage/contents/57/ar_alwasail-almufidah_2.pdf",
    "url": "https://risala.prh.gov.sa/ar/content/57",
-   "cover": "books/risala-57.webp"
+   "cover": "books/risala-57.webp",
+   "sha256": "b2cc8ddb0c4c22c05963a3d1190b953e659a438d7cfaa377877d765ded102d25"
   }
  ]
 }

@@ -39,6 +39,10 @@ def _summary(r: dict) -> dict:
         "photo": r.get("photo"),
         "photo_url": _photo_url(r),
     }
+    if r.get("deprecated"):
+        out["deprecated"] = True
+        if r.get("canonical_id"):
+            out["canonical_id"] = r["canonical_id"]
     if r["type"] == "surah":
         out["base_url"] = r["baseUrl"]
         out["surah_count"] = 114 - len(r.get("missing") or [])
@@ -155,7 +159,7 @@ def random_station():
 
 @router.get("/stations/{station_id}", summary="One radio station")
 def get_station(station_id: int):
-    stations = get_store().radio_stations
-    if not 1 <= station_id <= len(stations):
+    station = get_store().radio_stations_by_id.get(station_id)
+    if station is None:
         raise HTTPException(status_code=404, detail="Station not found")
-    return {"success": True, "data": stations[station_id - 1]}
+    return {"success": True, "data": station}

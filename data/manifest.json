@@ -8,12 +8,12 @@
    "sha256": "1b038eafd173be4b90a63ff87c18466f4eed71e846747897d3bf063d28fcdbe8"
   },
   "audio/reciters.json": {
-   "size": 487448,
-   "sha256": "0aad0727bdad5c4a3e94bd7c749fc78c531b0f5d87c433740accba66210f9433"
+   "size": 487609,
+   "sha256": "a300d927fd42ae0e96b0d257e5a0981fd6e0322db67de5120127cec3a6148b98"
   },
   "audio/stations.json": {
-   "size": 29695,
-   "sha256": "830e0fe21736bb2a00370d40337df6726fcd0f2cad2c6eca1d5883558b167c80"
+   "size": 32232,
+   "sha256": "1f791275ddf958608b9984c576164eaa0ccd4ed3f10b2ea0b224d77b63e49986"
   },
   "azkar/audio.json": {
    "size": 246,
@@ -40,8 +40,8 @@
    "sha256": "669306e062effdf1edb2ee2dc54c831769c62a4e2a27fe3d69ebc731bd406b1b"
   },
   "books/risala.json": {
-   "size": 18486,
-   "sha256": "f95174357d2eb0d0f7e3bd8871fc4177f1b3bbc9b50c218bbb5d6d8c4caff6f7"
+   "size": 20025,
+   "sha256": "7c5263705a1877658dc645c0095487ad58cb408db72a2dcec2cfd03cee542734"
   },
   "duas/duaa-01.json": {
    "size": 12263,
@@ -227,5 +227,29 @@
    "size": 19308,
    "sha256": "0ceee9a9169b499af50cf09a90dc5665a33b89b759fc30d5475e5bc8ebffd087"
   }
+ },
+ "catalog_sync": {
+  "source_commit": "2c4d064989cbc9e5035e4620cd19a4787c206463",
+  "synced_at": "2026-12-25T13:03:48+00:00",
+  "files": [
+   "books/risala.json",
+   "audio/reciters.json",
+   "audio/stations.json"
+  ],
+  "provenance": {
+   "books/risala.json": {
+    "source_commit": "2c4d064989cbc9e5035e4620cd19a4787c206463",
+    "synced_at": "2026-12-25T13:03:48+00:00"
+   },
+   "audio/reciters.json": {
+    "source_commit": "2c4d064989cbc9e5035e4620cd19a4787c206463",
+    "synced_at": "2026-12-25T13:03:48+00:00"
+   },
+   "audio/stations.json": {
+    "source_commit": "2c4d064989cbc9e5035e4620cd19a4787c206463",
+    "synced_at": "2026-12-25T13:03:48+00:00"
+   }
+  },
+  "scope": "Audio and book catalog metadata only; other datasets retain baseline provenance."
  }
 }
