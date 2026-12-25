@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Islamic Books, Tajweed &amp; Arabic Grammar API</title>
+  <meta name="description" content="Browse classical tajweed and Arabic grammar texts, Islamic book catalog metadata and Thabat content using JSON and REST.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Anas Soliman">
+  <link rel="canonical" href="https://solimananas.github.io/islamic-api/docs/islamic-texts-api.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solimananas.github.io/islamic-api/docs/islamic-texts-api.html">
+  <meta property="og:title" content="Islamic Books, Tajweed &amp; Arabic Grammar API">
+  <meta property="og:description" content="Browse classical tajweed and Arabic grammar texts, Islamic book catalog metadata and Thabat content using JSON and REST.">
+  <meta property="og:site_name" content="Islamic API">
+  <meta property="og:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Islamic API project branding">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Islamic Books, Tajweed &amp; Arabic Grammar API">
+  <meta name="twitter:description" content="Browse classical tajweed and Arabic grammar texts, Islamic book catalog metadata and Thabat content using JSON and REST.">
+  <meta name="twitter:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta name="twitter:image:alt" content="Islamic API project branding">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Islamic Books, Tajweed & Arabic Grammar API",
+  "description": "Browse classical tajweed and Arabic grammar texts, Islamic book catalog metadata and Thabat content using JSON and REST.",
+  "url": "https://solimananas.github.io/islamic-api/docs/islamic-texts-api.html",
+  "inLanguage": "en"
+}</script>
+
+  <link rel="stylesheet" href="../static/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary navigation"><a class="brand" href="../">☪ Islamic API</a><a href="../docs/">Guides</a><a href="../docs/datasets.html">Datasets</a><a href="https://github.com/SolimanAnas/islamic-api">GitHub</a><a href="../ar/">العربية</a></nav></header>
+<main id="main">
+<p class="eyebrow">Developer guide</p><h1>Islamic Books, Tajweed &amp; Arabic Grammar API</h1><p lang="ar" dir="rtl" class="arabic-title">المتون · التجويد · النحو · المكتبة</p><p class="lead">Browse classical tajweed and Arabic grammar texts, Islamic book catalog metadata and Thabat content using JSON and REST.</p><aside><strong>Start locally:</strong> <a href="index.html#quickstart">Run the API</a> on port 8000. The configured hosted endpoint is <a href="https://islamic-api.fly.dev/health">https://islamic-api.fly.dev</a>; check availability before depending on it. JSON files below can be read without the server.</aside><section><h2>Classical learning texts</h2><p>Mutun endpoints include Tuhfat al-Atfal, al-Muqaddima al-Jazariyya and al-Ajurrumiyya with simple explanations and timed references where supplied. Explanations marked for review require qualified teacher review before authoritative educational use.</p></section><section><h2>Arabic grammar learning</h2><p>The children&#x27;s grammar collection organizes lessons by topic. Pair lessons with source references, accessible Arabic fonts, selectable text and correct RTL direction.</p></section><section><h2>Book discovery and Thabat</h2><p>Browse Risalat al-Haramain metadata including publisher references and covers. Publisher terms determine redistribution rights, not inclusion in a catalog. Thabat provides passages on repentance and steadfastness with references.</p></section><section><h2>REST API examples</h2><div class="table-wrap"><table><thead><tr><th>Request</th><th>Purpose</th></tr></thead><tbody><tr><td><code>GET /v1/mutun</code></td><td>List learning texts.</td></tr><tr><td><code>GET /v1/mutun/nahw-kids</code></td><td>Children&#x27;s grammar lessons.</td></tr><tr><td><code>GET /v1/books</code></td><td>Discover libraries.</td></tr><tr><td><code>GET /v1/books/risala</code></td><td>Risalat al-Haramain metadata.</td></tr><tr><td><code>GET /v1/thabat</code></td><td>Thabat sections.</td></tr></tbody></table></div><pre><code>curl &quot;http://localhost:8000/v1/mutun&quot;
+curl &quot;http://localhost:8000/v1/mutun/nahw-kids&quot;</code></pre></section><section><h2>Static JSON datasets</h2><p>These data files are not the REST response envelope; retain source references and applicable terms.</p><ul><li><a href="../data/mutun/tajweed/tuhfa.json">Tuhfat al-Atfal JSON</a></li><li><a href="../data/mutun/nahw/ajurrumiyya.json">Al-Ajurrumiyya JSON</a></li><li><a href="../data/books/risala.json">Risalat al-Haramain catalog JSON</a></li><li><a href="../data/thabat/thabat.json">Thabat JSON</a></li></ul></section><section><h2>Continue exploring</h2><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/ENDPOINTS.md">Complete endpoint reference</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Data sources and licenses</a> · <a href="datasets.html">All datasets</a></p><ul><li><a href="quran-api.html">Quran, mushaf &amp; tafsir</a></li><li><a href="hadith-api.html">Hadith collections</a></li><li><a href="adhkar-dua-api.html">Adhkar &amp; duas</a></li><li><a href="quran-audio-radio-api.html">Quran audio &amp; radio</a></li><li><a href="prayer-calendar-api.html">Prayer times &amp; Hijri calendar</a></li></ul></section>
+</main>
+<footer><p>Islamic API · built on Zad Al-Muslim data.</p><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Source &amp; attribution</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/LICENSE">License for code</a> · <a href="https://github.com/SolimanAnas/islamic-api/pulls">Contribute</a></p></footer>
+</body>
+</html>

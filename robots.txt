@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# GitHub Pages project site: the host-level /robots.txt controls origin-wide crawling.
 Sitemap: https://solimananas.github.io/islamic-api/sitemap.xml

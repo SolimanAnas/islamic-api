@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quran Audio &amp; Radio API</title>
+  <meta name="description" content="Quran recitation and radio metadata for developers: 260 active recitation entries, 173 station entries, surah lookup and ayah-by-ayah references.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Anas Soliman">
+  <link rel="canonical" href="https://solimananas.github.io/islamic-api/docs/quran-audio-radio-api.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solimananas.github.io/islamic-api/docs/quran-audio-radio-api.html">
+  <meta property="og:title" content="Quran Audio &amp; Radio API">
+  <meta property="og:description" content="Quran recitation and radio metadata for developers: 260 active recitation entries, 173 station entries, surah lookup and ayah-by-ayah references.">
+  <meta property="og:site_name" content="Islamic API">
+  <meta property="og:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Islamic API project branding">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quran Audio &amp; Radio API">
+  <meta name="twitter:description" content="Quran recitation and radio metadata for developers: 260 active recitation entries, 173 station entries, surah lookup and ayah-by-ayah references.">
+  <meta name="twitter:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta name="twitter:image:alt" content="Islamic API project branding">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Quran Audio & Radio API",
+  "description": "Quran recitation and radio metadata for developers: 260 active recitation entries, 173 station entries, surah lookup and ayah-by-ayah references.",
+  "url": "https://solimananas.github.io/islamic-api/docs/quran-audio-radio-api.html",
+  "inLanguage": "en"
+}</script>
+
+  <link rel="stylesheet" href="../static/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary navigation"><a class="brand" href="../">☪ Islamic API</a><a href="../docs/">Guides</a><a href="../docs/datasets.html">Datasets</a><a href="https://github.com/SolimanAnas/islamic-api">GitHub</a><a href="../ar/">العربية</a></nav></header>
+<main id="main">
+<p class="eyebrow">Developer guide</p><h1>Quran Audio &amp; Radio API</h1><p lang="ar" dir="rtl" class="arabic-title">تلاوات القرآن · إذاعات القرآن</p><p class="lead">Quran recitation and radio metadata for developers: 260 active recitation entries, 173 station entries, surah lookup and ayah-by-ayah references.</p><aside><strong>Start locally:</strong> <a href="index.html#quickstart">Run the API</a> on port 8000. The configured hosted endpoint is <a href="https://islamic-api.fly.dev/health">https://islamic-api.fly.dev</a>; check availability before depending on it. JSON files below can be read without the server.</aside><section><h2>Discover recitation editions</h2><p>The Zad Al-Muslim catalog contains 260 active recitation entries; one reciter can have several riwayah or recitation types. An entry ID identifies an edition, not a distinct person. Discover IDs via the listing and preserve saved older identifiers.</p></section><section><h2>Retrieve audio references</h2><p>Use reciter ID and surah number to retrieve a track URL. Some collections are incomplete, so a 404 is valid for missing tracks. Ayah-by-ayah references are separate from full-surah references. The API returns metadata, not audio streams.</p></section><section><h2>Quran radio stations</h2><p>The catalog contains 173 station entries with fallback URL metadata where available. Streams may move or go offline. Show connection state, apply bounded retries, and respect publisher terms. A catalog entry does not guarantee live playback.</p></section><section><h2>Respect media ownership</h2><p>Recordings and portraits remain the work of their respective rights holders. The MIT code license does not grant redistribution rights for recordings or portraits. Check provider terms for your use.</p></section><section><h2>REST API examples</h2><div class="table-wrap"><table><thead><tr><th>Request</th><th>Purpose</th></tr></thead><tbody><tr><td><code>GET /v1/audio/reciters</code></td><td>List recitation entries.</td></tr><tr><td><code>GET /v1/audio/reciters/basit_murattal</code></td><td>Read one edition.</td></tr><tr><td><code>GET /v1/audio/reciters/basit_murattal/surah/1</code></td><td>Reference for Surah al-Fatiha.</td></tr><tr><td><code>GET /v1/audio/ayah-reciters</code></td><td>Ayah-by-ayah metadata.</td></tr><tr><td><code>GET /v1/audio/stations?per_page=200</code></td><td>Station metadata.</td></tr></tbody></table></div><pre><code>curl &quot;http://localhost:8000/v1/audio/reciters&quot;
+curl &quot;http://localhost:8000/v1/audio/reciters/basit_murattal&quot;</code></pre></section><section><h2>Static JSON datasets</h2><p>These data files are not the REST response envelope; retain source references and applicable terms.</p><ul><li><a href="../data/audio/reciters.json">Recitation catalog JSON (metadata)</a></li><li><a href="../data/audio/ayah-reciters.json">Ayah recitation references JSON</a></li><li><a href="../data/audio/stations.json">Radio station references JSON</a></li></ul></section><section><h2>Continue exploring</h2><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/ENDPOINTS.md">Complete endpoint reference</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Data sources and licenses</a> · <a href="datasets.html">All datasets</a></p><ul><li><a href="quran-api.html">Quran, mushaf &amp; tafsir</a></li><li><a href="hadith-api.html">Hadith collections</a></li><li><a href="adhkar-dua-api.html">Adhkar &amp; duas</a></li><li><a href="prayer-calendar-api.html">Prayer times &amp; Hijri calendar</a></li><li><a href="islamic-texts-api.html">Classical texts &amp; books</a></li></ul></section>
+</main>
+<footer><p>Islamic API · built on Zad Al-Muslim data.</p><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Source &amp; attribution</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/LICENSE">License for code</a> · <a href="https://github.com/SolimanAnas/islamic-api/pulls">Contribute</a></p></footer>
+</body>
+</html>

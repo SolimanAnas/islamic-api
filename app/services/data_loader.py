@@ -83,6 +83,7 @@ class DataStore:
         self.thabat: dict = {}
         # Audio
         self.radio_stations: list[dict] = []
+        self.radio_stations_by_id: dict[int, dict] = {}
         self.reciters: list[dict] = []
         self.reciters_by_id: dict[str, dict] = {}
         self.ayah_reciters: dict = {}
@@ -441,10 +442,12 @@ def _load_audio(store: DataStore):
     data = _load_json("audio/stations.json")
     if data:
         store.radio_stations = [{"id": i + 1, **s} for i, s in enumerate(data.get("stations", []))]
+        store.radio_stations_by_id = {s["id"]: s for s in store.radio_stations}
     data = _load_json("audio/reciters.json")
     if data:
-        store.reciters = data.get("reciters", [])
-        store.reciters_by_id = {str(r["id"]): r for r in store.reciters}
+        all_reciters = data.get("reciters", [])
+        store.reciters = [r for r in all_reciters if not r.get("deprecated")]
+        store.reciters_by_id = {str(r["id"]): r for r in all_reciters}
     store.ayah_reciters = _load_json("audio/ayah-reciters.json") or {}
     print(f"  Audio: {len(store.reciters)} reciters, {len(store.radio_stations)} stations, "
           f"{len(store.ayah_reciters.get('reciters', []))} ayah-by-ayah reciters")

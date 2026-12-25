@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hadith API | Sahih Bukhari, Muslim &amp; Sunan</title>
+  <meta name="description" content="Explore 13 hadith collections, Arabic hadith search, chapters, available English translations and source grading.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Anas Soliman">
+  <link rel="canonical" href="https://solimananas.github.io/islamic-api/docs/hadith-api.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solimananas.github.io/islamic-api/docs/hadith-api.html">
+  <meta property="og:title" content="Hadith API | Sahih Bukhari, Muslim &amp; Sunan">
+  <meta property="og:description" content="Explore 13 hadith collections, Arabic hadith search, chapters, available English translations and source grading.">
+  <meta property="og:site_name" content="Islamic API">
+  <meta property="og:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Islamic API project branding">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hadith API | Sahih Bukhari, Muslim &amp; Sunan">
+  <meta name="twitter:description" content="Explore 13 hadith collections, Arabic hadith search, chapters, available English translations and source grading.">
+  <meta name="twitter:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta name="twitter:image:alt" content="Islamic API project branding">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Hadith API | Sahih Bukhari, Muslim & Sunan",
+  "description": "Explore 13 hadith collections, Arabic hadith search, chapters, available English translations and source grading.",
+  "url": "https://solimananas.github.io/islamic-api/docs/hadith-api.html",
+  "inLanguage": "en"
+}</script>
+
+  <link rel="stylesheet" href="../static/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary navigation"><a class="brand" href="../">☪ Islamic API</a><a href="../docs/">Guides</a><a href="../docs/datasets.html">Datasets</a><a href="https://github.com/SolimanAnas/islamic-api">GitHub</a><a href="../ar/">العربية</a></nav></header>
+<main id="main">
+<p class="eyebrow">Developer guide</p><h1>Hadith API | Sahih Bukhari, Muslim &amp; Sunan</h1><p lang="ar" dir="rtl" class="arabic-title">الحديث النبوي · الصحيحان · السنن</p><p class="lead">Explore 13 hadith collections, Arabic hadith search, chapters, available English translations and source grading.</p><aside><strong>Start locally:</strong> <a href="index.html#quickstart">Run the API</a> on port 8000. The configured hosted endpoint is <a href="https://islamic-api.fly.dev/health">https://islamic-api.fly.dev</a>; check availability before depending on it. JSON files below can be read without the server.</aside><section><h2>Retrieve collections and chapters</h2><p>Discover stable collection IDs first. The collections include Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa&#x27;i, Ibn Majah, Mishkat, Riyad as-Salihin, Bulugh al-Maram, al-Adab al-Mufrad, ash-Shama&#x27;il, Nawawi&#x27;s Forty and Forty Qudsi.</p></section><section><h2>Search and paginate</h2><p>Search Arabic text across collections and use pagination metadata instead of guessing the number of results. Handle empty results and missing records.</p></section><section><h2>Preserve source identifiers</h2><p>Numbering conventions differ between editions. Store collection ID and hadith number together; display book, chapter and source. English is only available in certain collections. Report supplied grades rather than assigning new grades.</p></section><section><h2>REST API examples</h2><div class="table-wrap"><table><thead><tr><th>Request</th><th>Purpose</th></tr></thead><tbody><tr><td><code>GET /v1/hadith/collections</code></td><td>Discover collections.</td></tr><tr><td><code>GET /v1/hadith/bukhari/sections</code></td><td>List Bukhari books.</td></tr><tr><td><code>GET /v1/hadith/bukhari/sections/2</code></td><td>Read section 2.</td></tr><tr><td><code>GET /v1/hadith/bukhari/1</code></td><td>Read one hadith.</td></tr><tr><td><code>GET /v1/hadith/daily</code></td><td>Daily hadith.</td></tr></tbody></table></div><pre><code>curl &quot;http://localhost:8000/v1/hadith/collections&quot;
+curl &quot;http://localhost:8000/v1/hadith/bukhari/sections&quot;</code></pre></section><section><h2>Static JSON datasets</h2><p>These data files are not the REST response envelope; retain source references and applicable terms.</p><ul><li><a href="../data/hadith/index.json">Hadith collection index</a></li><li><a href="../data/hadith/selected.json">Selected hadith</a></li><li><a href="../data/hadith/nawawi40.json">An-Nawawi&#x27;s Forty JSON</a></li><li><a href="../data/hadith/qudsi40.json">Forty Hadith Qudsi JSON</a></li></ul></section><section><h2>Continue exploring</h2><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/ENDPOINTS.md">Complete endpoint reference</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Data sources and licenses</a> · <a href="datasets.html">All datasets</a></p><ul><li><a href="quran-api.html">Quran, mushaf &amp; tafsir</a></li><li><a href="adhkar-dua-api.html">Adhkar &amp; duas</a></li><li><a href="quran-audio-radio-api.html">Quran audio &amp; radio</a></li><li><a href="prayer-calendar-api.html">Prayer times &amp; Hijri calendar</a></li><li><a href="islamic-texts-api.html">Classical texts &amp; books</a></li></ul></section>
+</main>
+<footer><p>Islamic API · built on Zad Al-Muslim data.</p><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Source &amp; attribution</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/LICENSE">License for code</a> · <a href="https://github.com/SolimanAnas/islamic-api/pulls">Contribute</a></p></footer>
+</body>
+</html>

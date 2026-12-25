@@ -14,11 +14,11 @@ class Settings(BaseSettings):
     APP_NAME: str = "Islamic API"
     APP_VERSION: str = "2.0.0"
     APP_DESCRIPTION: str = (
-        "Free, open Islamic data API: the Quran (Uthmani and QPC Hafs text, 5 translations, "
+        "Self-hostable Islamic data API: the Quran (Uthmani and QPC Hafs text, 5 translations, "
         "juz/hizb/page structure, mushaf images and ayah coordinates), 4 tafsir books plus "
         "al-Muyassar, 13 hadith collections, Hisn al-Muslim and the daily adhkar, duas, "
-        "263 reciters and 173 radio stations, offline prayer times, qibla and the Hijri "
-        "calendar, and classical tajweed and Arabic grammar texts. All data comes from the "
+        "260 active recitation entries and 173 radio stations, offline prayer times, qibla and the Hijri "
+        "calendar, and classical tajweed and Arabic grammar texts. Data originates from the "
         "Zad Al-Muslim app (github.com/SolimanAnas/Tasbee7)."
     )
     APP_URL: str = "https://islamic-api.fly.dev"

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prayer Times, Qibla &amp; Hijri Calendar API</title>
+  <meta name="description" content="REST examples for offline prayer-time calculation, monthly salah calendars, qibla direction, Hijri date conversion and Islamic occasions.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Anas Soliman">
+  <link rel="canonical" href="https://solimananas.github.io/islamic-api/docs/prayer-calendar-api.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solimananas.github.io/islamic-api/docs/prayer-calendar-api.html">
+  <meta property="og:title" content="Prayer Times, Qibla &amp; Hijri Calendar API">
+  <meta property="og:description" content="REST examples for offline prayer-time calculation, monthly salah calendars, qibla direction, Hijri date conversion and Islamic occasions.">
+  <meta property="og:site_name" content="Islamic API">
+  <meta property="og:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Islamic API project branding">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prayer Times, Qibla &amp; Hijri Calendar API">
+  <meta name="twitter:description" content="REST examples for offline prayer-time calculation, monthly salah calendars, qibla direction, Hijri date conversion and Islamic occasions.">
+  <meta name="twitter:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta name="twitter:image:alt" content="Islamic API project branding">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Prayer Times, Qibla & Hijri Calendar API",
+  "description": "REST examples for offline prayer-time calculation, monthly salah calendars, qibla direction, Hijri date conversion and Islamic occasions.",
+  "url": "https://solimananas.github.io/islamic-api/docs/prayer-calendar-api.html",
+  "inLanguage": "en"
+}</script>
+
+  <link rel="stylesheet" href="../static/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary navigation"><a class="brand" href="../">☪ Islamic API</a><a href="../docs/">Guides</a><a href="../docs/datasets.html">Datasets</a><a href="https://github.com/SolimanAnas/islamic-api">GitHub</a><a href="../ar/">العربية</a></nav></header>
+<main id="main">
+<p class="eyebrow">Developer guide</p><h1>Prayer Times, Qibla &amp; Hijri Calendar API</h1><p lang="ar" dir="rtl" class="arabic-title">مواقيت الصلاة · القبلة · التقويم الهجري</p><p class="lead">REST examples for offline prayer-time calculation, monthly salah calendars, qibla direction, Hijri date conversion and Islamic occasions.</p><aside><strong>Start locally:</strong> <a href="index.html#quickstart">Run the API</a> on port 8000. The configured hosted endpoint is <a href="https://islamic-api.fly.dev/health">https://islamic-api.fly.dev</a>; check availability before depending on it. JSON files below can be read without the server.</aside><section><h2>Calculate locally</h2><p>Prayer times use the Python port of Adhan. Set latitude and longitude or a supported city, calculation method and Hanafi/Shafi&#x27;i Asr rule. Inspect the returned timezone source; coordinates outside known cities may require explicit tz.</p></section><section><h2>Today and monthly schedules</h2><p>Use the daily times endpoint or monthly calendar. Local calculation needs no third-party prayer API. Dates, offsets and daylight-saving rules matter when scheduling reminders.</p></section><section><h2>Qibla and Hijri dates</h2><p>Qibla is the bearing toward the Kaaba, not a device compass reading. Hijri conversion uses Umm al-Qura tables. Local moon sighting may differ from the calculated dates of observance.</p></section><section><h2>REST API examples</h2><div class="table-wrap"><table><thead><tr><th>Request</th><th>Purpose</th></tr></thead><tbody><tr><td><code>GET /v1/prayer/times?city=Cairo</code></td><td>Calculate Cairo prayer times.</td></tr><tr><td><code>GET /v1/prayer/times?lat=51.5&amp;lon=-0.12&amp;method=MWL&amp;madhab=hanafi</code></td><td>Coordinates and method.</td></tr><tr><td><code>GET /v1/prayer/methods</code></td><td>Available methods.</td></tr><tr><td><code>GET /v1/prayer/qibla?city=Cairo</code></td><td>Qibla bearing.</td></tr><tr><td><code>GET /v1/calendar/to-hijri?date=2026-12-25</code></td><td>Convert Gregorian date.</td></tr><tr><td><code>GET /v1/calendar/occasions?year=1448</code></td><td>Islamic occasions.</td></tr></tbody></table></div><pre><code>curl &quot;http://localhost:8000/v1/prayer/times?city=Cairo&quot;
+curl &quot;http://localhost:8000/v1/prayer/times?lat=51.5&amp;lon=-0.12&amp;method=MWL&amp;madhab=hanafi&quot;</code></pre></section><section><h2>Static JSON datasets</h2><p>These data files are not the REST response envelope; retain source references and applicable terms.</p><ul><li><a href="../data/prayer/cities.json">City coordinates and time zones JSON</a></li></ul></section><section><h2>Continue exploring</h2><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/ENDPOINTS.md">Complete endpoint reference</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Data sources and licenses</a> · <a href="datasets.html">All datasets</a></p><ul><li><a href="quran-api.html">Quran, mushaf &amp; tafsir</a></li><li><a href="hadith-api.html">Hadith collections</a></li><li><a href="adhkar-dua-api.html">Adhkar &amp; duas</a></li><li><a href="quran-audio-radio-api.html">Quran audio &amp; radio</a></li><li><a href="islamic-texts-api.html">Classical texts &amp; books</a></li></ul></section>
+</main>
+<footer><p>Islamic API · built on Zad Al-Muslim data.</p><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Source &amp; attribution</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/LICENSE">License for code</a> · <a href="https://github.com/SolimanAnas/islamic-api/pulls">Contribute</a></p></footer>
+</body>
+</html>

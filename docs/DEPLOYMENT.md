@@ -4,7 +4,7 @@
 
 ### Prerequisites
 - GitHub account
-- Fly.io account ([fly.io](https://fly.io) — free tier works)
+- Fly.io account ([fly.io](https://fly.io)); check billing and plan limits before provisioning.
 
 ### CLI Deploy
 
@@ -55,10 +55,9 @@ primary_region = "ams"
   cpus = 1
 ```
 
-### Cost
-- **Free allowance:** 3 shared-cpu-1x VMs, 256MB RAM, 160GB bandwidth/month
-- **Your usage:** 1 VM, 512MB RAM → ~$0-2/month (within free allowance)
-- **Always-on:** `min_machines_running = 1` ensures no cold starts
+### Cost and availability
+
+Review the [current Fly.io pricing](https://fly.io/docs/about/pricing/) and instance costs. Hosting is not inherently free. Verify health after deployment; an always-on setting does not guarantee reachability. The configured hostname is islamic-api.fly.dev; it may be unavailable until a working deployment is provisioned.
 
 ### Custom Domain
 
@@ -104,8 +103,8 @@ railway open
 ```
 
 ### Cost
-- $5/month for always-on (no sleep)
-- 500 hours/month included
+
+Check [Railway pricing](https://railway.com/pricing) before deploying.
 
 ---
 
@@ -124,8 +123,8 @@ railway open
 5. Click **Deploy**
 
 ### Cost
-- **Free tier:** 750 hours/month, sleeps after 15min inactivity
-- **Starter ($7/month):** Always-on, no sleep
+
+Check [Render pricing](https://render.com/pricing) for current costs and sleep behavior.
 
 ---
 
@@ -156,7 +155,7 @@ docker-compose up --build -d
 
 ### Steps
 
-1. Create a $6/month droplet (Ubuntu 22.04)
+1. Create a suitably sized droplet (check [DigitalOcean pricing](https://www.digitalocean.com/pricing/droplets)).
 2. SSH into the server
 3. Install Docker:
    ```bash
@@ -215,7 +214,7 @@ server {
 
 ## Updating the data
 
-Data comes from the Zad Al-Muslim app. Run the **Sync data from Zad Al-Muslim** workflow
+Data originates in Zad Al-Muslim. The current sync updates audio and book catalog metadata only, retaining original IDs and per-file provenance. It does not copy databases or additional media. Run the **Sync data from Zad Al-Muslim** workflow
 (Actions tab), or locally:
 
 ```bash
@@ -225,13 +224,15 @@ python scripts/gen_endpoints_md.py
 python -m pytest
 ```
 
-Then deploy as usual (`fly deploy`).
+Review and merge the catalog PR only after tests pass. Deploy to your authorized hosting environment when ready.
 
 ---
 
 ## Monitoring
 
 ### Health check
+
+Use your running instance. For a local installation, use http://localhost:8000. For the configured Fly hostname, check /health before depending on it. The Pages website only serves static docs and datasets.
 
 ```bash
 curl https://your-api.com/health

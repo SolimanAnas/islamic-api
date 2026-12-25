@@ -56,3 +56,14 @@ def test_book_covers_exist():
     for b in lib["books"]:
         if b.get("cover"):
             assert (STATIC_DIR / b["cover"]).exists(), b["cover"]
+
+
+def test_haramain_checksums_without_mirrors():
+    import re
+
+    catalog = json.loads((DATA_DIR / "books/risala.json").read_text(encoding="utf-8"))
+    assert len(catalog["books"]) == 19
+    for book in catalog["books"]:
+        assert re.fullmatch(r"[0-9a-f]{64}", book["sha256"])
+        assert book["pdf"].startswith("https://risala.prh.gov.sa/")
+        assert "mirror" not in book

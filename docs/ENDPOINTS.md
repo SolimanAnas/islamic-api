@@ -1,7 +1,8 @@
 # Endpoint reference
 
-Generated from the OpenAPI schema by `scripts/gen_endpoints_md.py`; the interactive version is at
-<https://islamic-api.fly.dev/docs>. Every endpoint is a `GET`, needs no key, and returns JSON.
+Generated from the OpenAPI schema by `scripts/gen_endpoints_md.py`; the interactive version is available at `http://127.0.0.1:8000/docs` when self-hosting.
+The configured hosted endpoint is <https://islamic-api.fly.dev/docs>; availability may vary. Each endpoint below is a
+`GET` and needs no key.
 
 Successful responses: `{"success": true, "data": ..., "meta": {...}}` (`meta` on paginated lists:
 `page`, `per_page`, `total`, `total_pages`). Errors: `{"success": false, "error": {"status", "message",
@@ -430,7 +431,7 @@ Get a dua book.
 
 ## Audio
 
-263 reciters, ayah-by-ayah audio and 173 radio stations.
+260 active recitation entries, ayah-by-ayah audio and 173 radio stations.
 
 ### `GET /v1/audio/reciters`
 

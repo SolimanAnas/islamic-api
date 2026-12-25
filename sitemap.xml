@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://solimananas.github.io/islamic-api/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://solimananas.github.io/islamic-api/</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/docs/</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/docs/datasets.html</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/ar/</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/docs/quran-api.html</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/docs/hadith-api.html</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/docs/adhkar-dua-api.html</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/docs/quran-audio-radio-api.html</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/docs/prayer-calendar-api.html</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/docs/islamic-texts-api.html</loc></url>
+  <url><loc>https://solimananas.github.io/islamic-api/docs/endpoints.html</loc></url>
 </urlset>

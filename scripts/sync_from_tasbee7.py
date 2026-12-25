@@ -1,19 +1,11 @@
 #!/usr/bin/env python3
-"""Rebuild the API's data/ directory from a Zad Al-Muslim (Tasbee7) checkout.
+"""Refresh reviewable audio and book catalog metadata from a committed Tasbee7 checkout.
 
-Tasbee7 is the source of truth for every dataset the API serves: the Quran
-text, translations and structure, the hadith collections, Hisn al-Muslim and
-the adhkar, duas, reciters, radio stations, cities, the tajweed / nahw texts
-and the PDF library. This script copies or converts each of them into the
-layout app/services/data_loader.py reads, and records what it did in
-data/manifest.json (source commit, file sizes and SHA-256 hashes).
+Usage: python scripts/sync_from_tasbee7.py /path/to/Tasbee7
 
-Usage:
-    python scripts/sync_from_tasbee7.py /path/to/Tasbee7
-
-Some Tasbee7 datasets live in JavaScript files (js/*.js, data/cities.js).
-Those are evaluated with Node.js inside an isolated `vm` context, so Node
-must be on PATH.
+The Quran, Hadith, translations, other datasets, databases and static
+media remain untouched. Historical conversion helpers below document the
+original import; the command never invokes them. No media URLs are fetched.
 """
 
 from __future__ import annotations
@@ -179,8 +171,8 @@ const ctx = { console: { log() {}, warn() {}, error() {} } };
 ctx.window = ctx; ctx.self = ctx; ctx.globalThis = ctx;
 ctx.module = { exports: {} };
 vm.createContext(ctx);
-for (const f of files) vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f });
-const out = vm.runInContext('(' + expr + ')', ctx);
+for (const f of files) vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f, timeout: 1000 });
+const out = vm.runInContext('(' + expr + ')', ctx, { timeout: 1000 });
 process.stdout.write(JSON.stringify(out));
 """
 
@@ -189,7 +181,7 @@ def node_eval(files: list[Path], expr: str):
     """Evaluate Tasbee7 JS files in a sandbox and return `expr` as Python data."""
     arg = json.dumps([[str(f) for f in files], expr])
     res = subprocess.run(
-        ["node", "-e", _NODE_EVAL, arg], capture_output=True, text=True, check=True
+        ["node", "-e", _NODE_EVAL, arg], capture_output=True, text=True, check=True, timeout=15
     )
     return json.loads(res.stdout)
 
@@ -222,6 +214,8 @@ def copy_json(src: Path, rel: str):
 
 def copy(src: Path, rel: str) -> Path:
     out = DATA / rel
+    if src.suffix.lower() in {".db", ".sqlite", ".sqlite3"} or out.suffix.lower() in {".db", ".sqlite", ".sqlite3"}:
+        raise SystemExit("Database copies are not permitted by this sync")
     out.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(src, out)
     return out
@@ -386,50 +380,96 @@ def sync_duas(t7: Path):
 # ---------------------------------------------------------------------------
 # Audio
 # ---------------------------------------------------------------------------
-def sync_audio(t7: Path):
-    names = node_eval(
-        [t7 / "js/radio-stations.js", t7 / "js/i18n/names.js"], "window.I18N_NAMES"
-    )
+def sync_audio(t7: Path) -> list[str]:
+    """Update metadata only, preserving published station and reciter IDs."""
+    aliases = {"220": "9", "92": "dosari", "245": "mansour-al-salmi"}
+    names = node_eval([t7 / "js/radio-stations.js", t7 / "js/i18n/names.js"], "window.I18N_NAMES")
+    old_reciters = load(DATA / "audio/reciters.json")["reciters"]
+    by_id = {str(r["id"]): r for r in old_reciters}
     reciters = []
     for f in sorted((t7 / "json").glob("audio-*.json")):
         for r in load(f)["reciters"]:
+            rid = str(r["id"])
+            old = by_id.get(rid, {})
             if not r.get("englishName"):
-                latin = names["reciters"].get(str(r["id"]), {}).get("en")
+                latin = old.get("englishName") or names["reciters"].get(rid, {}).get("en")
                 if latin:
                     r["englishName"] = latin
-            if r.get("photo"):
-                photo = t7 / r["photo"]
-                if photo.exists():
-                    dest = STATIC / "reciters" / photo.name
-                    dest.parent.mkdir(parents=True, exist_ok=True)
-                    shutil.copyfile(photo, dest)
-                    r["photo"] = f"reciters/{photo.name}"
-                else:
-                    r.pop("photo")
+            photo = r.pop("photo", None)
+            if photo:
+                rel = f"reciters/{Path(photo).name}"
+                if (STATIC / rel).is_file():
+                    r["photo"] = rel
+            elif old.get("photo") and (STATIC / old["photo"]).is_file():
+                r["photo"] = old["photo"]
+            if not r.get("englishName"):
+                raise SystemExit(f"Review missing English name for {rid}")
             reciters.append(r)
-    ids = [r["id"] for r in reciters]
-    assert len(ids) == len(set(ids)), "duplicate reciter ids"
-    dump({"reciters": reciters}, "audio/reciters.json", indent=1)
-
-    everyayah = node_eval([t7 / "js/reciters.js"], "window.EVERYAYAH_RECITERS")
-    dump(
-        {
-            "base_url": "https://everyayah.com/data/",
-            "pattern": "{base_url}{folder}/{surah:03d}{ayah:03d}.mp3",
-            "reciters": everyayah,
-        },
-        "audio/ayah-reciters.json",
-        indent=1,
-    )
-
+    ids = [str(r["id"]) for r in reciters]
+    if not ids or len(ids) != len(set(ids)):
+        raise SystemExit("Empty or duplicate source reciter IDs")
+    for old in old_reciters:
+        rid = str(old["id"])
+        if rid not in ids:
+            legacy = {**old, "deprecated": True}
+            if aliases.get(rid) in ids:
+                legacy["canonical_id"] = aliases[rid]
+            reciters.append(legacy)
+    old_stations = load(DATA / "audio/stations.json")["stations"]
+    by_name = {s["name"]: {"id": i, **s} for i, s in enumerate(old_stations, 1)}
     stations = node_eval([t7 / "js/radio-stations.js"], "RADIO_STATIONS")
-    for s in stations:
-        latin = names["stations"].get(s["name"], {}).get("en")
-        if latin:
-            s["name_en"] = latin
-    dump({"stations": stations}, "audio/stations.json", indent=1)
-    print(f"  audio: {len(reciters)} reciters, {len(everyayah)} ayah-by-ayah reciters, "
-          f"{len(stations)} radio stations")
+    station_names = [s["name"] for s in stations]
+    if len(set(station_names)) != len(station_names) or not stations:
+        raise SystemExit("Empty or duplicate source radio station names")
+    missing = set(by_name) - set(station_names)
+    if missing:
+        raise SystemExit(f"Review removed/renamed radio stations to preserve public IDs: {sorted(missing)}")
+    for station in stations:
+        previous = by_name.get(station["name"])
+        if previous:
+            station["id"] = previous["id"]
+            # Existing bilingual labels are keyed by identity, not by source order.
+            if previous.get("name_en"):
+                station["name_en"] = previous["name_en"]
+        else:
+            # Positional upstream translations cannot establish an identity for new stations.
+            raise SystemExit(f"Review English name and stable ID for new station {station['name']}")
+    ayah_reciters = node_eval([t7 / "js/reciters.js"], "window.EVERYAYAH_RECITERS")
+    old_ayah = load(DATA / "audio/ayah-reciters.json")
+    if set(r["id"] for r in old_ayah["reciters"]) - set(r["id"] for r in ayah_reciters):
+        raise SystemExit("Review removed ayah reciter IDs before publishing")
+    # Keep publisher URLs and existing covers; adopt only checksum metadata for
+    # exactly matching book identities/content. Never expose alternate PDF mirrors.
+    books_rel = "books/risala.json"
+    source_books = load(t7 / "data/books/risala.json")
+    books = load(DATA / books_rel)
+    old_book_ids = {r["id"] for r in books["books"]}
+    source_by_id = {r["id"]: r for r in source_books["books"]}
+    if old_book_ids != set(source_by_id) or len(source_by_id) != len(source_books["books"]):
+        raise SystemExit("Review changed Haramain book IDs before publishing")
+    for record in books["books"]:
+        upstream = source_by_id[record["id"]]
+        for field in ("id", "pdf", "size", "pages", "title", "author"):
+            if record.get(field) != upstream.get(field):
+                raise SystemExit(f"Review changed book metadata: {record['id']} ({field})")
+        checksum = upstream.get("sha256")
+        if checksum:
+            if not re.fullmatch(r"[a-f0-9]{64}", checksum):
+                raise SystemExit(f"Invalid checksum: {record['id']}")
+            record["sha256"] = checksum
+    updates = {
+        books_rel: books,
+        "audio/reciters.json": {"reciters": reciters},
+        "audio/stations.json": {"stations": stations},
+        "audio/ayah-reciters.json": {**old_ayah, "reciters": ayah_reciters},
+    }
+    changed = []
+    for rel, value in updates.items():
+        if load(DATA / rel) != value:
+            dump(value, rel, indent=1)
+            changed.append(rel)
+    print(f"Audio: {len(ids)} active recitations, {len(reciters)-len(ids)} deprecated IDs, {len(stations)} stations, {len(ayah_reciters)} ayah reciters")
+    return changed
 
 
 # ---------------------------------------------------------------------------
@@ -546,24 +586,32 @@ def main():
     if len(sys.argv) != 2:
         raise SystemExit(__doc__)
     t7 = Path(sys.argv[1]).resolve()
-    if not (t7 / "data/quran.json").exists():
-        raise SystemExit(f"{t7} does not look like a Tasbee7 checkout")
-    print(f"Syncing from {t7}")
-    sync_quran(t7)
-    sync_hadith(t7)
-    sync_tafsir(t7)
-    sync_azkar(t7)
-    sync_duas(t7)
-    sync_audio(t7)
-    sync_cities(t7)
-    sync_texts(t7)
-    # Sanity check the SQLite copy.
-    con = sqlite3.connect(DATA / "quran/coordinates/ayah-word-rects.sqlite")
-    n = con.execute("select count(*) from ayarects").fetchone()[0]
-    con.close()
-    print(f"  mushaf: {n} word rectangles")
-    write_manifest(t7)
-    print("Done.")
+    if not (t7 / "json/audio-01.json").is_file() or not (t7 / "js/radio-stations.js").is_file():
+        raise SystemExit(f"{t7} lacks Tasbee7 audio catalog sources")
+    commit = git_head(t7)
+    if not commit:
+        raise SystemExit("Expected a Git checkout for exact source provenance")
+    dirty = subprocess.run(["git", "-C", str(t7), "status", "--porcelain", "--", "json", "js", "data/books/risala.json"], capture_output=True, text=True, check=True).stdout
+    if dirty.strip():
+        raise SystemExit("Source catalog checkout is dirty; use a committed revision")
+    changed = sync_audio(t7)
+    if not changed:
+        print("Catalog metadata already current; nothing written.")
+        return
+    manifest = load(DATA / "manifest.json")
+    previous = manifest.get("catalog_sync", {})
+    provenance = dict(previous.get("provenance", {}))
+    for rel in previous.get("files", []):
+        provenance.setdefault(rel, {"source_commit": previous.get("source_commit"), "synced_at": previous.get("synced_at")})
+    now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    for rel in changed:
+        raw = (DATA / rel).read_bytes()
+        manifest["files"][rel] = {"size": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
+        provenance[rel] = {"source_commit": commit, "synced_at": now}
+    manifest["catalog_sync"] = {"source_commit": commit, "synced_at": now, "files": changed,
+        "provenance": provenance, "scope": "Audio and book catalog metadata only; other datasets retain baseline provenance."}
+    dump(manifest, "manifest.json", indent=1)
+    print("Updated:", ", ".join(changed))
 
 
 if __name__ == "__main__":

@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Align active recitation catalog (260 records), preserve three legacy IDs and each original recording.
+- Refresh Cairo radio metadata and place Makkah first without changing station IDs or English labels.
+- Add 19 source PDF checksums while retaining publisher links; no mirror or media imports.
+- Restrict data sync to catalog metadata, preserve baseline and per-file provenance, and avoid force pushes.
+- Refresh API documentation, developer guides, discoverability and API-specific social image.
+- No database or Tasbee7 changes.
+
 ## 2.0.0
 
 All data is now synced from the Zad Al-Muslim app (Tasbee7) by `scripts/sync_from_tasbee7.py`, with

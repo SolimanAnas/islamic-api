@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Islamic Data Downloads | Quran, Hadith, Adhkar JSON</title>
+  <meta name="description" content="Download Islamic JSON data from Zad Al-Muslim with source attribution: Quran, hadith, adhkar, prayer city coordinates and recitation metadata.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Anas Soliman">
+  <link rel="canonical" href="https://solimananas.github.io/islamic-api/docs/datasets.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solimananas.github.io/islamic-api/docs/datasets.html">
+  <meta property="og:title" content="Islamic Data Downloads | Quran, Hadith, Adhkar JSON">
+  <meta property="og:description" content="Download Islamic JSON data from Zad Al-Muslim with source attribution: Quran, hadith, adhkar, prayer city coordinates and recitation metadata.">
+  <meta property="og:site_name" content="Islamic API">
+  <meta property="og:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Islamic API project branding">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Islamic Data Downloads | Quran, Hadith, Adhkar JSON">
+  <meta name="twitter:description" content="Download Islamic JSON data from Zad Al-Muslim with source attribution: Quran, hadith, adhkar, prayer city coordinates and recitation metadata.">
+  <meta name="twitter:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta name="twitter:image:alt" content="Islamic API project branding">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Islamic Data Downloads | Quran, Hadith, Adhkar JSON",
+  "description": "Download Islamic JSON data from Zad Al-Muslim with source attribution: Quran, hadith, adhkar, prayer city coordinates and recitation metadata.",
+  "url": "https://solimananas.github.io/islamic-api/docs/datasets.html",
+  "inLanguage": "en"
+}</script>
+
+  <link rel="stylesheet" href="../static/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary navigation"><a class="brand" href="../">☪ Islamic API</a><a href="../docs/">Guides</a><a href="../docs/datasets.html">Datasets</a><a href="https://github.com/SolimanAnas/islamic-api">GitHub</a><a href="../ar/">العربية</a></nav></header>
+<main id="main">
+<p class="eyebrow">Static dataset catalog</p><h1>Islamic data downloads</h1><p class="lead">Download Islamic JSON data from Zad Al-Muslim with source attribution: Quran, hadith, adhkar, prayer city coordinates and recitation metadata.</p><aside>These are existing static JSON files, not a running REST backend. Files may be large. Code is MIT-licensed; data, translations, images and recordings retain their original terms. Review <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">data sources and attribution</a> before use. Tanzil translations are subject to non-commercial-use terms and link-back requirements.</aside>
+<section><h2>Dataset provenance</h2><p>The <a href="../data/manifest.json">JSON manifest</a> records the source repository, Tasbee7 source commit and SHA-256 digests. For partial refreshes, consult project documentation and source history instead of assuming every file comes from the latest source commit.</p></section>
+<section><h2><a href="quran-api.html">Quran, mushaf &amp; tafsir</a></h2><ul><li><a href="../data/quran/quran.json">Quran Arabic text JSON</a></li><li><a href="../data/quran/quran-qpc.json">QPC Hafs text JSON</a></li><li><a href="../data/quran/structure.json">Surah, juz and page structure</a></li><li><a href="../data/quran/translations/en.sahih.json">English translation (Tanzil terms)</a></li></ul></section><section><h2><a href="hadith-api.html">Hadith collections</a></h2><ul><li><a href="../data/hadith/index.json">Hadith collection index</a></li><li><a href="../data/hadith/selected.json">Selected hadith</a></li><li><a href="../data/hadith/nawawi40.json">An-Nawawi&#x27;s Forty JSON</a></li><li><a href="../data/hadith/qudsi40.json">Forty Hadith Qudsi JSON</a></li></ul></section><section><h2><a href="adhkar-dua-api.html">Adhkar &amp; duas</a></h2><ul><li><a href="../data/azkar/azkar.json">Daily adhkar JSON</a></li><li><a href="../data/azkar/hisn.json">Hisn al-Muslim JSON</a></li><li><a href="../data/azkar/salah.json">Post-prayer adhkar JSON</a></li><li><a href="../data/duas/duaa-book.json">Bustan ad-Du&#x27;a JSON</a></li></ul></section><section><h2><a href="quran-audio-radio-api.html">Quran audio &amp; radio</a></h2><ul><li><a href="../data/audio/reciters.json">Recitation catalog JSON (metadata)</a></li><li><a href="../data/audio/ayah-reciters.json">Ayah recitation references JSON</a></li><li><a href="../data/audio/stations.json">Radio station references JSON</a></li></ul></section><section><h2><a href="prayer-calendar-api.html">Prayer times &amp; Hijri calendar</a></h2><ul><li><a href="../data/prayer/cities.json">City coordinates and time zones JSON</a></li></ul></section><section><h2><a href="islamic-texts-api.html">Classical texts &amp; books</a></h2><ul><li><a href="../data/mutun/tajweed/tuhfa.json">Tuhfat al-Atfal JSON</a></li><li><a href="../data/mutun/nahw/ajurrumiyya.json">Al-Ajurrumiyya JSON</a></li><li><a href="../data/books/risala.json">Risalat al-Haramain catalog JSON</a></li><li><a href="../data/thabat/thabat.json">Thabat JSON</a></li></ul></section>
+<section><h2>REST versus static JSON</h2><p>Static datasets are not paginated and do not use the REST response envelope. To calculate prayer times, convert dates, search indexed text or query tafsir, run the <a href="index.html#quickstart">FastAPI server</a>. See the <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/ENDPOINTS.md">endpoint reference</a>.</p></section>
+</main>
+<footer><p>Islamic API · built on Zad Al-Muslim data.</p><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Source &amp; attribution</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/LICENSE">License for code</a> · <a href="https://github.com/SolimanAnas/islamic-api/pulls">Contribute</a></p></footer>
+</body>
+</html>

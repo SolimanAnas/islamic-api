@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quran, Mushaf &amp; Tafsir API</title>
+  <meta name="description" content="Arabic Quran text, translations, Mushaf page images, ayah coordinates and tafsir JSON. Build a Quran reader with stable verse identifiers.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Anas Soliman">
+  <link rel="canonical" href="https://solimananas.github.io/islamic-api/docs/quran-api.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://solimananas.github.io/islamic-api/docs/quran-api.html">
+  <meta property="og:title" content="Quran, Mushaf &amp; Tafsir API">
+  <meta property="og:description" content="Arabic Quran text, translations, Mushaf page images, ayah coordinates and tafsir JSON. Build a Quran reader with stable verse identifiers.">
+  <meta property="og:site_name" content="Islamic API">
+  <meta property="og:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Islamic API project branding">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quran, Mushaf &amp; Tafsir API">
+  <meta name="twitter:description" content="Arabic Quran text, translations, Mushaf page images, ayah coordinates and tafsir JSON. Build a Quran reader with stable verse identifiers.">
+  <meta name="twitter:image" content="https://solimananas.github.io/islamic-api/og-image.png">
+  <meta name="twitter:image:alt" content="Islamic API project branding">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Quran, Mushaf & Tafsir API",
+  "description": "Arabic Quran text, translations, Mushaf page images, ayah coordinates and tafsir JSON. Build a Quran reader with stable verse identifiers.",
+  "url": "https://solimananas.github.io/islamic-api/docs/quran-api.html",
+  "inLanguage": "en"
+}</script>
+
+  <link rel="stylesheet" href="../static/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary navigation"><a class="brand" href="../">☪ Islamic API</a><a href="../docs/">Guides</a><a href="../docs/datasets.html">Datasets</a><a href="https://github.com/SolimanAnas/islamic-api">GitHub</a><a href="../ar/">العربية</a></nav></header>
+<main id="main">
+<p class="eyebrow">Developer guide</p><h1>Quran, Mushaf &amp; Tafsir API</h1><p lang="ar" dir="rtl" class="arabic-title">القرآن الكريم · المصحف · التفسير</p><p class="lead">Arabic Quran text, translations, Mushaf page images, ayah coordinates and tafsir JSON. Build a Quran reader with stable verse identifiers.</p><aside><strong>Start locally:</strong> <a href="index.html#quickstart">Run the API</a> on port 8000. The configured hosted endpoint is <a href="https://islamic-api.fly.dev/health">https://islamic-api.fly.dev</a>; check availability before depending on it. JSON files below can be read without the server.</aside><section><h2>Read Quran ayahs in context</h2><p>The API serves 6,236 ayahs in Uthmani, QPC Hafs and clean text. Use surah and ayah numbers as stable verse keys. Surah responses support ranges and translations. The clean text is for search, not a substitute for original Uthmani text.</p></section><section><h2>Search and translations</h2><p>Arabic search folds diacritics and common spelling variants. The response preserves the original text. Request en, ur, tr, ku or ar (al-Muyassar). Tanzil translations are subject to non-commercial use and link-back terms for more than three translations.</p></section><section><h2>Build a page reader</h2><p>Fetch Mushaf version metadata first. Rectangle coordinates depend on the selected page edition and dimensions; do not apply rectangles from one edition to another. Render QPC Hafs with its matching font. Test alignment on different screen sizes.</p></section><section><h2>Read tafsir</h2><p>Ibn Kathir, al-Qurtubi, al-Baghawi and as-Sa&#x27;di are queried from read-only SQLite files; al-Muyassar comes from the Quran translation dataset. Some commentary contains markup; sanitize it before inserting into a web view.</p></section><section><h2>REST API examples</h2><div class="table-wrap"><table><thead><tr><th>Request</th><th>Purpose</th></tr></thead><tbody><tr><td><code>GET /v1/quran/ayah/2/255?translation=en,ur</code></td><td>Ayat al-Kursi with translations.</td></tr><tr><td><code>GET /v1/quran/surah/1?translation=en</code></td><td>Surah al-Fatiha.</td></tr><tr><td><code>GET /v1/mushaf/versions</code></td><td>Discover page-image editions.</td></tr><tr><td><code>GET /v1/mushaf/page/1/ayah-rects</code></td><td>Page 1 highlighting coordinates.</td></tr><tr><td><code>GET /v1/tafsir/ayah/2/255</code></td><td>Commentary for one ayah.</td></tr></tbody></table></div><pre><code>curl &quot;http://localhost:8000/v1/quran/ayah/2/255?translation=en,ur&quot;
+curl &quot;http://localhost:8000/v1/quran/surah/1?translation=en&quot;</code></pre></section><section><h2>Static JSON datasets</h2><p>These data files are not the REST response envelope; retain source references and applicable terms.</p><ul><li><a href="../data/quran/quran.json">Quran Arabic text JSON</a></li><li><a href="../data/quran/quran-qpc.json">QPC Hafs text JSON</a></li><li><a href="../data/quran/structure.json">Surah, juz and page structure</a></li><li><a href="../data/quran/translations/en.sahih.json">English translation (Tanzil terms)</a></li></ul></section><section><h2>Continue exploring</h2><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/ENDPOINTS.md">Complete endpoint reference</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Data sources and licenses</a> · <a href="datasets.html">All datasets</a></p><ul><li><a href="hadith-api.html">Hadith collections</a></li><li><a href="adhkar-dua-api.html">Adhkar &amp; duas</a></li><li><a href="quran-audio-radio-api.html">Quran audio &amp; radio</a></li><li><a href="prayer-calendar-api.html">Prayer times &amp; Hijri calendar</a></li><li><a href="islamic-texts-api.html">Classical texts &amp; books</a></li></ul></section>
+</main>
+<footer><p>Islamic API · built on Zad Al-Muslim data.</p><p><a href="https://github.com/SolimanAnas/islamic-api/blob/main/docs/DATA.md">Source &amp; attribution</a> · <a href="https://github.com/SolimanAnas/islamic-api/blob/main/LICENSE">License for code</a> · <a href="https://github.com/SolimanAnas/islamic-api/pulls">Contribute</a></p></footer>
+</body>
+</html>
